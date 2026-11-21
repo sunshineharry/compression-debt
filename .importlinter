@@ -49,8 +49,8 @@ layers =
     ctd.measure.pytorch.declarations
 
 [importlinter:contract:pytorch_fetch_layers]
-name = papers -> conferences, net; libraries -> net
+name = papers, libraries -> net
 type = layers
 layers =
     ctd.fetch.pytorch.papers | ctd.fetch.pytorch.libraries
-    ctd.fetch.pytorch.conferences | ctd.fetch.pytorch.net
+    ctd.fetch.pytorch.net

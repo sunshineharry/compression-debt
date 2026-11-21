@@ -8,16 +8,16 @@ classified as an existing result or as written by the development. It is an exis
   - first appeared in the code of an earlier conference, or
   - also appears in the code of another owner at the same conference (a common source).
 Then the lengths of every module the development wrote are computed and the main model is chosen. Papers whose code
-imports no torch, or whose link to the repository is weak (score below 6 and title overlap with the README below 0.8),
-are left out.
+imports no torch are left out; the repositories and commits are those of data/records/cv_repos.tsv.
 """
 
 from __future__ import annotations
 
-import json
+import csv
 import logging
 import multiprocessing
 import os
+import tomllib
 from collections.abc import Iterator
 from dataclasses import dataclass
 from datetime import date
@@ -35,8 +35,6 @@ logger = logging.getLogger(__name__)
 
 MIN_CLASS_TOKENS = 20  # shorter classes are too generic to count as the same code
 MAX_DECLARATIONS = 12000  # repositories above this are bundled datasets of code, not a development
-MIN_LINK_SCORE = 6  # link score at or above which the repository is taken as the paper's own code
-MIN_README_OVERLAP = 0.8  # or the share of title words that the README repeats
 
 
 @dataclass(frozen=True, slots=True)
@@ -45,8 +43,6 @@ class Paper:
     start: date
     title: str
     repository: str  # owner/repo
-    score: float
-    overlap: float
     commit: str
     directory: Path
 
@@ -55,32 +51,20 @@ class Paper:
         return int(self.conference.split()[1])
 
 
-def read_papers(downloads: Path) -> list[Paper]:
-    """Papers whose code was downloaded, from the list that ``ctd.fetch`` wrote (last row of a paper wins)."""
-    folder = downloads / "pytorch"
-    last: dict[str, dict] = {}
-    with open(folder / "papers.jsonl", encoding="utf8") as handle:
-        for line in handle:
-            row = json.loads(line)
-            last[row["page"]] = row
+def read_papers(work: Workdir) -> list[Paper]:
+    """The papers of data/records/cv_repos.tsv whose code is on disk at the recorded commit."""
+    with open(work.records / "sources.toml", "rb") as handle:
+        starts = {c["name"]: date.fromisoformat(c["start"]) for c in tomllib.load(handle)["computer_vision_papers"]["conference"]}
+    folder = work.downloads / "pytorch"
+    with open(work.records / "cv_repos.tsv", encoding="utf8", newline="") as handle:
+        rows = list(csv.DictReader(handle, delimiter="\t"))
     papers = []
-    for row in last.values():
-        if row["state"] != "ok":
-            continue
+    for row in rows:
+        conference = f"{row['conference']} {row['year']}"
         owner, name = row["repository"].split("/")
-        directory = folder / "repos" / row["conference"].replace(" ", "") / owner / name
-        papers.append(
-            Paper(
-                row["conference"],
-                date.fromisoformat(row["start"]),
-                row["title"],
-                row["repository"],
-                float(row["score"]),
-                float(row["overlap"]),
-                row["commit"],
-                directory,
-            )
-        )
+        directory = folder / "repos" / f"{row['conference']}{row['year']}" / owner / name
+        if directory.exists():
+            papers.append(Paper(conference, starts[conference], row["paper"], row["repository"], row["commit"], directory))
     return sorted(papers, key=lambda p: (p.start, p.repository))
 
 
@@ -135,8 +119,6 @@ def _measure_paper(paper: Paper) -> dict | None:
     declarations = scan.declarations
     if len(declarations) > MAX_DECLARATIONS or scan.torch_files == 0:
         return None
-    if paper.score < MIN_LINK_SCORE and paper.overlap < MIN_README_OVERLAP:
-        return None
     try:
         rows = module_lengths(declarations, _libraries.for_year(paper.year), _existing_results(paper, declarations))
     except RecursionError:
@@ -168,9 +150,9 @@ def _iter_rows(papers: list[Paper], pool_size: int) -> Iterator[dict | None]:
 def measure(work: Workdir) -> None:
     """Write the table cv_models from the repositories and libraries under downloads/pytorch."""
     global _libraries
-    papers = read_papers(work.downloads)
+    papers = read_papers(work)
     if not papers:
-        raise ValueError(f"{work.downloads / 'pytorch' / 'papers.jsonl'}: no paper with downloaded code")
+        raise ValueError(f"{work.downloads / 'pytorch' / 'repos'}: no paper with downloaded code")
     starts = {p.conference: p.start for p in papers}
     _conference_rank.update({c: r for r, c in enumerate(sorted(starts, key=starts.__getitem__))})
     pool_size = os.cpu_count() or 1

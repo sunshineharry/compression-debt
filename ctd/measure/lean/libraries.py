@@ -227,17 +227,17 @@ def _source_dirs(checkout: Path, modules: list[str]) -> list[Path]:
 
 
 def projects(work: Workdir, index: Path | None = None, only: list[str] | None = None) -> None:
-    """The census projects of the primary sample.
+    """The census projects with a proved main result (the full sample).
 
     With ``index`` (a compiled project per folder) the own declarations are read from the index's .ilean and the sources
     at the census commit, and the declarations of dependencies from the index's declaration tables. Without it each
     project is built with the toolchain and the Mathlib cache it pins, in a temporary directory.
     """
     census = pd.read_csv(work.records / "census.tsv", sep="\t", dtype=str, keep_default_na=False)
-    census = census[census["sample"] == "primary"]
+    goals = pd.read_csv(work.records / "annotations" / "main_results" / "result.tsv", sep="\t", dtype=str, keep_default_na=False)
+    census = census[(census["commit"] != "") & census.repo.isin(set(goals.repo[goals["class"] == "theorem"]))]
     if only:
         census = census[census.repo.isin(only)]
-    goals = pd.read_csv(work.records / "annotations" / "main_results" / "result.tsv", sep="\t", dtype=str, keep_default_na=False)
     field = pd.read_csv(work.records / "annotations" / "field" / "result.tsv", sep="\t", dtype=str).set_index("repo").field
     for repo, commit in zip(census.repo, census["commit"], strict=True):
         library = _library_factory(repo, goals, field)
@@ -285,6 +285,13 @@ def _indexed(work: Workdir, index: Path, repo: str, commit: str, library) -> dic
     return _with_module_rows(result, repo, folder / "ilean")
 
 
+def _recorded_dependencies(work: Workdir, repo: str) -> dict[str, str]:
+    """Package name -> commit of the Lake dependencies recorded for the project (lake_dependencies.tsv)."""
+    rows = pd.read_csv(work.records / "lake_dependencies.tsv", sep="\t", dtype=str, keep_default_na=False)
+    rows = rows[rows.repo == repo]
+    return dict(zip(rows.package, rows.rev, strict=True))
+
+
 def _compiled(work: Workdir, repo: str, library) -> dict | None:
     """Build the project at its census commit with its pinned toolchain and Mathlib cache, then measure it."""
     checkout = work.downloads / "lean" / "projects" / repo.replace("/", "__")
@@ -294,8 +301,10 @@ def _compiled(work: Workdir, repo: str, library) -> dict | None:
     with tempfile.TemporaryDirectory(prefix="project-") as temp:
         project = compile_.copy_checkout(checkout, Path(temp) / "src")
         try:
-            with compile_.toolchain(export.toolchain_of(project)):
+            with compile_.toolchain(work.downloads / "lean" / "toolchains", export.toolchain_of(project)):
                 status = compile_.build(project, work.downloads / "lean" / "mathlib" / "cache")
+                for problem in compile_.check_dependencies(project, _recorded_dependencies(work, repo)):
+                    logger.error("%s: dependency %s", repo, problem)
                 lib_dir = compile_.build_directory(project)
                 lib_dir.mkdir(parents=True, exist_ok=True)
                 compile_.build_rest(project, lib_dir)

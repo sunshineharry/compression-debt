@@ -57,12 +57,20 @@ uv run python -m ctd.analysis                   # 3. compute every number of the
 
 ### 1. Download (`ctd.fetch`, network)
 
-Needs `git`, `poppler` (`pdftotext`, to read the conference papers), `lake` with the Lean toolchain of the Mathlib commit on
-the path (see `sources.toml`) and, for the pull requests, a GitHub token in `GITHUB_TOKEN`. Steps can be named
-(`mathlib`, `openai`, `projects`, `pull_requests`, `computer_vision`); `projects --repo <owner/name>` takes single projects.
-A download that fails is logged and skipped. Mathlib is cloned with its whole history and its official build cache is
-fetched into `downloads/lean/mathlib/`; the OpenAI release is cloned without a working tree and read with `git archive`;
-each census project is fetched at the commit of `census.tsv`.
+Everything that is downloaded is pinned in `data/records` to an identifier that does not change; a download follows the record
+and does not look anything up by version name, branch or rule. Needs `git`, `lake` with the Lean toolchain of the Mathlib commit on the
+path (see `sources.toml`) and, for the pull requests, a GitHub token in `GITHUB_TOKEN`. Steps can be named (`toolchains`, `mathlib`,
+`openai`, `projects`, `pull_requests`, `computer_vision`); `projects --repo <owner/name>` takes single projects. A download that fails is
+logged and skipped.
+
+| Step | What is fetched | Pinned by |
+| --- | --- | --- |
+| `toolchains` | the Lean release of every toolchain in use | `lean_toolchains.tsv`: the lean4 commit, checked against `lean --version` |
+| `mathlib` | Mathlib with its whole history, its official build cache | commit in `sources.toml` |
+| `openai` | the OpenAI release, read with `git archive` | commit in `sources.toml` |
+| `projects` | each census project | measured commit in `census.tsv`; its Lake dependencies are in `lake_dependencies.tsv` and are checked after the build |
+| `pull_requests` | Mathlib's pull requests from the GitHub API | the numbers in `mathlib_pull_requests.tsv` |
+| `computer_vision` | the papers' repositories and the public libraries | `cv_repos.tsv` (repository and commit); `sources.toml` and `pytorch_library_files.tsv` (version, SHA-256 or commit) |
 
 ### 2. Measure (`ctd.measure`)
 
@@ -78,10 +86,10 @@ and writes the tables `results`, `declarations`, `written_names`, `module_import
 - **OpenAI release** (`openai --build <dir>`) reads a compiled release: build it once against Mathlib at the paper's commit
   and pass its `lib/lean` parent. It is exported in batches of main results of one area (closure of at most 2,500
   modules), one batch at a time. `--reuse-export` skips an export already on disk.
-- **Human projects** (`projects`, `projects --repo <owner/name>`) compiles every project of the primary sample itself, in a
+- **Human projects** (`projects`, `projects --repo <owner/name>`) compiles every census project with a proved main result (the full sample) itself, in a
   temporary copy of its checkout:
-  1. the Lean toolchain the project pins (`lean-toolchain`, a release or a nightly) is downloaded from the official
-     releases into a temporary directory and put first on the path;
+  1. the Lean toolchain the project pins (`lean-toolchain`, a release or a nightly), as `ctd.fetch toolchains` downloaded it, is put
+     first on the path;
   2. the official build cache of the project's Mathlib version is fetched into `downloads/lean/mathlib/cache` (shared between
      projects); then `lake build` compiles the project's default targets;
   3. the files the default target leaves out are compiled in import order into the same build directory; the modules
@@ -89,8 +97,7 @@ and writes the tables `results`, `declarations`, `written_names`, `module_import
      version whose cache is no longer online: only the imported modules are built, never the whole library);
   4. the constants are exported; modules that define the same name cannot be imported together, so a conflict moves the
      named module out of its group and exports it alone;
-  5. the tables of the project are written at once, so a long run keeps what it has measured. The temporary copy and the
-     toolchain are removed.
+  5. the tables of the project are written at once, so a long run keeps what it has measured. The temporary copy is removed.
 
   A few projects depend on packages that build C code: they need the system's development headers, for example
   `libncurses-dev` (the `ncurses.h` that the `lcurses` package of `busybeaver` includes).

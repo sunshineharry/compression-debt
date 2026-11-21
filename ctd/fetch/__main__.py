@@ -13,6 +13,7 @@ STEPS = {
     "openai": lean.openai,
     "projects": lean.projects,
     "pull_requests": lean.pull_requests,
+    "toolchains": lean.toolchains,
 }
 
 if __name__ == "__main__":
@@ -29,5 +30,7 @@ if __name__ == "__main__":
             pytorch.fetch(Workdir(args.work), Workdir(args.work).records)
         elif step == "projects":
             lean.projects(Workdir(args.work), args.repo)
+        elif step == "toolchains":
+            lean.toolchains(Workdir(args.work), args.repo)
         else:
             STEPS[step](Workdir(args.work))

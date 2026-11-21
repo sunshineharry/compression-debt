@@ -1,8 +1,8 @@
 """Compile a census project with the Lean toolchain and the Mathlib cache it pins, and export its constants.
 
 Paper: Methods, "Data": each human project is measured at the commit of the census, built with the version of Lean it pins
-and the official build cache of the version of Mathlib it pins (Mathlib itself is not compiled). The toolchain is downloaded
-into a temporary directory and removed afterwards; the build happens in a temporary copy of the checkout.
+(downloaded by ``ctd.fetch toolchains`` at the commit recorded for it) and the official build cache of the version of Mathlib it
+pins (Mathlib itself is not compiled). The build happens in a temporary copy of the checkout.
 """
 
 from __future__ import annotations
@@ -12,17 +12,13 @@ import os
 import re
 import shutil
 import subprocess
-import tempfile
 import time
-import urllib.request
 from contextlib import contextmanager
 from pathlib import Path
 
 from ctd.measure.lean import export
 
 logger = logging.getLogger(__name__)
-
-RELEASE = "https://github.com/leanprover/{repository}/releases/download/{tag}/lean-{version}-linux.tar.zst"
 
 
 def project_directory(checkout: Path) -> Path:
@@ -34,27 +30,18 @@ def project_directory(checkout: Path) -> Path:
 
 
 @contextmanager
-def toolchain(pinned: str):
-    """Put the pinned Lean release first on the path for the duration of the block (temporary directory)."""
+def toolchain(store: Path, pinned: str):
+    """Put the pinned toolchain, as ``ctd.fetch toolchains`` downloaded it under ``store``, first on the path for the block."""
     tag = pinned.split(":", 1)[1]
-    if tag.startswith("v"):
-        repository, version = "lean4", tag[1:]
-    elif tag.startswith("nightly-"):
-        repository, version = "lean4-nightly", "4.0.0-" + tag
-    else:
-        raise RuntimeError(f"{pinned} is neither a release nor a nightly; it cannot be downloaded")
-    with tempfile.TemporaryDirectory(prefix="lean-") as temp:
-        archive = Path(temp) / "lean.tar.zst"
-        urllib.request.urlretrieve(RELEASE.format(repository=repository, tag=tag, version=version), archive)
-        subprocess.run(["tar", "--zstd", "-xf", str(archive), "-C", temp], check=True)
-        archive.unlink()
-        bin_dir = Path(temp) / f"lean-{version}-linux" / "bin"
-        saved = os.environ["PATH"]
-        os.environ["PATH"] = f"{bin_dir}:{saved}"
-        try:
-            yield
-        finally:
-            os.environ["PATH"] = saved
+    bin_dir = store / tag / "bin"
+    if not (bin_dir / "lean").exists():
+        raise RuntimeError(f"toolchain {pinned} is not under {store}: run `python -m ctd.fetch toolchains`")
+    saved = os.environ["PATH"]
+    os.environ["PATH"] = f"{bin_dir}:{saved}"
+    try:
+        yield
+    finally:
+        os.environ["PATH"] = saved
 
 
 SKIPPED_DIRECTORIES = {".lake", "lake-packages", "build", ".git", ".github"}
@@ -88,6 +75,25 @@ def lake(command: list[str], project: Path, env: dict[str, str] | None = None, a
         time.sleep(60)
         done = subprocess.run(command, cwd=project, env=env, capture_output=True, text=True, check=False)
     return done
+
+
+def check_dependencies(project: Path, recorded: dict[str, str]) -> list[str]:
+    """The packages whose checkout in the project is not at the commit recorded for them (lake_dependencies.tsv)."""
+    differing = []
+    for packages in (project / ".lake" / "packages", project / "lake-packages"):
+        for package in sorted(packages.glob("*")):
+            wanted = recorded.get(package.name)
+            if wanted is None:
+                continue
+            head = subprocess.run(
+                ["git", "-c", "safe.directory=*", "-C", str(package), "rev-parse", "HEAD"],
+                capture_output=True,
+                text=True,
+                check=False,
+            ).stdout.strip()
+            if head != wanted:
+                differing.append(f"{package.name} is at {head[:12] or 'no commit'}, recorded {wanted[:12]}")
+    return differing
 
 
 def build_directory(project: Path) -> Path:
