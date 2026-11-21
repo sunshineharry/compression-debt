@@ -1,0 +1,14 @@
+out/
+__pycache__/
+.venv/
+*.pyc
+.lake/
+
+# data/downloads, data/tables and data/results are rebuilt by the code; only the folders are tracked
+data/downloads/**
+!data/downloads/**/
+!data/downloads/**/.gitkeep
+data/tables/**
+!data/tables/.gitkeep
+data/results/**
+!data/results/.gitkeep

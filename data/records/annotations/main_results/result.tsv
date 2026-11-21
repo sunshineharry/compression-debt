@@ -1,0 +1,620 @@
+repo	goal	statement	declaration	kind	sorry	class	weight
+aaslyan/friedberg-muchnik-lean	1	**Friedberg–Muchnik** (1956/57), solving Post's problem: two incomparable c.e. Turing degrees.	FriedbergMuchnik.friedberg_muchnik	theorem	false	theorem	0.5
+aaslyan/friedberg-muchnik-lean	2	**Sacks Splitting** (1963), in its splitting-with-non-reducibility form: every non-computable c.e. set splits into two c.e. halves, neither of which computes it	SacksSplitting.sacks_splitting	theorem	false	theorem	0.5
+abhijitaj1997/CMAbelianVarieties	1	If A is a CM abelian variety over an algebraically closed field of characteristic 0, then it (along with the CM structure) has a model over a number field.	CMStructure.exists_numberField_model	theorem	true	unfinished	0.0
+abhijitaj1997/CMAbelianVarieties	2	1. Show torsion freeness of the Hom groups.	module_tor_free_hom	theorem	true	unfinished	0.0
+abhijitaj1997/CMAbelianVarieties	3	2. Define the Tate module of an ableian variety.	tate_module	definition	true	definition	0.0
+abhijitaj1997/CMAbelianVarieties	4	3. Show that the Hom groups are finitely generated.	fin_gen_hom	theorem	true	unfinished	0.0
+acmepjz/lean-iwasawa	1	The first goal of this project is formalize the proof of Iwasawa's theorem on growth of class groups in a $\BZ_p$-extension tower in {\Lean}.	IsZpExtension.multiplicity_classNumber_Kn_eq	theorem	true	unfinished	0.0
+adamtopaz/tripod	1	The declaration currently exists as: - `Tripod.exists_injective_hom_absoluteGaloisQ_to_outFreeProfiniteGroupOnTwo` and is assembled from staged Informalize plac	exists_injective_hom_absoluteGaloisQ_to_outFreeProfiniteGroupOnTwo	theorem	false	theorem	1.0
+adiSilber/rsk_mw_step_correspondence_hands_on	1	The final result is `corollary_3_4` in `LeanProof/Corollary_t.lean`: `(K × Id)(MW(m)) = (Id × MW)(K(m))` for `min m < min L(m)` — the RSK step and the MW step c				unfinished	0.0
+adri326/rubin-lean4	1	THis repository contains a (WIP) computer proof of Rubin's Theorem, which states that if a group acts on two topological spaces while satisfying enough conditio	Rubin.rubin	theorem	false	theorem	1.0
+ahhwuhu/zeta_3_irrational	1	zeta_3_irrational proof in Lean4	zeta_3_irratoinal	theorem	false	theorem	1.0
+alerad/productinvariants	1	`lambda_eq_iInf_finiteAntichain` (`ProductInvariants/Finite/Antichain.lean`): `Λ` is the infimum of `F` over all finite divisibility antichains.	ProductInvariants.lambda_eq_iInf_finiteAntichain	theorem	false	theorem	0.25
+alerad/productinvariants	2	`lambda_lt_phaseIntegral_antichain` (same file): the infimum is not attained.	ProductInvariants.lambda_iInf_not_attained	theorem	false	theorem	0.25
+alerad/productinvariants	3	`prime_phase_tail_bound` (`ProductInvariants/Prime/TailBound.lean`): unconditional truncation tail bound.	ProductInvariants.prime_phase_tail_bound	theorem	false	theorem	0.25
+alerad/productinvariants	4	`phaseMetricSpace`, `phaseEnergy_subadditive` (`ProductInvariants/Finite/PhaseMetric.lean`): the submodular defect metric.	ProductInvariants.phaseMetricSpace	definition	false	definition	0.0
+alerad/productinvariants	4	`phaseMetricSpace`, `phaseEnergy_subadditive` (`ProductInvariants/Finite/PhaseMetric.lean`): the submodular defect metric.	ProductInvariants.phaseEnergy_subadditive			unfinished	0.0
+alerad/productinvariants	5	`Lambda_bounds_2003` (`ProductInvariants/Certified/LambdaHighPrecision.lean`): exact rational sandwich certifying the first 26 decimal digits of `Λ` (OEIS [A395	ProductInvariants.Certified.Lambda_bounds_2003	theorem	false	theorem	0.25
+AlexKontorovich/PrimeNumberTheoremAnd	1	The objective of this project is to formalize in Lean the Prime Number Theorem (with classical error term), as well as related results such as the Prime Number 	MediumPNT	theorem	true	unfinished	0.0
+AlexKontorovich/PrimeNumberTheoremAnd	2	as well as related results such as the Prime Number Theorem in Arithmetic Progressions				unfinished	0.0
+AlexKontorovich/PrimeNumberTheoremAnd	3	A stretch goal would be to obtain the Chebotarev density theorem.				unfinished	0.0
+alexoltean61/hybrid_logic_lean	1	Proved soundness: (Γ ⊢ φ) → (Γ ⊨ φ).	Soundness	theorem	false	theorem	1.0
+alexoltean61/hybrid_logic_lean	2	#### 1. Completeness...	Completeness	theorem	true	unfinished	0.0
+alexoltean61/msphml-lean						no stated goal	0.0
+alja123/hyperstabilityES	1	This repository contains a formalization of the following theorem in Lean4:	SimpleGraph.Main_Theorem	theorem	false	theorem	1.0
+amellendijk/lean-bombieri-vinogradov	1	The main target of this project is the formalization of the Bombieri-Vinogradov theorem, as stated in `BV/MainResults.lean`.	Challenge.bombieri_vinogradov	theorem	true	unfinished	0.0
+AMOGUS-SUSSY/Formalization-High-Girth-High-Chromatic-Number	1	For all k,l ∈ ℕ, there exists a graph G with γ(G) > l and χ(G) > k.	high_girth_high_chromatic_number	theorem	true	unfinished	0.0
+andremiguelc/wristband-loss-proofs	1	The wristband map produces uniform output *if and only if* the input is standard Gaussian.	WristbandLossProofs.wristbandEquivalence	theorem	false	theorem	0.08333333333333333
+andremiguelc/wristband-loss-proofs	1	The wristband map produces uniform output *if and only if* the input is standard Gaussian.	WristbandLossProofs.wristbandEquivalence_forward	theorem	false	theorem	0.08333333333333333
+andremiguelc/wristband-loss-proofs	1	The wristband map produces uniform output *if and only if* the input is standard Gaussian.	WristbandLossProofs.wristbandEquivalence_backward	theorem	false	theorem	0.08333333333333333
+andremiguelc/wristband-loss-proofs	2	**Kernel minimization** | Neumann wristband kernel energy uniquely minimized at $\mu_0$	WristbandLossProofs.kernelEnergy_minimized_at_uniform	theorem	false	theorem	0.125
+andremiguelc/wristband-loss-proofs	2	**Kernel minimization** | Neumann wristband kernel energy uniquely minimized at $\mu_0$	WristbandLossProofs.kernelEnergy_minimizer_unique	theorem	false	theorem	0.125
+andremiguelc/wristband-loss-proofs	3	**Spectral** | $\text{spectralEnergy} = \text{kernelEnergy}$, minimization, and the Gaussian iff	WristbandLossProofs.sampledEnergy_eq_kernelEnergy	theorem	false	theorem	0.0625
+andremiguelc/wristband-loss-proofs	3	**Spectral** | $\text{spectralEnergy} = \text{kernelEnergy}$, minimization, and the Gaussian iff	WristbandLossProofs.sampledEnergy_minimized_at_uniform	theorem	false	theorem	0.0625
+andremiguelc/wristband-loss-proofs	3	**Spectral** | $\text{spectralEnergy} = \text{kernelEnergy}$, minimization, and the Gaussian iff	WristbandLossProofs.sampledEnergy_minimizer_unique	theorem	false	theorem	0.0625
+andremiguelc/wristband-loss-proofs	3	**Spectral** | $\text{spectralEnergy} = \text{kernelEnergy}$, minimization, and the Gaussian iff	WristbandLossProofs.sampledEnergy_wristband_gaussian_iff	theorem	false	theorem	0.0625
+andremiguelc/wristband-loss-proofs	4	**Poisson mode sampling** | The angular kernel is a Poisson mixture; an unbiased sampler preserves the minimizer	WristbandLossProofs.poissonAngularSampler_unbiased	theorem	false	theorem	0.08333333333333333
+andremiguelc/wristband-loss-proofs	4	**Poisson mode sampling** | The angular kernel is a Poisson mixture; an unbiased sampler preserves the minimizer	WristbandLossProofs.poissonRealizedEnergy_unbiased	theorem	false	theorem	0.08333333333333333
+andremiguelc/wristband-loss-proofs	4	**Poisson mode sampling** | The angular kernel is a Poisson mixture; an unbiased sampler preserves the minimizer	WristbandLossProofs.poissonSampledEnergy_minimizer_unique	theorem	false	theorem	0.08333333333333333
+ANR-FALSE/PadicModForms	1	A formalization, in Lean 4 and `mathlib`, of the theory of *p*-adic modular forms in the sense of Serre, from the definition up to the construction of the eigen	PowerSeries.isPAdicModularForm	definition	false	definition	0.0
+ANR-FALSE/PadicModForms	2	A formalization, in Lean 4 and `mathlib`, of the theory of *p*-adic modular forms in the sense of Serre, from the definition up to the construction of the eigen				unfinished	0.0
+ANR-FALSE/PadicModForms	3	A formalization, in Lean 4 and `mathlib`, of the theory of *p*-adic modular forms in the sense of Serre, from the definition up to the construction of the eigen				unfinished	0.0
+Antoine-dSG/frieze_patterns	1	\lean{main1,main2,main3}				unfinished	0.0
+Antoine-dSG/frieze_patterns	1	In this project, we formalise in Lean 4 the claim that the sequence of maximums of values of (Coxeter) frieze patterns is the Fibonacci sequence.	main3	theorem	false	theorem	1.0
+Antoine-dSG/laurent_phenomenon						no stated goal	0.0
+AntoineChambert-Loir/DividedPowers4						no stated goal	0.0
+AntoineChambert-Loir/Jordan4						no stated goal	0.0
+arademaker/lean-nonhamiltonian	1	For any digraph *G*, `¬ hasHamiltonianPath *G*` if and only if there exists a normal natural deduction proof *π* of `¬ α(*G*)` in **IPL**<sub>→</sub> whose heig				unfinished	0.0
+arexychen/Erdos180	1	**`familiesTheorem`** ([`Erdos180/Families/Theorem.lean`](Erdos180/Families/Theorem.lean)) — the main dichotomy: either the family has a star+matching pair yiel	Erdos180.familiesTheorem	theorem	false	theorem	1.0
+AviCraimer/lax-logic-in-lean						no stated goal	0.0
+b-mehta/ABC-Exceptions	1	In this ongoing project we aim to formalise a power-saving bound on the exceptional set of triples. Specifically, we show that there are `O(X^33/50)` integer tr				unfinished	0.0
+b-mehta/AharoniKorman	1	The statement which has been formally proved can be found at the bottom of `AharoniKorman/Counterexample.lean`, and reads as follows:	aharoni_korman_false	theorem	false	theorem	1.0
+b-mehta/ExponentialRamsey						no stated goal	0.0
+b-mehta/Polychromatic	1	A primary target is to show that for any set `S` of size 4, there is an `S`-polychromatic colouring in 3 colours.	HasPolychromColouring.card_le	theorem	false	theorem	1.0
+badly-drawn-wizards/noperthedron	1	An attempt at formalizing [A convex polyhedron without Rupert’s property](https://arxiv.org/pdf/2508.18475) in Lean4				unfinished	0.0
+BarinderBanwait/ramanujan_nagell	1	This project contains a Lean 4 / Mathlib formalization of the theorem, **complete modulo the computation of the discriminant of $\mathbb{Q}(\sqrt{-7})$ and the 	RamanujanNagell	theorem	false	theorem	1.0
+beetree/math_erdos_1112	1	- `erdos_1112`: `Question k d₁ d₂ ↔ k + 1 ≤ d₂`.				unfinished	0.0
+beetree/math_erdos_1112	2	- `erdos_1112_existence_bound`: `RatioWorks k d₁ d₂ (d₂ + 2)` above the threshold.	Erdos1112.Proof.existence_bound_reciprocal	theorem	false	theorem	0.3333333333333333
+beetree/math_erdos_1112	3	- `erdos_1112_strong_nonexistence`: below the threshold, every prescribed ratio sequence admits one sequence meeting the sumset of every admissible walk.	Erdos1112.Proof.Short.strong_nonexistence	theorem	false	theorem	0.3333333333333333
+beetree/math_erdos_1112	4	- `erdos_1112_int`: the dichotomy in the literal integer-ratio formulation.	Erdos1112.erdos_1112_int	theorem	false	theorem	0.3333333333333333
+bencinn/all-math						no stated goal	0.0
+Bergschaf/Localic-Caratheodory-Extensions	1	The key achievement of this project is the formal proof that the Carathéodory extension of measure on locales is both **strictly additive** and **μ-reducible**.	Measure.caratheodory.strictly_additive	theorem	false	theorem	0.5
+Bergschaf/Localic-Caratheodory-Extensions	2	The key achievement of this project is the formal proof that the Carathéodory extension of measure on locales is both **strictly additive** and **μ-reducible**.	Measure_μ_Reduction_eq_top	theorem	false	theorem	0.5
+bprzybocki/doubly-saturated	1	The script `checker_circulant_3t.py` serves to check Conjecture 2.	DoublySaturated.circulant_doubly_saturated_R4L	theorem	false	theorem	1.0
+BruceWestbury/certificates	1	The initial goal is certification of the F4 obstruction polynomial at `t = 16`.				unfinished	0.0
+BruceWestbury/certificates	2	The long-term goal is to extend this to: - E6 obstruction witnesses,				unfinished	0.0
+bsniegowski/lean-planar-graphs	1	Lean formalization of planar graphs, list colouring and Thomassen theorem (every planar graph is 5-choosable)				unfinished	0.0
+bsubercaseaux/EmptyHexagonLean	1	The main theorem is that every finite set of 30 or more points must contain a convex, empty 6-gon.	Geo.hole_6_theorem'	theorem	false	theorem	0.3333333333333333
+bsubercaseaux/EmptyHexagonLean	1	Naive defines the naive encoding and proves the main results based on it.	Geo.empty_kgon_naive	theorem	false	theorem	0.3333333333333333
+bsubercaseaux/EmptyHexagonLean	1	A Lean verification of the _Empty Hexagon Number_, obtained by a [recent breakthrough of Heule and Scheucher](https://arxiv.org/abs/2403.00737).	Geo.holeNumber_6	theorem	false	theorem	0.3333333333333333
+cboone/non-shannon-inequalities						no stated goal	0.0
+cboone/zhang-yeung-inequality	1	M1.5 is complete: the public `ZhangYeung.theorem2` is fully proved with no `sorry`.	ZhangYeung.theorem2	theorem	false	theorem	0.25
+cboone/zhang-yeung-inequality	2	M3 is complete: Theorem 3 of [@zhangyeung1998, §III eqs. 21-23], the headline Zhang-Yeung inequality and the first known non-Shannon-type linear inequality on S	ZhangYeung.zhangYeung	theorem	false	theorem	0.125
+cboone/zhang-yeung-inequality	2	M3 is complete: Theorem 3 of [@zhangyeung1998, §III eqs. 21-23], the headline Zhang-Yeung inequality and the first known non-Shannon-type linear inequality on S	ZhangYeung.zhangYeung_dual			unfinished	0.0
+cboone/zhang-yeung-inequality	2	M3 is complete: Theorem 3 of [@zhangyeung1998, §III eqs. 21-23], the headline Zhang-Yeung inequality and the first known non-Shannon-type linear inequality on S	ZhangYeung.zhangYeung_averaged	theorem	false	theorem	0.125
+cboone/zhang-yeung-inequality	3	M4 is complete: Theorem 4 of [@zhangyeung1998, §II eq. 26], the scientific payoff of the Zhang-Yeung inequality, is formalized in its exact closure form.	ZhangYeung.theorem4	theorem	false	theorem	0.25
+cboone/zhang-yeung-inequality	4	M5 is complete: Theorem 5 of [@zhangyeung1998, §III eqs. 27-28], the `n + 2`-variable Zhang-Yeung generalization, is formalized as the public theorems `theorem5	ZhangYeung.theorem5_averaged	theorem	false	theorem	0.25
+chriscamano/Formal_Lipschitz	1	"""Implementation of Theorem 2.2 of """"Metric Embeddings and Lipschitz Extentensions by Assaf Naor"""" page 5"""	LipschitzOnWith.extend_lp_infty	theorem	false	theorem	1.0
+chrisflav/pi1	1	The main result is `AlgebraicGeometry.FiniteEtale.galoisCategory` in [`Pi1.FundamentalGroup.Galois`](Pi1/FundamentalGroup/Galois.lean).	AlgebraicGeometry.FiniteEtale.galoisCategory	theorem	false	theorem	0.5
+chrisflav/pi1	2	We verify that if `X` is a connected scheme, the category of schemes finite étale over `X` is a Galois category and taking geometric fibers over a geometric poi	AlgebraicGeometry.FiniteEtale.fiberFunctor	theorem	false	theorem	0.5
+chrisflav/proetale	1	A long-term goal of this project is to formalise Theorem 5.6.2 in [BS13], which implies the following theorem:				unfinished	0.0
+Command-Master/lean-bourgain	1	The final result of this project is [bourgain_extractor_final](https://command-master.github.io/lean-bourgain/docs/Pseudorandom/Bourgain.html#bourgain_extractor	bourgain_extractor_final	theorem	false	theorem	0.5
+Command-Master/lean-bourgain	2	The purpose of this repository is to formalize the Bourgain extractor \[Bou05\], and as a part of that Szemeredi-Trotter in finite fields (\[BKT04\]), in Lean 4	ST_prime_field	theorem	false	theorem	0.5
+constantpi/Lean-QuantumInfo						no stated goal	0.0
+CuteSurtr/iwasawa-change-of-coordinates	1	The map is a bijection (`iwasawaEquiv`), a homeomorphism (`iwasawaHomeomorph`) and a diffeomorphism (`iwasawaDiffeomorph`).	IwasawaCoC.iwasawaEquiv	definition	false	definition	0.0
+CuteSurtr/iwasawa-change-of-coordinates	1	The map is a bijection (`iwasawaEquiv`), a homeomorphism (`iwasawaHomeomorph`) and a diffeomorphism (`iwasawaDiffeomorph`).	IwasawaCoC.iwasawaHomeomorph	definition	false	definition	0.0
+CuteSurtr/iwasawa-change-of-coordinates	1	The map is a bijection (`iwasawaEquiv`), a homeomorphism (`iwasawaHomeomorph`) and a diffeomorphism (`iwasawaDiffeomorph`).	IwasawaCoC.iwasawaDiffeomorph	definition	false	definition	0.0
+CuteSurtr/iwasawa-change-of-coordinates	2	The integration formula above is `map_iwasawaMap_haar` as an identity of measures and `lintegral_iwasawa` as an integral formula.	IwasawaCoC.Complete.map_iwasawaMap_haar	theorem	false	theorem	0.5
+CuteSurtr/iwasawa-change-of-coordinates	2	The integration formula above is `map_iwasawaMap_haar` as an identity of measures and `lintegral_iwasawa` as an integral formula.	IwasawaCoC.Complete.lintegral_iwasawa	theorem	false	theorem	0.5
+dagurtomas/LeanCondensed						no stated goal	0.0
+Danelnov/MV-Logics-and-Finitesatz	1	The main objective of this repository is the formalization of the following result, which connects the algebraic and geometric perspectives over finite fields. 	MvPolynomial.vanishingIdeal_zeroLocus_eq_ideal_sum	theorem	false	theorem	1.0
+DanielRrr/braided-dialogue-categories	1	In this library, I first of all try to formalise the basic concepts related to dialogue category. A dialogue category itself is defined as a typeclass:				unfinished	0.0
+DennisTsar/spinpossible-lean	1	An ongoing formalization of The Mathematics of Spinpossible				unfinished	0.0
+dglasscockUML/NSF_LEAPS	1	In this paper, we generalize these facts to semigroup actions: for minimal actions of commutative semigroups, the regionally proximal and equicontinuous structu	RPIntro.RPTheoremA	theorem	false	theorem	0.3333333333333333
+dglasscockUML/NSF_LEAPS	2	We also develop the machinery of natural extensions for commutative semigroup actions that act by surjections, concluding that the maximal equicontinuous factor	RPIntro.RPTheoremsEandF	theorem	false	theorem	0.3333333333333333
+dglasscockUML/NSF_LEAPS	3	Our main result shows that sets which have non-empty intersection with all difference subsets of a commutative semigroup possess local Bohr structure.	DeltaIntro.DeltaTheoremA	theorem	false	theorem	0.3333333333333333
+dhyan-aranha/Monsky	1	It is possible to dissect a square into n triangles of equal area if and only if n is not zero and even.				unfinished	0.0
+DhyeyMavani2003/chip-firing-with-lean	1	- **`RiemannRochForGraphs`**: The **main** formalization of the Riemann-Roch theorem for graphs.	riemann_roch_for_graphs	theorem	false	theorem	1.0
+dibbi2001/Formalizing-the-Consistency-of-Syntax-Theory						no stated goal	0.0
+dozenalist/Partitions-mod-p	1	The primary goal of this project was to formalize the first section of [this paper](https://people.math.sc.edu/boylan/reprints/nomoreramafinal.pdf) by Ahlgren a	MainResult_verbose	theorem	false	theorem	1.0
+dwLG00/szemeredi	1	Szemerédi's Theorem is a theorem in combinatorics that states that if one has a subset of the natural numbers whose sparseness is bounded above, then it contain				unfinished	0.0
+eiKeViN/Lean-LiebConcavity	1	This is a **Lean 4** formalization of **Lieb's concavity theorem**, a key result in quantum information theory, together with its relatives Lieb's extension the	LiebConcavity_matrix	theorem	true	unfinished	0.0
+eiKeViN/Lean-LiebConcavity	2	This is a **Lean 4** formalization of **Lieb's concavity theorem**, a key result in quantum information theory, together with its relatives Lieb's extension the	LiebExtension	theorem	true	unfinished	0.0
+eiKeViN/Lean-LiebConcavity	2	This is a **Lean 4** formalization of **Lieb's concavity theorem**, a key result in quantum information theory, together with its relatives Lieb's extension the	LiebExtension_matrix	theorem	true	unfinished	0.0
+eiKeViN/Lean-LiebConcavity	3	This is a **Lean 4** formalization of **Lieb's concavity theorem**, a key result in quantum information theory, together with its relatives Lieb's extension the	AndoConvexity_matrix	theorem	true	unfinished	0.0
+ElVec1o/moving-sofa-local-max	1	**Main theorem.** $\mathcal D=\{$gauge$\}\cap\{$(RC)$\}\cap\{c_y\le\tfrac12\}\cap\{$sign cell$\}$ is convex, contains $\Sigma$, and $\lvert T\rvert\le A_R^\ast$	MovingSofa.rc_convex	theorem	false	theorem	0.1111111111111111
+ElVec1o/moving-sofa-local-max	1	**Main theorem.** $\mathcal D=\{$gauge$\}\cap\{$(RC)$\}\cap\{c_y\le\tfrac12\}\cap\{$sign cell$\}$ is convex, contains $\Sigma$, and $\lvert T\rvert\le A_R^\ast$	MovingSofa.sigma_in_dstar	theorem	false	theorem	0.1111111111111111
+ElVec1o/moving-sofa-local-max	1	**Main theorem.** $\mathcal D=\{$gauge$\}\cap\{$(RC)$\}\cap\{c_y\le\tfrac12\}\cap\{$sign cell$\}$ is convex, contains $\Sigma$, and $\lvert T\rvert\le A_R^\ast$	MovingSofa.cap_upper	theorem	false	theorem	0.1111111111111111
+ElVec1o/moving-sofa-local-max	2	**Stability.** $\lvert T\rvert\le A_R^\ast-\tfrac{73}{100}\lVert\eta\rVert^2_{L^2(0,\pi)}$, from row 54	MovingSofa.strict_survives	theorem	false	theorem	0.3333333333333333
+ElVec1o/moving-sofa-local-max	3	**Uniqueness.** $\Sigma$ is the unique ambidextrous sofa of area $A_R^\ast$ with cap data in $\mathcal D$	MovingSofa.strictMax_cover	theorem	false	theorem	0.3333333333333333
+ElVec1o/pythagorean-reflection-sequence	1	This repository contains the proof that the universality is **sharp**: it holds exactly through depth 32 and then, for every algebraic shape, breaks.				unfinished	0.0
+ElVec1o/pythagorean-reflection-sequence	2	That generic group is **virtually the lamplighter `ℤ ≀ ℤ`**: amenable, of exponential growth, and *not finitely presentable* (which explains why Knuth–Bendix co				unfinished	0.0
+ElVec1o/pythagorean-reflection-sequence	3	The right-corner orthoscheme reflection group in ℝⁿ with pairwise distinct legs has asymptotic ratio `r_n = 1 + 2·cos(2π/(n+3))`.				unfinished	0.0
+ElVec1o/pythagorean-reflection-sequence	4	For pairwise distinct legs in every dimension `n ≥ 3`, the affine representation is faithful, via the uniform Schur-complement identity `det Q_n = −∏ a_i²` and 				unfinished	0.0
+ElVec1o/pythagorean-reflection-sequence	5	`A396406` admits no constant-coefficient linear recurrence of order ≤ 21, no holonomic recurrence within `(order+1)(deg+1) ≤ 32`, and no algebraic equation with				unfinished	0.0
+emilyriehl/infinity-cosmos	1	This motivates the notion of an $\infty$-\emph{cosmos}, which axiomatizes the universe in which $\infty$-categories live as objects.	CategoryTheory.InfinityCosmos	inductive	false	definition	0.0
+emilyriehl/infinity-cosmos	2	The homotopy 2-category is a strict 2-category --- like the 2-category of categories, functors, and natural transformations	CategoryTheory.instBicategory_infinityCosmos	definition	false	definition	0.0
+emilyriehl/infinity-cosmos	2	The homotopy 2-category is a strict 2-category --- like the 2-category of categories, functors, and natural transformations	CategoryTheory.instCategoryStruct_infinityCosmos	definition	false	definition	0.0
+emilyriehl/infinity-cosmos	2	The homotopy 2-category is a strict 2-category --- like the 2-category of categories, functors, and natural transformations	CategoryTheory.instCategory_infinityCosmos	definition	false	definition	0.0
+emilyriehl/infinity-cosmos	2	The homotopy 2-category is a strict 2-category --- like the 2-category of categories, functors, and natural transformations	CategoryTheory.instStrict_infinityCosmos	theorem	false	theorem	1.0
+erdOne/REqualsT						no stated goal	0.0
+erichou1/cofinite-derivative-zeros	1	It gives a bounded-coefficient construction of a transcendental entire function whose sufficiently high derivatives have a zero in every nonempty open subset of	CofiniteDerivatives.exists_transcendental_entire_with_cofinite_derivative_zeros	theorem	false	theorem	0.5
+erichou1/cofinite-derivative-zeros	1	It gives a bounded-coefficient construction of a transcendental entire function whose sufficiently high derivatives have a zero in every nonempty open subset of	CofiniteDerivatives.exists_transcendental_entire_with_explicit_derivative_zeros	theorem	false	theorem	0.5
+erichou1/cofinite-derivative-zeros	2	The resulting deterministic growth bound yields a counterexample to Theorem 1 of Boas and Reddy, *Bull. Amer. Math. Soc.* 79 (1973), as printed.				unfinished	0.0
+ericluap/AutLinOrd						no stated goal	0.0
+evitchev/integrable-boundary-certificates	1	Exact-arithmetic engines and machine certificates for the results of *Commuting integrals of motion for free bosonic CFTs revisited: certified densities, spectr				unfinished	0.0
+evitchev/integrable-boundary-certificates	2	Exact-arithmetic engines and machine certificates for the results of ... *The enhanced odd-spin tower at c = 1 is quantum KdV at c_{1,4} = -25/2: identification				unfinished	0.0
+evitchev/integrable-boundary-certificates	3	`thm1_mellin` | The opers (Theorem 1) | The formal Mellin identities, symbolically in a, for deg L = 1, 2, 3, with negative controls, for sigma = n/a > 0 ... | 	IntegrableBoundary.OperMellin.T_monomial	theorem	false	theorem	0.08333333333333333
+evitchev/integrable-boundary-certificates	3	`thm1_mellin` | The opers (Theorem 1) | The formal Mellin identities, symbolically in a, for deg L = 1, 2, 3, with negative controls, for sigma = n/a > 0 ... | 	IntegrableBoundary.OperMellin.I0	theorem	false	theorem	0.08333333333333333
+evitchev/integrable-boundary-certificates	3	`thm1_mellin` | The opers (Theorem 1) | The formal Mellin identities, symbolically in a, for deg L = 1, 2, 3, with negative controls, for sigma = n/a > 0 ... | 	IntegrableBoundary.OperMellin.I3	theorem	false	theorem	0.08333333333333333
+evitchev/integrable-boundary-certificates	3	`thm1_mellin` | The opers (Theorem 1) | The formal Mellin identities, symbolically in a, for deg L = 1, 2, 3, with negative controls, for sigma = n/a > 0 ... | 	IntegrableBoundary.OperMellin.I4	theorem	false	theorem	0.08333333333333333
+evitchev/integrable-boundary-certificates	4	`thm2_ward` | Verification (Theorem 2) | The closed-form first-order WKB formula G1 equals the Ward-derived loss-one ratios identically in (a, K, t) for all thr	IntegrableBoundary.WardLossOne.g1_ward_sol1_ratio	theorem	false	theorem	0.08333333333333333
+evitchev/integrable-boundary-certificates	4	`thm2_ward` | Verification (Theorem 2) | The closed-form first-order WKB formula G1 equals the Ward-derived loss-one ratios identically in (a, K, t) for all thr	IntegrableBoundary.WardLossOne.g1_ward_sol2_ratio	theorem	false	theorem	0.08333333333333333
+evitchev/integrable-boundary-certificates	4	`thm2_ward` | Verification (Theorem 2) | The closed-form first-order WKB formula G1 equals the Ward-derived loss-one ratios identically in (a, K, t) for all thr	IntegrableBoundary.WardLossOne.g1_ward_sol3	theorem	false	theorem	0.08333333333333333
+evitchev/integrable-boundary-certificates	4	`thm2_ward` | Verification (Theorem 2) | The closed-form first-order WKB formula G1 equals the Ward-derived loss-one ratios identically in (a, K, t) for all thr	IntegrableBoundary.WardLossOne.g1_ward_sol3_ratio	theorem	false	theorem	0.08333333333333333
+evitchev/integrable-boundary-certificates	5		IntegrableBoundary.Theorem3FrozenLattice.lattice_clause_of_difference_clause	theorem	false	theorem	0.16666666666666666
+evitchev/integrable-boundary-certificates	5		IntegrableBoundary.Theorem3Intertwining.prop1_monomial	theorem	false	theorem	0.16666666666666666
+fairflow/lax-logic-in-lean	1	A Lean 4 implementation of the paper [Propositional Lax Logic](https://www.sciencedirect.com/science/article/pii/S0890540197926274) by Matt Fairtlough and Micha				unfinished	0.0
+fbarroero/heights						no stated goal	0.0
+FordUniver/multicolorramsey	1	For each $r \ge 2$, there exists $\delta = \delta(r) > 0$ such that \begin{equation*} R_r(k) \le e^{-\delta k} r^{rk} \end{equation*} for all sufficiently large				unfinished	0.0
+fpvandoorn/carleson	1	One phrasing is that if you have a continuous periodic function `f : ℝ → ℝ` then the Fourier series of `f` converges pointwise to `f` almost everywhere.	classical_carleson	theorem	true	unfinished	0.0
+fpvandoorn/carleson	2	This generalization proves the boundedness of a generalized Carleson operator on [doubling metric measure spaces](https://florisvandoorn.com/carleson/docs/Carle	two_sided_metric_carleson	theorem	true	unfinished	0.0
+fpvandoorn/carleson	2	This generalization proves the boundedness of a generalized Carleson operator on [doubling metric measure spaces](https://florisvandoorn.com/carleson/docs/Carle	metric_carleson	theorem	true	unfinished	0.0
+FrankieLiu20/function-correcting-codes	1	The paper introduces *function-correcting codes with data protection*: systematic encodings that protect the data against `t_d` errors and a function `f` of the	FCC.optimalRedundancy_eq_fdm	theorem	false	theorem	0.5
+FrankieLiu20/function-correcting-codes	2	The paper introduces *function-correcting codes with data protection*: systematic encodings that protect the data against `t_d` errors and a function `f` of the	FCC.optimalRedundancyData_eq_of	theorem	false	theorem	0.5
+FrankieNC/2DKakeyaConjecture	1	The central aim of this project is the formalisation of the Kakeya conjecture in the plane within the Lean theorem prover.				unfinished	0.0
+FrankieNC/2DKakeyaConjecture	2	This project's main focus was formalising the existence of a Besicovitch set in $\mathbb{R}^2$.	exists_isBesicovitch	theorem	false	theorem	0.5
+FrankieNC/2DKakeyaConjecture	2	This project's main focus was formalising the existence of a Besicovitch set in $\mathbb{R}^2$.	Besicovitch.exists_isBesicovitch_fin	theorem	false	theorem	0.5
+gaetanserre/Lean-LIPO	1	Lean formalization of the proof on the upper bound of the probability for LIPO to reject a candidate.	measure_reject_le	theorem	false	theorem	1.0
+gaetanserre/LipoCons	1	Lean formalization of the Proposition 3 of the the paper Global optimization of Lipschitz functions, Malherbe C. and Vayatis N., 2017.	sample_iff_consistent	theorem	false	theorem	1.0
+gaetanserre/SBS-Proofs						no stated goal	0.0
+gdahia/DenseSetsWithoutLargeSumsets	1	**Theorem 1** (Theorem 1.1 of the paper, `exists_dense_subset_forall_add_not_subset`).	DenseSetsWithoutLargeSumsets.exists_dense_subset_forall_add_not_subset	theorem	false	theorem	0.16666666666666666
+gdahia/DenseSetsWithoutLargeSumsets	2	**Theorem 2** (Corollary 1.2 of the paper, `exists_forall_phi_div_log_mem_Icc`).	DenseSetsWithoutLargeSumsets.exists_forall_phi_div_log_mem_Icc	theorem	false	theorem	0.16666666666666666
+gdahia/DenseSetsWithoutLargeSumsets	3	**Theorem 3** (Corollary C of Hernández and Hetzel, `one_div_log_one_div_le_liminf_phi_div_log`).	DenseSetsWithoutLargeSumsets.one_le_liminf_phi_mul_log_div_log	theorem	false	theorem	0.16666666666666666
+gdahia/DenseSetsWithoutLargeSumsets	4	**Theorem 4** (`limsup_phi_div_log_le_three_div_log_one_div`).	DenseSetsWithoutLargeSumsets.limsup_phi_div_log_le_three_div_log_one_div	theorem	false	theorem	0.16666666666666666
+gdahia/DenseSetsWithoutLargeSumsets	5	**Theorem 5** (Conjecture 4.10 of Kra, Moreira, Richter and Robertson, `limsup_phi_div_log_lt_top_and_liminf_phi_div_log_pos`).	DenseSetsWithoutLargeSumsets.limsup_phi_div_log_lt_top_and_liminf_phi_div_log_pos	theorem	false	theorem	0.16666666666666666
+gdahia/DenseSetsWithoutLargeSumsets	6	**Theorem 6** (Question 4.12 of Kra, Moreira, Richter and Robertson, `tendsto_phi_div_log_nhds_zero_of_tendsto_nhds_zero`).	DenseSetsWithoutLargeSumsets.tendsto_phi_div_log_nhds_zero_of_tendsto_nhds_zero	theorem	false	theorem	0.16666666666666666
+girving/bottcher	1	Verified computation of the Böttcher series of the Mandelbrot set: the power series around infinity of the analytic homeomorphism from the complement of the clo	spray	definition	false	definition	0.0
+girving/bottcher	1	Verified computation of the Böttcher series of the Mandelbrot set: the power series around infinity of the analytic homeomorphism from the complement of the clo	approx_spray	theorem	false	theorem	1.0
+girving/ray	1	Let $E$ be a separable Banach space, and $f : \mathbb{C}^2 \to E$ a function which is analytic along each axis at each point in an open set $S \subset \mathbb{C	osgood	theorem	false	theorem	0.2
+girving/ray	2	Let $f : \mathbb{C} \to \mathbb{C}$ be analytic with a monic superattracting fixpoint at 0, so that $f(z) = z^d + O(z^{d+1})$. Then there is an analytic $b : \m	bottcherNear_eqn	theorem	false	theorem	0.06666666666666667
+girving/ray	2	Let $f : \mathbb{C} \to \mathbb{C}$ be analytic with a monic superattracting fixpoint at 0, so that $f(z) = z^d + O(z^{d+1})$. Then there is an analytic $b : \m	bottcherNear_analytic	theorem	false	theorem	0.06666666666666667
+girving/ray	2	Let $f : \mathbb{C} \to \mathbb{C}$ be analytic with a monic superattracting fixpoint at 0, so that $f(z) = z^d + O(z^{d+1})$. Then there is an analytic $b : \m	bottcherNear_analytic_c	theorem	false	theorem	0.06666666666666667
+girving/ray	3	Then $b(z)$ can be analytically continued throughout the postcritical region $P = \{z | \phi(z) < \phi^\ast\}$, and gives an analytic homeomorphism from $P$ to 	Super.bottcher_eq_bottcherNear	theorem	false	theorem	0.1
+girving/ray	3	Then $b(z)$ can be analytically continued throughout the postcritical region $P = \{z | \phi(z) < \phi^\ast\}$, and gives an analytic homeomorphism from $P$ to 	Super.bottcher_mAnalyticOn	theorem	false	theorem	0.1
+girving/ray	3	Then $b(z)$ can be analytically continued throughout the postcritical region $P = \{z | \phi(z) < \phi^\ast\}$, and gives an analytic homeomorphism from $P$ to 	Super.homeomorph	definition	false	definition	0.0
+girving/ray	3	Then $b(z)$ can be analytically continued throughout the postcritical region $P = \{z | \phi(z) < \phi^\ast\}$, and gives an analytic homeomorphism from $P$ to 	Super.homeomorphSlice	definition	false	definition	0.0
+girving/ray	4	Let $M_d \subset \mathbb{S}$ be the [Multibrot set](https://en.wikipedia.org/wiki/Multibrot_set) for the family $f_c(z) = z^d + c$, viewed as a subset of the Ri	multibrotPost	theorem	false	theorem	0.1
+girving/ray	4	Let $M_d \subset \mathbb{S}$ be the [Multibrot set](https://en.wikipedia.org/wiki/Multibrot_set) for the family $f_c(z) = z^d + c$, viewed as a subset of the Ri	bottcherMAnalytic	theorem	false	theorem	0.1
+girving/ray	4	Let $M_d \subset \mathbb{S}$ be the [Multibrot set](https://en.wikipedia.org/wiki/Multibrot_set) for the family $f_c(z) = z^d + c$, viewed as a subset of the Ri	bottcherHomeomorph	definition	false	definition	0.0
+girving/ray	5	Each Multibrot set $M_d$ and its complement $\mathbb{S} - M_d$ are corrected, including the Mandelbrot set $M = M_2$.	isConnected_multibrot	theorem	false	theorem	0.05
+girving/ray	5	Each Multibrot set $M_d$ and its complement $\mathbb{S} - M_d$ are corrected, including the Mandelbrot set $M = M_2$.	isConnected_compl_multibrot	theorem	false	theorem	0.05
+girving/ray	5	Each Multibrot set $M_d$ and its complement $\mathbb{S} - M_d$ are corrected, including the Mandelbrot set $M = M_2$.	isConnected_mandelbrot	theorem	false	theorem	0.05
+girving/ray	5	Each Multibrot set $M_d$ and its complement $\mathbb{S} - M_d$ are corrected, including the Mandelbrot set $M = M_2$.	isConnected_compl_mandelbrot	theorem	false	theorem	0.05
+gleachkr/Completeness-For-Fine-Semantics	1	This repository contains a formally verified proof that a semantics in the style of Fine's 1974 [Models For Entailment](https://www-jstor-org.er.lib.k-state.edu	systemBSoundness	definition	false	theorem	0.5
+gleachkr/Completeness-For-Fine-Semantics	2	This repository contains a formally verified proof that a semantics in the style of Fine's 1974 [Models For Entailment](https://www-jstor-org.er.lib.k-state.edu	systemBCompleteness	theorem	false	theorem	0.5
+guptbot/free_will_lean	1	A formal proof of the Kochen-Specker paradox using Lean 4 and using Mathlib, laying the core mathematical groundwork for Conway and Kochen's Strong Free Will Th	FreeWillLean.kochen_specker	theorem	false	theorem	1.0
+gw90/GraphsAndDiscreteDirichletSpaces						no stated goal	0.0
+henry314159/Algebraic-Semantics-for-Goedel-Logic						no stated goal	0.0
+HLXY-420/GuthKatzJointTheorem	1	Simple algebraic rearrangement yields the final theorem: $|J| \le 3^{3/2} |L|^{3/2}$.	joints_conjecture	theorem	false	theorem	1.0
+hyeoniuwu/CiL	1	Specification and construction of the use function.	Oracle.Single.use			unfinished	0.0
+hyeoniuwu/CiL	2	Specification and construction of evaluation with finite strings as oracles.	Oracle.Single.evals			unfinished	0.0
+hyeoniuwu/CiL	3	Specification and construction of the KP54 construction procedure, along with a proof of KP54.	KP54.KP54	definition	false	definition	0.0
+hyeoniuwu/CiL	3	Specification and construction of the KP54 construction procedure, along with a proof of KP54.	KP54.ex_incomparable_sets	theorem	false	theorem	0.5
+hyeoniuwu/CiL	4	Specification and construction of simple sets.	exists_simple_set	theorem	false	theorem	0.5
+hyeoniuwu/CiL	5	Specification and construction of a low simple set. (WIP.)				unfinished	0.0
+ibrahimmian36/centurion	1	Any covering of ℤ by finitely many congruence classes with distinct odd moduli > 1 has lcm > 10000.				unfinished	0.0
+ibrahimmian36/centurion	2	together with the transport of this statement to the official `StrictCoveringSystem ℤ` formulation of `erdos_7` in [google-deepmind/formal-conjectures](https://				unfinished	0.0
+ibrahimmian36/Karanos	1	A proof, checked by the Lean 4 kernel, that the group Γ = ⟨a, b | a b a² b⁻¹ a² b⁻², a b³ a b⁴ a⁻¹ b⟩ does not have the unique-product property: theorem gamma_n	Karanos.gamma_not_uniqueProds	theorem	false	theorem	1.0
+ImperialCollegeLondon/FLT	1	An ongoing multi-author open source project to formalise a proof of Fermat's Last Theorem in the Lean theorem prover.	FLT.Wiles_Taylor_Wiles	theorem	true	unfinished	0.0
+ImperialCollegeLondon/FLT	1	An ongoing multi-author open source project to formalise a proof of Fermat's Last Theorem in the Lean theorem prover.	PNat.pow_add_pow_ne_pow	theorem	true	unfinished	0.0
+Isaac-Wei-2026/sun-A000984-irreducibility	1	A proof that the polynomial `sum_{k=0}^{n} C(2k,k) x^k` is irreducible over **Q** for every `n >= 1`.	sun_A000984	theorem	false	theorem	1.0
+Ivan-Sergeyev/seymour	1	The goal of this project is to formally verify Seymour's decomposition theorem for regular matroids in Lean 4.	Matroid.isRegular_iff_isGood	theorem	true	unfinished	0.0
+James-Oswald/Relevant-Logic-Lean	1	Basic Model theory & Proof theory & Soundness Proof for the Relevance Logic B	RM_sound	theorem	false	theorem	1.0
+James-Oswald/suszko						no stated goal	0.0
+jcommelin/lean-ctt-snapshot						no stated goal	0.0
+jcpaik/erdos-tuza-valtr	1	The main theorem $E(n, 4, n) \leq \binom{n-1}{2} + 2$ is stated and verified as `theorem main` in the file `Main/Main.lean`.				unfinished	0.0
+jcreedcmu/Noperthedron	1	This is a collaborative project to write a Lean 4 proof that the Noperthedron does not have the Rupert property.	nopert_not_rupert	theorem	true	unfinished	0.0
+jeffrey-dot-li/lean-homology						no stated goal	0.0
+jfab20/BallRivoal	1	This is an attempt to formalize the Ball Rivoal Theorem in Lean4, which states that there are infinitely many $k \in \mathbb{N}$ such that $\zeta(2 k + 1)$ is i	main	definition	false	definition	0.0
+jiajunma/geothetalean						no stated goal	0.0
+JilinWang326/Begriffsschrift-in-lean	1	In particular, our main goal is to formalize the independence proof of the formulas ¬¬A ≡ A, (A ⊃ B) ⊃ (B ⊃ A) ⊃ (A ≡ B), and ¬(A ≡ ¬B) ⊃ (A ≡ B) with respect t	test	theorem	false	theorem	0.3333333333333333
+JilinWang326/Begriffsschrift-in-lean	2	In particular, our main goal is to formalize the independence proof of the formulas ¬¬A ≡ A, (A ⊃ B) ⊃ (B ⊃ A) ⊃ (A ≡ B), and ¬(A ≡ ¬B) ⊃ (A ≡ B) with respect t	test	theorem	false	theorem	0.3333333333333333
+JilinWang326/Begriffsschrift-in-lean	3	In particular, our main goal is to formalize the independence proof of the formulas ¬¬A ≡ A, (A ⊃ B) ⊃ (B ⊃ A) ⊃ (A ≡ B), and ¬(A ≡ ¬B) ⊃ (A ≡ B) with respect t	test	theorem	false	theorem	0.3333333333333333
+JilinWang326/Int-complete						no stated goal	0.0
+jingxiangma/AxiomaticGW	1	primary GW classes for every stable `(g, S)` and every effective curve class;	AxiomaticGW.GromovWittenTheory	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	2	separating and nonseparating gluing, the flat unit, grading, virtual dimension, effectivity, and the divisor axiom;	AxiomaticGW.CohFT	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	2	separating and nonseparating gluing, the flat unit, grading, virtual dimension, effectivity, and the divisor axiom;	AxiomaticGW.GWDivisorAxiom	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	2	separating and nonseparating gluing, the flat unit, grading, virtual dimension, effectivity, and the divisor axiom;	AxiomaticGW.EffectiveCurveMonoid	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	3	descendant insertions indexed by arbitrary powers of stable-map `psi`-classes;	AxiomaticGW.StableMapDescendants	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	4	ancestor insertions using stable-curve `psi`-classes, together with the descendant--ancestor comparison;	AxiomaticGW.CohFT.ancestor	definition	false	definition	0.0
+jingxiangma/AxiomaticGW	4	ancestor insertions using stable-curve `psi`-classes, together with the descendant--ancestor comparison;	AxiomaticGW.GromovWittenTheory.ancestorClass	definition	false	definition	0.0
+jingxiangma/AxiomaticGW	4	ancestor insertions using stable-curve `psi`-classes, together with the descendant--ancestor comparison;	AxiomaticGW.DescendantAncestorComparison	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	5	a beta-preserving Novikov completion over a positive locally finite effective curve-class monoid;	AxiomaticGW.NovikovSeries	definition	false	definition	0.0
+jingxiangma/AxiomaticGW	5	a beta-preserving Novikov completion over a positive locally finite effective curve-class monoid;	AxiomaticGW.EffectiveCurveMonoid	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	6	all-genus descendant and ancestor genus potentials and total free energies;	AxiomaticGW.GWPotentials	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	6	all-genus descendant and ancestor genus potentials and total free energies;	AxiomaticGW.totalFreeEnergy	definition	false	definition	0.0
+jingxiangma/AxiomaticGW	7	string, dilaton, divisor, splitting, genus-reduction, and tautological relations whenever the required abstract geometric operations are present.	AxiomaticGW.DescendantEquationLaws	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	7	string, dilaton, divisor, splitting, genus-reduction, and tautological relations whenever the required abstract geometric operations are present.	AxiomaticGW.DescendantStringDilatonLaws	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	7	string, dilaton, divisor, splitting, genus-reduction, and tautological relations whenever the required abstract geometric operations are present.	AxiomaticGW.DescendantDivisorLaw	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	7	string, dilaton, divisor, splitting, genus-reduction, and tautological relations whenever the required abstract geometric operations are present.	AxiomaticGW.UnstableDescendantConventions	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	8	no geometric proof of that relation or all-genus product enumeration is claimed.				unfinished	0.0
+jingxiangma/AxiomaticGW	9	The free strata module includes the exact named Getzler coefficient vector and a formal known-relations quotient, but no geometric proof of that relation or all	AxiomaticGW.GetzlerStrataEncoding	inductive	false	definition	0.0
+jingxiangma/AxiomaticGW	9	The free strata module includes the exact named Getzler coefficient vector and a formal known-relations quotient, but no geometric proof of that relation or all	AxiomaticGW.GetzlerStrataEncoding.relation_eq_zero	theorem	false	theorem	1.0
+jjdishere/CPAlgClosed	1	In this repo, we formalize in Lean 4 the result that the p-adic complex number field \(\mathbb{C}_p\) is algebraically closed.	PadicComplex.isAlgClosed	theorem	true	unfinished	0.0
+joelriou/lean-derived-categories	1	This project contains a Lean file LeanDerivedCategories.lean which accompanies the paper Formalization of derived categories in Lean/Mathlib by Joël Riou.	FormalizationOfDerivedCategories.instIsLocalizationHomotopyCategoryIntUpDerivedCategoryQhWSubcategoryAcyclic_leanDerivedCategories	definition	false	definition	0.0
+joelriou/reedy	1	the purpose of this project is to formalize the model category structure on the category of functors from a Reedy category to a model category, following the ap	HomotopicalAlgebra.ReedyStructure.FunctorCategory.instModelCategory	definition	false	definition	0.0
+joelriou/SdgCat						no stated goal	0.0
+joelriou/topcat-model-category	1	This project contains a formalization of the Quillen model category structure on the category of topological spaces.				unfinished	0.0
+jpbald93/artin-correlations	1	consecutive primes: if `g ≡ 20 (mod 40)` then `10` is a quadratic residue for exactly one of `p, p+g`, so they can never both be Artin base 10;	ArtinExclusion.not_both_artin	theorem	false	theorem	0.5
+jpbald93/artin-correlations	2	same prime: with `d = sqf(ab)`, no prime with `(d|p) = −1` is Artin for both `a` and `b`; if `sqf(c) = sqf(ab)` then no odd prime is Artin for all three.	ArtinExclusion.not_both_primitiveRoot_of_barring_character	theorem	false	theorem	0.25
+jpbald93/artin-correlations	2	same prime: with `d = sqf(ab)`, no prime with `(d|p) = −1` is Artin for both `a` and `b`; if `sqf(c) = sqf(ab)` then no odd prime is Artin for all three.	ArtinExclusion.not_all_three_nonresidue_of_primitiveRoot	theorem	false	theorem	0.25
+jsm28/AperiodicMonotilesLean	1	Proof of aperiodicity for the four-tile system in Section 5 of [hat], via that four-tile system forcing a combinatorial substitution tiling structure, and thus 				unfinished	0.0
+jsm28/AperiodicMonotilesLean	2	A series of computer-generated case analyses as described in [spectre] to show that {hat, turtle} is an aperiodic protoset in the context of that group of symme				unfinished	0.0
+jsm28/AperiodicMonotilesLean	3	The connection between geometric and discrete tilings for the hat, based on the series of more general lemmas in Appendix A of [hat], thereby showing the hat is				unfinished	0.0
+jsm28/AperiodicMonotilesLean	4	The family of aperiodic monotiles in Section 6 of [hat], including that all those tiles are closed topological disks and that the spectre is not aperiodic if re				unfinished	0.0
+jsm28/AperiodicMonotilesLean	5	The connection between geometric and discrete tilings for the spectre considered as Tile(1,1) with a restriction on the group of permitted isometries, thereby s				unfinished	0.0
+jsm28/AperiodicMonotilesLean	6	Aperiodicity of the spectre with C^1 curves for boundary segments, even when reflections are allowed (via mixing of reflected and unreflected copies of the tile				unfinished	0.0
+jt496/AESBrandt	1	This repository contains our formalization of Brandt's proof of the Andrásfai-Erdős-Sós theorem: `colorable_of_cliqueFree_lt_minDegree`	SimpleGraph.colorable_of_cliqueFree_lt_minDegree	theorem	false	theorem	1.0
+Julian-Kuelshammer/ExtensionClosedSubcategoriesOfAn						no stated goal	0.0
+kashiwabarakenji/avg-rare	1	For any functional preorder, the normalized degree sum (NDS) is non-positive.	AvgRare.MainStatement.main_nds_nonpos	theorem	false	theorem	1.0
+kashiwabarakenji/avg-rare	2	For any finite functional poset, the normalized degree sum (NDS) is non-positive.				unfinished	0.0
+kashiwabarakenji/frankl_lean	1	The main theorem of this study (stated as `theorem ideal_average_rarity` in `FranklMain.lean`) asserts that ideal families are always rare on average.	Frankl.ideal_average_rarity	theorem	false	theorem	1.0
+kbuzzard/ClassFieldTheory	1	An ongoing project to formalize the main theorems of local and global class field theory in the Lean theorem prover.				unfinished	0.0
+kbuzzard/ClassFieldTheory	2	An ongoing project to formalize the main theorems of local and global class field theory in the Lean theorem prover.				unfinished	0.0
+kbuzzard/Hochster						no stated goal	0.0
+kebekus/ProjectVD	1	With the formalization of Nevanlinna's First Main Theorem, the project has recently reached its first milestone.	ValueDistribution.FirstMainTheorem₂_qual	theorem	false	theorem	1.0
+kebekus/ProjectVD	2	Formalize the Theorem on Logarithmic Differentials				unfinished	0.0
+kebekus/ProjectVD	3	Formalize the [Second Main Theorem](https://en.wikipedia.org/wiki/Nevanlinna_theory#Second_fundamental_theorem)				unfinished	0.0
+KentaroKajiyama/SymmetricTensorProof	1	In `Verification/check.lean`, we perform rigorous rank calculations for the evidence embedding `p` over a finite field using formalized Gaussian Elimination.	GaussianElimination.rank_of_REF_eq_pivot_count	theorem	false	theorem	1.0
+KentaroKajiyama/SymmetricTensorProof	2	Regarding dependency evidence, we verify that for a specified graph $F \in \mathcal{C}_{n,t}$ and a circuit $C$, the condition $C \subseteq F$ holds and that th	Cnt.dependent_implies_not_sparse	theorem	true	unfinished	0.0
+KunhongDu/HoTT-Model						no stated goal	0.0
+laughinggas/padic-L-functions4						no stated goal	0.0
+lauramonk/FriedmanStrongConv	1	The aim of this project is to formalize a result related to the expansion of large random regular graphs, conjectured by Alon in 1986 and first proven by Friedm				unfinished	0.0
+leanprover-community/con-nf						no stated goal	0.0
+leanprover-community/flt-regular	1	The goal of this project is to prove Fermat's Last Theorem for [regular primes](https://en.wikipedia.org/wiki/Regular_prime) in [Lean](https://leanprover-commun	flt_regular	theorem	false	theorem	1.0
+leanprover-community/sphere-eversion	1	The Smale-Hirsch theorem and its above corollary follows from a more general theorem: the $h$-principle for open and ample first order differential relations (s	Gromov	theorem	false	theorem	0.3333333333333333
+leanprover-community/sphere-eversion	2	Using this vocabulary, we can state the Smale-Hirsch immersion theorem as saying that the relation of immersions satisfies all forms of the $h$-principle provid	Smale	theorem	false	theorem	0.3333333333333333
+leanprover-community/sphere-eversion	3	There is a homotopy of immersion of $𝕊^2$ into $ℝ^3$ from the inclusion map to the antipodal map $a \co q ↦ -q$.	sphere_eversion	theorem	false	theorem	0.3333333333333333
+LennyTaelman/light-condensed-injective	1	This repository adds a proof that non-empty light profinite spaces are injective objects in the category of light profinite spaces, a result due to Dustin Claus	LightProfinite.injective_of_light	definition	false	definition	0.0
+LeonardoSanBenitez/lattice-volume-interpolation-lean						no stated goal	0.0
+LidiaRR/LeanSensitivity						no stated goal	0.0
+lluiseriksson/lean-2d-yang-mills	1	The development proves the Haar/spherical measure bridge, the all-order orbital law, translated character convolution, the infinite heat-kernel semigroup, a two	Lean2dYangMills.su2HaarHalfTraceMeasure_eq_canonicalSphereCoordinate	theorem	false	theorem	0.03333333333333333
+lluiseriksson/lean-2d-yang-mills	1	The development proves the Haar/spherical measure bridge, the all-order orbital law, translated character convolution, the infinite heat-kernel semigroup, a two	Lean2dYangMills.su2CharacterChebyshev_convolution	theorem	false	theorem	0.03333333333333333
+lluiseriksson/lean-2d-yang-mills	1	The development proves the Haar/spherical measure bridge, the all-order orbital law, translated character convolution, the infinite heat-kernel semigroup, a two	Lean2dYangMills.su2HeatKernel_convolution	theorem	false	theorem	0.03333333333333333
+lluiseriksson/lean-2d-yang-mills	1	This repository is about the exactly soluble two-dimensional model: heat-kernel lattice Yang-Mills, Migdal subdivision self-similarity, exact Wilson loop area l	Lean2dYangMills.su2PlanarCellulationAmplitude_eq_heatKernel	theorem	false	theorem	0.03333333333333333
+lluiseriksson/lean-2d-yang-mills	1	The development proves the Haar/spherical measure bridge, the all-order orbital law, translated character convolution, the infinite heat-kernel semigroup, a two	Lean2dYangMills.heatKernel_character_series_eq	theorem	false	theorem	0.03333333333333333
+lluiseriksson/lean-2d-yang-mills	1	Every connected dual graph admits a valid elimination schedule; every valid schedule reduces to the heat kernel at total area; and any two schedules give exactl	Lean2dYangMills.SU2FaceEliminationSchedule.amplitude_eq_heatKernel_totalArea	theorem	false	theorem	0.03333333333333333
+lluiseriksson/lean-2d-yang-mills	2	This repository is about the exactly soluble two-dimensional model: heat-kernel lattice Yang-Mills, Migdal subdivision self-similarity, exact Wilson loop area l	Lean2dYangMills.migdal_self_similarity	theorem	false	theorem	0.06666666666666667
+lluiseriksson/lean-2d-yang-mills	2	The development proves the Haar/spherical measure bridge, the all-order orbital law, translated character convolution, the infinite heat-kernel semigroup, a two	Lean2dYangMills.su2Migdal_subdivision_invariant	theorem	false	theorem	0.06666666666666667
+lluiseriksson/lean-2d-yang-mills	2	The development proves the Haar/spherical measure bridge, the all-order orbital law, translated character convolution, the infinite heat-kernel semigroup, a two	Lean2dYangMills.su2Migdal_twoFace_merge	theorem	false	theorem	0.06666666666666667
+lluiseriksson/lean-2d-yang-mills	3	A public `SU2ConnectedDiskCellulation` contains no schedule choice and supplies a nontrivial `ExactAreaLawPackage`, the exact Casimir law, and normalization.	Lean2dYangMills.simpleLoop_areaLaw_exact	theorem	false	theorem	0.028571428571428574
+lluiseriksson/lean-2d-yang-mills	3	The development proves the Haar/spherical measure bridge, the all-order orbital law, translated character convolution, the infinite heat-kernel semigroup, a two	Lean2dYangMills.su2_exact_simpleLoop_areaLaw	theorem	false	theorem	0.028571428571428574
+lluiseriksson/lean-2d-yang-mills	3	A public `SU2ConnectedDiskCellulation` contains no schedule choice and supplies a nontrivial `ExactAreaLawPackage`, the exact Casimir law, and normalization.	Lean2dYangMills.su2ConnectedDisk_simpleLoop_areaLaw_exact	theorem	false	theorem	0.028571428571428574
+lluiseriksson/lean-2d-yang-mills	3	This repository is about the exactly soluble two-dimensional model: heat-kernel lattice Yang-Mills, Migdal subdivision self-similarity, exact Wilson loop area l	Lean2dYangMills.su2TreePlanar_simpleLoop_areaLaw_exact	theorem	false	theorem	0.028571428571428574
+lluiseriksson/lean-2d-yang-mills	3	This repository is about the exactly soluble two-dimensional model: heat-kernel lattice Yang-Mills, Migdal subdivision self-similarity, exact Wilson loop area l	Lean2dYangMills.su2ScheduledDisk_simpleLoop_areaLaw_exact	theorem	false	theorem	0.028571428571428574
+lluiseriksson/lean-2d-yang-mills	3	A public `SU2ConnectedDiskCellulation` contains no schedule choice and supplies a nontrivial `ExactAreaLawPackage`, the exact Casimir law, and normalization.	Lean2dYangMills.su2ConnectedDisk_wilsonExpectation_eq_casimir	theorem	false	theorem	0.028571428571428574
+lluiseriksson/lean-2d-yang-mills	3	A public `SU2ConnectedDiskCellulation` contains no schedule choice and supplies a nontrivial `ExactAreaLawPackage`, the exact Casimir law, and normalization.	Lean2dYangMills.su2TreePlanar_wilsonExpectation_eq_casimir	theorem	false	theorem	0.028571428571428574
+lluiseriksson/lean-2d-yang-mills	4	It does not claim Peter-Weyl, compact Lie heat-kernel convergence, or Levy/Sengupta continuum limits unless those inputs are supplied explicitly.	Lean2dYangMills.continuum_limit_statement	theorem	false	theorem	0.2
+lluiseriksson/lean-2d-yang-mills	4	A place to make every hard analytic input explicit as a hypothesis.	Lean2dYangMills.ContinuumLimitPackage	inductive	false	definition	0.0
+lluiseriksson/lean-2d-yang-mills	5	This repository is about the exactly soluble two-dimensional model: heat-kernel lattice Yang-Mills, Migdal subdivision self-similarity, exact Wilson loop area l	Lean2dYangMills.surfacePartitionFunction_eq_wittenZeta	theorem	false	theorem	0.06666666666666667
+lluiseriksson/lean-2d-yang-mills	5	This repository is about the exactly soluble two-dimensional model: heat-kernel lattice Yang-Mills, Migdal subdivision self-similarity, exact Wilson loop area l	Lean2dYangMills.wittenZeta_eq_tsum	theorem	false	theorem	0.06666666666666667
+lluiseriksson/lean-2d-yang-mills	5	This repository is about the exactly soluble two-dimensional model: heat-kernel lattice Yang-Mills, Migdal subdivision self-similarity, exact Wilson loop area l	Lean2dYangMills.wittenZeta_converges	theorem	false	theorem	0.06666666666666667
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.Forest	definition	false	definition	0.0
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.CKAlgebra	definition	false	definition	0.0
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.treeGenerator	definition	false	definition	0.0
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.forestMonomial	definition	false	definition	0.0
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.Forest.vertexCount	definition	false	definition	0.0
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.homogeneousSubmodule	definition	false	definition	0.0
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.IsHomogeneousVertexDegree	definition	false	definition	0.0
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.forestMonomial_mem_homogeneousSubmodule	theorem	false	theorem	0.3333333333333333
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.homogeneousSubmodule_mul_mem	theorem	false	theorem	0.3333333333333333
+lluiseriksson/lean-connes-kreimer	1	`ConnesKreimer.Basic` gives the no-sorry M0 core:	ConnesKreimer.one_mem_homogeneousSubmodule	theorem	false	theorem	0.3333333333333333
+lluiseriksson/lean-connes-kreimer	2	`Interfaces.lean` is the stable import surface for future consumers; it re-exports the closed M0 interface and explicit frontier hypotheses.				unfinished	0.0
+lluiseriksson/lean-connes-kreimer	3	`Interfaces.lean` is the stable import surface for future consumers; it re-exports the closed M0 interface and explicit frontier hypotheses.				unfinished	0.0
+lluiseriksson/lean-connes-kreimer	4	`Interfaces.lean` is the stable import surface for future consumers; it re-exports the closed M0 interface and explicit frontier hypotheses.				unfinished	0.0
+lluiseriksson/lean-zero-free-regions	1	**M0:** proved for finite polymer systems satisfying the mother repository's `YangMills.KP.KPCriterion`.	LeanZeroFreeRegions.Interfaces.zero_free_of_kp	theorem	false	theorem	1.0
+LodeVermeulen/Lean4_Bogdanovs_lemma	1	A lot of credit goes to Pjotr Buys for formalizing the majority of the main statement in `bogdanov_step.lean`, being that the union of two disjoint perfect matc	SimpleGraph.Subgraph.TwoMatchingsHamiltonian	theorem	false	theorem	1.0
+LordGoatius/planepartitions						no stated goal	0.0
+LucDuponcheelAtGitHub/coEndoYoneda	1	Pointfree CoYoneda lemmas for EndoFunctors of Functional Categories, proved as a `Lean` theorems.	CoEndoYoneda.coEndoYonedaEquiv	definition	false	definition	0.0
+LukeJ445/QWalkMixing	1	# Uniform Mixing on Quantum Walks	UniformMixing_switchingEquivalence	theorem	false	theorem	1.0
+M-Cotter/CCA-in-lean	1	Primarily, we aim to prove Macaulay's theorem about monomial ideals, which fully characterizes the Hilbert function of homogeneous ideals.				unfinished	0.0
+m4lvin/lean4-pdl	1	The aim is to prove that Propositional Dynamic Logic (PDL) has the Craig Interpolation property.	interpolation	theorem	true	unfinished	0.0
+mariainesdff/HassePrinciple	1	This repository contains an ongoing formalization of the Hasse-Minkowski theorem in Lean, one of the collaborative projects from the [Women in Numbers 7](https:	QuadraticForm.HasseMinkowski	theorem	true	unfinished	0.0
+mariainesdff/LocalClassFieldTheory	1	Formalization of local fields, and eventually LCFT				unfinished	0.0
+mariainesdff/LocalClassFieldTheory	2	Formalization of local fields, and eventually LCFT				unfinished	0.0
+mariainesdff/norm_extensions_lean_4	1	In this paper, we formalize in Lean 3 the definition of the $p$-adic analogue of the complex numbers, which is the field $\mathbb{C}_p$ of $p$-adic complex numb	PadicComplex	definition	false	definition	0.0
+mariainesdff/norm_extensions_lean_4	1	In this paper, we formalize in Lean 3 the definition of the $p$-adic analogue of the complex numbers, which is the field $\mathbb{C}_p$ of $p$-adic complex numb	PadicComplex.completeSpace	definition	false	definition	0.0
+mariainesdff/norm_extensions_lean_4	1	In this paper, we formalize in Lean 3 the definition of the $p$-adic analogue of the complex numbers, which is the field $\mathbb{C}_p$ of $p$-adic complex numb	PadicComplex.norm_extends	theorem	false	theorem	0.5
+mariainesdff/norm_extensions_lean_4	2	More generally, given a field $K$ complete with respect to a nonarchimedean real-valued norm, and an algebraic field extension $L/K$, we show that there is a un	spectralNorm_unique_field_norm_ext	theorem	false	theorem	0.16666666666666666
+mariainesdff/norm_extensions_lean_4	2	More generally, given a field $K$ complete with respect to a nonarchimedean real-valued norm, and an algebraic field extension $L/K$, we show that there is a un	spectralNorm	definition	false	definition	0.0
+mariainesdff/norm_extensions_lean_4	2	More generally, given a field $K$ complete with respect to a nonarchimedean real-valued norm, and an algebraic field extension $L/K$, we show that there is a un	spectralNorm_extends	theorem	false	theorem	0.16666666666666666
+mariainesdff/norm_extensions_lean_4	2	More generally, given a field $K$ complete with respect to a nonarchimedean real-valued norm, and an algebraic field extension $L/K$, we show that there is a un	spectralNorm_eq_algNormOfGalois	theorem	false	theorem	0.16666666666666666
+mariainesdff/norm_extensions_lean_4	3	Building on the definition of the $p$-adic complex numbers, we formalize the definition of the Fontaine period ring $B_{\text{HT}}$ and discuss some application	B_HT	definition	false	definition	0.0
+marozols/clifford-project	1	Proves that the Clifford group $\mathrm{C}(d)$ is isomorphic to the semidirect product $\mathrm{SL}(2, ℤ_d) \ltimes ℤ_d^2$.				unfinished	0.0
+mbkybky/QuillenSuslin	1	Any finitely generated projective module over the $R[x_1, \dots, x_n]$ is free, where $R$ is a principal ideal domain.	quillenSuslin	theorem	false	theorem	1.0
+mbouyack/angel-vs-devil	1	"""Formalization in Lean of the 2007 paper """"The Angel of Power 2 Wins"""" by Andras Mathe"""	the_angel_of_power_two_wins	theorem	false	theorem	1.0
+mckoen/quasicategory	1	The current goal is [0066](https://kerodon.net/tag/0066): the internal hom between quasi-categories is again a quasi-category.	SSet.fun_quasicat	theorem	true	unfinished	0.0
+mdnestor/Integrodifference	1	- [Long-time behavior of a class of biological models](https://doi.org/10.1137/0513028) by Weinberger (1982).	theorem_6_1	theorem	true	unfinished	0.0
+mdnestor/Integrodifference	2	- [Existence and stability of traveling wave solutions of a nonlinear integral operator](https://link.springer.com/article/10.1007/BF00276502) by Lui (1983).	prop_5_3	theorem	true	unfinished	0.0
+mdnestor/Integrodifference	2	- [Existence and stability of traveling wave solutions of a nonlinear integral operator](https://link.springer.com/article/10.1007/BF00276502) by Lui (1983).	prop_5_4	theorem	true	unfinished	0.0
+mdnestor/Integrodifference	3	- [Integrodifference equations, Allee effects, and invasions](https://doi.org/10.1007/s002850100116) by Wang, Kot, Neubert (2002).	WangKotNeubert	theorem	true	unfinished	0.0
+mdnestor/Integrodifference	4	- [Wave speed and critical patch size for integro-difference equations with a strong Allee effect](https://link.springer.com/article/10.1007/s00285-022-01814-3)				unfinished	0.0
+mfornet/busybeaver	1	The idea is to have an executable that allows querying and computing busy beaver values, as well as a playground to play with TMs.	TM.Busybeaver.BBCompute	definition	false	definition	0.0
+mfornet/busybeaver	1	The idea is to have an executable that allows querying and computing busy beaver values, as well as a playground to play with TMs.	TM.Busybeaver.BBCompute.correct_complete	theorem	false	theorem	1.0
+mfornet/busybeaver	2	The objective is to merge deciders and their proof of correctness.	looperDecider	definition	false	definition	0.0
+mfornet/busybeaver	2	The objective is to merge deciders and their proof of correctness.	TM.translatedCyclerDecider	definition	false	definition	0.0
+mgignoux/lean4-gl-coalgebras	1	This project is a Lean 4 formalization of Craig interpolation for Gödel-Löb provability logic (GL).	interpolation	theorem	false	theorem	1.0
+MichaelStollBayreuth/Weights	1	The first main result formalized here is that there is a *unique* minimal complete set of weights, which is given by the set `Weight.M n d` of all normalized we	Weight.M_is_minimal	theorem	false	theorem	0.25
+MichaelStollBayreuth/Weights	1	The first main result formalized here is that there is a *unique* minimal complete set of weights, which is given by the set `Weight.M n d` of all normalized we	Weight.M_is_unique	theorem	false	theorem	0.25
+MichaelStollBayreuth/Weights	2	The second main result is a proof of **Theorem 1.6** in the paper, which says that in the case $n = 2$, the weights in a minimal complete set of normalized weig	Weight.theorem_1_6	theorem	false	theorem	0.5
+mik-jozef/etst						no stated goal	0.0
+Mirebeau/2026_LEAN_GuaranteedSubsol						no stated goal	0.0
+mirjanic/wam_lean	1	The main statement is in `DivergencePow2.lean`.	wam_of_pow2_triples_diverges	theorem	false	theorem	1.0
+mistarro/local-rings	1	`isLocalElement_integral`: if a local element `a` of an `F`-algebra `A` is integral then it belongs to a finite-dimensional local `F`-subalgebra of `A`.				unfinished	0.0
+mistarro/local-rings	2	`local_if_all_local`: if all elements of an `F`-algebra are local then the algebra is local.	IsLocalRing.of_all_isLocalElement	theorem	false	theorem	0.25
+mistarro/local-rings	3	`isLocalAlgebra_if_isLocallyGenerated`: generic theorem used to reduce: given `hPQ`: proof that `P F A` implies `Q F K` given a surjective `f : A →ₐ[F] K`; `hKK	IsLocalRing.of_isLocallyGenerated	theorem	false	theorem	0.25
+mistarro/local-rings	4	`isLocalRing_if_isLocallyGenerated_findim`: a finite-dimensional algebra is local if it is locally generated.	IsLocalRing.of_isLocallyGenerated_of_finiteDimensional	theorem	false	theorem	0.25
+mistarro/local-rings	5	`isLocalRing_if_isLocallyGenerated_integral`: an integral (equivalently algebraic) algebra is local if it is locally generated.	IsLocalRing.of_isLocallyGenerated_of_isIntegral_of_charZero	theorem	false	theorem	0.25
+mitchell-horner/Supersaturation	1	This repository contains a formalisation of the supersaturation theorem in Lean.	SimpleGraph.eventually_labelledCopyCount_ge_of_card_edgeFinset	theorem	false	theorem	1.0
+Mrc-Smn/QWF_lean	1	The Wong sequences of subspaces are investigate and invoked to decompose the Kn into V∗ ⊕W∗, where any bases of the linear spaces V∗ and W∗ transform the matrix	LinearMap.Vcal_inf_isCompl_Wcal_sup	theorem	false	theorem	0.5
+Mrc-Smn/QWF_lean	2	where any bases of the linear spaces V∗ and W∗ transform the matrix pencil into the Quasi-Weierstraß form.	LinearMap.quasiWeierstrass	theorem	false	theorem	0.5
+nathan-albin/lean-modulus	1	| [Fairest Edge Usage and Minimum Expected Overlap for Random Spanning Trees](https://doi.org/10.1016/j.disc.2020.112282) (Albin, Clemens, Hoare, Poggi-Corradin				unfinished	0.0
+nhurtig/lean-category	1	Extends Mathlib's existing monoidal category theory to involutive and twisted involutive monoidal categories, which have not been formalized before	CategoryTheory.InvolutiveCategory	inductive	false	definition	0.0
+nhurtig/lean-category	1	Extends Mathlib's existing monoidal category theory to involutive and twisted involutive monoidal categories, which have not been formalized before	CategoryTheory.TwistedCategory	inductive	false	definition	0.0
+nhurtig/lean-category	2	Defines the free twisted involutive monoidal category with a free quiver, which is exactly what Nat purports fused braids represent	CategoryTheory.FreeTwistedCategoryQuiver	inductive	false	definition	0.0
+nhurtig/lean-category	2	Defines the free twisted involutive monoidal category with a free quiver, which is exactly what Nat purports fused braids represent	CategoryTheory.FreeTwistedCategoryQuiver.Hom	definition	false	definition	0.0
+nhurtig/lean-category	2	Defines the free twisted involutive monoidal category with a free quiver, which is exactly what Nat purports fused braids represent	CategoryTheory.FreeTwistedCategoryQuiver.instTwistedCategory	definition	false	definition	0.0
+nhurtig/lean-category	3	Defines fused braids and proves that they form a twisted involutive monoidal category	CategoryTheory.FusedBraids	inductive	false	definition	0.0
+nhurtig/lean-category	3	Defines fused braids and proves that they form a twisted involutive monoidal category	CategoryTheory.FusedBraids.Hom	inductive	false	definition	0.0
+nhurtig/lean-category	3	Defines fused braids and proves that they form a twisted involutive monoidal category	CategoryTheory.FusedBraids.instTwistedCategory	definition	false	definition	0.0
+nhurtig/lean-category	4	Defines functors between fused braids and the free twisted involutive monoidal category with a free quiver	CategoryTheory.FusedBraids.toFusedBraids	definition	false	definition	0.0
+nhurtig/lean-category	4	Defines functors between fused braids and the free twisted involutive monoidal category with a free quiver	CategoryTheory.FusedBraids.fromFusedBraids	definition	false	definition	0.0
+nhurtig/lean-category	5	[LeanCategory/FunctorCompare.lean](LeanCategory/FunctorCompare.lean) is the conclusion file; it shows that if the functor composition is well-behaved and the pa	CategoryTheory.FusedBraids.decidable_carry	definition	false	definition	0.0
+nhurtig/lean-category	6	Show the composition of the functors is the identity.				unfinished	0.0
+nhurtig/lean-category	7	Show the result of the paper on fused braids.				unfinished	0.0
+nickolasandersen/lean-partitions						no stated goal	0.0
+nielsvoss/levy-steinitz						no stated goal	0.0
+NoahW314/KostkaNumbers	1	Finally, `Sum.lean` proves the main inequality, `kostka_inequality` (Theorem 4.4 in the paper).	kostka_inequality	theorem	false	theorem	1.0
+NoahW314/Lean-Tnorms	1	Lean code for verifying the results of my paper on T-norms				unfinished	0.0
+NoahW314/SymmetricIdeals						no stated goal	0.0
+NoneMore/MorleyCategoricityTheorem	1	This repository formalizes **Morley's categoricity theorem** in Lean 4 using [Mathlib](https://github.com/leanprover-community/mathlib4).				unfinished	0.0
+NoneMore/StabilityTheory	1	Morley rank, Morley degree, omega-stability, saturated models, atomic and prime models, the Omitting Types Theorem, indiscernibles, the Ehrenfeucht-Mostowski th				unfinished	0.0
+npflueger/demazure	1	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	AspPerm.star_exists	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	1	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	AspPerm.star_assoc	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	2	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	AspPerm.chi_star	theorem	false	theorem	0.14285714285714285
+npflueger/demazure	3	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	Reduction.starGreedy	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	3	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	Reduction.starGreedy_beta	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	4	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	Reduction.lres_stingy	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	4	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	Reduction.lres_stingy_beta	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	5	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	Reduction.reduceList	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	5	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	Reduction.mul_le_star_of_le	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	6	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	Transpositions.star_simple	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	6	The main theorem statements are formalized as component lemmas: existence and associativity of `⋆`, the min-plus formula, the greedy and stingy characterization	Transpositions.residual_simple	theorem	false	theorem	0.07142857142857142
+npflueger/demazure	7	The repository also includes some additional results not included in that article, especially the classification of Demazure factorizations of 321-avoiding perm	ASP321a.dprod_eq_iff	theorem	false	theorem	0.14285714285714285
+npflueger/demazure	7	The repository also includes some additional results not included in that article, especially the classification of Demazure factorizations of 321-avoiding perm	Tableaux.link_equiv_dprod	definition	false	definition	0.0
+ou-school-repos/program-arrangement-extraconnectivity	1	The capstone extraconnectivity theorem is present in the stable proof path, but it is intentionally parameterized by outstanding extremal-combinatorics hypothes	globally_optimal_growth_strategy	theorem	false	theorem	1.0
+parabamoghv/DashedMonoids	1	The main result we want to prove is as follows: The dashed lists that we constructed is indeed the data structure we wish to create. *FDMon S* is the name given	FDMon.FDMon_is_FreeDMon	theorem	false	theorem	1.0
+parabamoghv/DashedMonoids	2	Defining semi-strict categorical groups and strict categorical groups in Lean4 and proving their categorical equivalence.				unfinished	0.0
+Parcly-Taxel/Redhill	1	A formalisation of the disproof of Ramaekers's conjecture	not_ramaekersConjecture_four	theorem	false	theorem	0.25
+Parcly-Taxel/Redhill	1	A formalisation of the disproof of Ramaekers's conjecture	not_ramaekersConjecture_five	theorem	false	theorem	0.25
+Parcly-Taxel/Redhill	1	A formalisation of the disproof of Ramaekers's conjecture	not_ramaekersConjecture_ge_six	theorem	false	theorem	0.25
+Parcly-Taxel/Redhill	1	A formalisation of the disproof of Ramaekers's conjecture	not_ramaekersConjecture_odd_ge_five	theorem	false	theorem	0.25
+Paul-Lez/PersistentDecomp	1	The main result we currently aim to prove is Theorem 1.1: *Any pointwise finite-dimensional persistence module (over a small category) is a direct sum of indeco	DirectSumDecomposition.Indecomposable_of_mem_Min_Direct_sum_decomposition	theorem	true	unfinished	0.0
+Paul-Lez/PersistentDecomp	2	Once Theorem 1.1 is proven, we hope to be able to prove Theorem 1.2: *Pointwise finite-dimensional persistence modules over a totally ordered set decompose into				unfinished	0.0
+peabrainiac/classifying-bundles	1	Working towards the principle bundle classification theorem in Lean 4				unfinished	0.0
+peabrainiac/classifying-bundles	2	The main achievement so far are the homotopy invariance results for numerable bundles in `NumerableBundle.lean` and the construction of universal bundles for ar	NumerableBundle.exists_countable_isTrivialOn_cover_prod_unitInterval	theorem	false	theorem	0.5
+peabrainiac/classifying-bundles	3	The main achievement so far are the homotopy invariance results for numerable bundles in `NumerableBundle.lean` and the construction of universal bundles for ar	Bundle.MilnorEG.instIsUniversalBundle	theorem	false	theorem	0.5
+petekos-math/HarFunctionsOnGroups	1	This is an attempt to formalize facts about harmonic functions on groups, with the goal of definining the Poisson boundary and proving the Choquet-Deny theorem.				unfinished	0.0
+petekos-math/HarFunctionsOnGroups	2	This is an attempt to formalize facts about harmonic functions on groups, with the goal of definining the Poisson boundary and proving the Choquet-Deny theorem.	ChoquetDenyTheorems.ChoquetDeny	theorem	false	theorem	1.0
+pfaffelh/separating						no stated goal	0.0
+pinsky-three/icah-lean	1	an intermediate cardinal exists;	ICAH.exists_intermediate_cardinal	theorem	false	theorem	0.08333333333333333
+pinsky-three/icah-lean	2	for every intermediate cardinal `κ`, an elementary substructure of `ℝ` in the first-order ring language exists with cardinality exactly `κ`;	ICAH.elementaryStrata	theorem	false	theorem	0.041666666666666664
+pinsky-three/icah-lean	2	for every intermediate cardinal `κ`, an elementary substructure of `ℝ` in the first-order ring language exists with cardinality exactly `κ`;	ICAH.exists_elementary_substratum	theorem	false	theorem	0.041666666666666664
+pinsky-three/icah-lean	3	elementary substrata of `ℝ` are carriers of subfields and model `Th(ℝ)` (hence first-order RCF);	ICAH.elemSubstratumSubfield	definition	false	definition	0.0
+pinsky-three/icah-lean	3	elementary substrata of `ℝ` are carriers of subfields and model `Th(ℝ)` (hence first-order RCF);	ICAH.mem_elemSubstratumSubfield	theorem	false	theorem	0.041666666666666664
+pinsky-three/icah-lean	3	elementary substrata of `ℝ` are carriers of subfields and model `Th(ℝ)` (hence first-order RCF);	ICAH.elemSubstratum_models_thReal	theorem	false	theorem	0.041666666666666664
+pinsky-three/icah-lean	4	a *strictly increasing* `ℕ`-indexed elementary chain of intermediate strata whose direct limit is elementarily equivalent to `ℝ`;	ICAH.strictElemChain	definition	false	definition	0.0
+pinsky-three/icah-lean	4	a *strictly increasing* `ℕ`-indexed elementary chain of intermediate strata whose direct limit is elementarily equivalent to `ℝ`;	ICAH.strictElemChain_strict	theorem	false	theorem	0.041666666666666664
+pinsky-three/icah-lean	4	a *strictly increasing* `ℕ`-indexed elementary chain of intermediate strata whose direct limit is elementarily equivalent to `ℝ`;	ICAH.ElemChain.directLim_elementarilyEquivalent	theorem	false	theorem	0.041666666666666664
+pinsky-three/icah-lean	5	a countable elementary-chain direct limit stays below the continuum when all levels do;	ICAH.ElemChain.directLimit_card_lt_continuum	theorem	false	theorem	0.08333333333333333
+pinsky-three/icah-lean	6	every real belongs to some intermediate-size elementary substratum.	ICAH.exists_elementary_substratum_extending	theorem	false	theorem	0.08333333333333333
+pinsky-three/icah-lean	7	`exists_cofinal_elem_family`: a monotone `𝔠.ord`-indexed covering family of intermediate elementary substrata, with elementary inclusions by nesting;				unfinished	0.0
+pinsky-three/icah-lean	8	`exists_cofinal_elem_family_cof_length`: the same picture at length `cf(𝔠)`.	ICAH.exists_cofinal_elem_family_cof_length	theorem	false	theorem	0.08333333333333333
+pinsky-three/icah-lean	9	`exists_rc_subfield`: for every `ℵ₀ ≤ κ ≤ 𝔠`, a real-closed subfield of `ℝ` of cardinality exactly `κ` exists;	ICAH.exists_rc_subfield	theorem	false	theorem	0.08333333333333333
+pinsky-three/icah-lean	10	`exists_cofinal_rc_family`: a named real-closed covering family;	ICAH.exists_cofinal_rc_family	theorem	false	theorem	0.041666666666666664
+pinsky-three/icah-lean	10	`exists_cofinal_rc_family`: a named real-closed covering family;	ICAH.exists_cofinal_rc_family_cof_length	theorem	false	theorem	0.041666666666666664
+pinsky-three/icah-lean	11	`exists_cofinal_rc_family_elementary`: under `RCFModelComplete`, that family has elementary inclusions (`nestedRCEmbedding`).	ICAH.exists_cofinal_rc_family_elementary	theorem	false	theorem	0.08333333333333333
+pinsky-three/icah-lean	11	`exists_cofinal_rc_family_elementary`: under `RCFModelComplete`, that family has elementary inclusions (`nestedRCEmbedding`).	ICAH.nestedRCEmbedding	definition	false	definition	0.0
+pinsky-three/icah-lean	12	Any covering family of subsets of `ℝ`, each of cardinality `< 𝔠`, has at least `cf(𝔠)` members.	ICAH.cofinal_family_length_lower_bound	theorem	false	theorem	0.08333333333333333
+pinsky-three/icah-lean	13	Under `¬CH`, that bound is attained both by elementary substrata and by named real-closed subfields.	ICAH.exists_cofinal_elem_family_cof_length	theorem	false	theorem	0.041666666666666664
+pinsky-three/icah-lean	13	Under `¬CH`, that bound is attained both by elementary substrata and by named real-closed subfields.	ICAH.exists_cofinal_rc_family_cof_length	theorem	false	theorem	0.041666666666666664
+pitmonticone/FLT3	1	This repository contains a formalised proof of Fermat's Last Theorem for the exponent 3 using the Lean 4 interactive proof assistant.	fermatLastTheoremThree	theorem	false	theorem	1.0
+pokrc/jsp_claim	1	JSP-000307: Complete Lean formalization - three consecutive integers with strictly decreasing largest prime factors (witness 152,153,154)	JSP000307.jsp000307	theorem	false	theorem	1.0
+pragyaangaur/Polyhex-Hull	1	This repository contains a Lean 4 proof, built on Mathlib, of Conjecture 2 in the paper *Convex hulls of polyominoes* by Sascha Kurz (Beiträge zur Algebra und G	Polyhex.kurz_conjecture	theorem	false	theorem	0.3333333333333333
+pragyaangaur/Polyhex-Hull	2	We prove the sharper bound ⌈n² + 14n/3⌉ / 6.	Polyhex.kurz_conjecture_sharp	theorem	false	theorem	0.3333333333333333
+pragyaangaur/Polyhex-Hull	3	The axial theorems therefore give the Euclidean ones.	Polyhex.kurz_conjecture_euclid	theorem	false	theorem	0.3333333333333333
+pragyaangaur/Real-Power-Cauchy-Schwarz	1	We prove it for every real p ≥ 2 and all vectors with nonnegative entries.				unfinished	0.0
+pragyaangaur/Real-Power-Cauchy-Schwarz	2	This repository contains a Lean 4 proof, built on Mathlib, of Conjecture 5.1 in the paper *Generalizing the Cauchy-Schwarz inequality: Hadamard powers and tenso	RealPowerCauchySchwarz.conjecture_5_1_true	theorem	false	theorem	0.25
+pragyaangaur/Real-Power-Cauchy-Schwarz	3	For p > 2, equality holds exactly when v and w are linearly dependent, or each of them has at most one nonzero entry.	RealPowerCauchySchwarz.equality_iff_of_two_lt	theorem	false	theorem	0.25
+pragyaangaur/Real-Power-Cauchy-Schwarz	4	For p = 2, equality holds exactly when v and w are linearly dependent, or both vanish outside two coordinates i ≠ j and v_i w_i = v_j w_j.	RealPowerCauchySchwarz.equality_iff_two	theorem	false	theorem	0.25
+pragyaangaur/Real-Power-Cauchy-Schwarz	5	Then the weighted inequality holds for all nonnegative v and w exactly when ω_i ω_j ≥ 1 for every pair of different coordinates.	RealPowerCauchySchwarz.weighted_iff	theorem	false	theorem	0.25
+Qulinecier/KS_SAT						no stated goal	0.0
+Qulinecier/Ray_Chaudhuri_Wilson						no stated goal	0.0
+rapgru/axioms-of-adaptivity						no stated goal	0.0
+RemyDegenne/brownian-motion	1	Construction of a Brownian Motion in Lean				unfinished	0.0
+RemyDegenne/brownian-motion	2	develop the theory of Gaussian distributions and build a projective family of Gaussian distributions and define its projective limit by the Kolmogorov extension				unfinished	0.0
+RemyDegenne/brownian-motion	3	prove the Kolmogorov-Chentsov continuity theorem.	ProbabilityTheory.finite_kolmogorov_chentsov	theorem	true	unfinished	0.0
+RemyDegenne/brownian-motion	3	prove the Kolmogorov-Chentsov continuity theorem.	ProbabilityTheory.countable_kolmogorov_chentsov	theorem	true	unfinished	0.0
+RemyDegenne/e-values						no stated goal	0.0
+RemyDegenne/testing-lower-bounds						no stated goal	0.0
+Rida-Hamadani/LeanHS1960	1	The purpose of this repository is to formally prove the Hoffman-Singleton theorem.	SimpleGraph.hoffman_singleton	theorem	true	unfinished	0.0
+rileytao/eulerbox	1	A work in progress formalization of the proof that euler boxes cannot have semiprime sides, with the intent of expanding the proof to products of 3 primes with 	NonexistenceOfPerfectEulerBoxWithSemiprimeSide	theorem	true	unfinished	0.0
+rileytao/eulerbox	2	A work in progress formalization of the proof that euler boxes cannot have semiprime sides, with the intent of expanding the proof to products of 3 primes with 				unfinished	0.0
+riyazahuja/Whitney-Graustein-Theorem	1	It states that two smooth immersions of the circle into the plane are homotopic through immersions if and only if they have the same turning number.				unfinished	0.0
+RobinPetit/CaroWeiType	1	proof for independent sets (Caro-Wei)	CaroWeiType.IndepSet_LowerBound_iff	theorem	false	theorem	0.3333333333333333
+RobinPetit/CaroWeiType	2	proof for $k$-degenerate induced subgraphs (Alon-Khhan-Seymour)	CaroWeiType.kDegenerateSet_LowerBound_iff	theorem	false	theorem	0.3333333333333333
+RobinPetit/CaroWeiType	3	Proof for caterpillars of max degree at most $k$ (Joret-Petit)	CaroWeiType.BoundedDegreeCaterpillar_LowerBound_iff	theorem	false	theorem	0.3333333333333333
+RobinPetit/CaroWeiType	4	Bound for induced forests of stars				unfinished	0.0
+roman3017/FinLin	1	The main purpose of this repository is a formal verification of results showing that all functions on finite sets are linear upon a suitable injective embedding	linear_representation	theorem	false	theorem	1.0
+rspencer01/planar_rooks	1	This project will aim to show the cellularity of the algebras and that their representation theory depends only on whether δ is nonzero.	instCellularAlgebraAlgebra	definition	true	definition	0.0
+rspencer01/planar_rooks	2	Independence on the parameter	PlanarRook.Algebra.parameter_independence	definition	false	definition	0.0
+SamuelE0271194/YoungDiagram	1	The **Enough Mutations theorem** is proved for all five varieties: every strict dominance relation between chromosomes of equal signature decomposes into a fini	Pi.isMutation_iff_transGen_step	theorem	false	theorem	0.2
+SamuelE0271194/YoungDiagram	1	The **Enough Mutations theorem** is proved for all five varieties: every strict dominance relation between chromosomes of equal signature decomposes into a fini	MixLambdaPi.isMutation_iff_transGen_step	theorem	false	theorem	0.2
+SamuelE0271194/YoungDiagram	1	The **Enough Mutations theorem** is proved for all five varieties: every strict dominance relation between chromosomes of equal signature decomposes into a fini	MixPiLambda.isMutation_iff_transGen_step	theorem	false	theorem	0.2
+SamuelE0271194/YoungDiagram	1	The **Enough Mutations theorem** is proved for all five varieties: every strict dominance relation between chromosomes of equal signature decomposes into a fini	Mix2LambdaPi.isMutation_iff_transGen_step	theorem	false	theorem	0.2
+SamuelE0271194/YoungDiagram	1	The **Enough Mutations theorem** is proved for all five varieties: every strict dominance relation between chromosomes of equal signature decomposes into a fini	MixPi2Lambda.isMutation_iff_transGen_step	theorem	false	theorem	0.2
+scottdhughes/erdos137	1	Under `RadLB k` (the abc-conditional radical bound `rad(F(k,n)) ≫ n^{k-1-ε}`, taken as a hypothesis), `F(k,n)` is powerful for only finitely many `n`, for each 	Erdos137.erdos137_finite	theorem	false	theorem	0.25
+scottdhughes/erdos137	2	`not_powerful_finite` | per-`k` finiteness via the `n > k^6` threshold	Erdos137.not_powerful_finite	theorem	false	theorem	0.25
+scottdhughes/erdos137	3	`not_powerful_finite'` | per-`k` finiteness via the sharpened threshold	Erdos137.not_powerful_finite'	theorem	false	theorem	0.25
+scottdhughes/erdos137	4	From it alone, `powerful_bound_g5` gives the explicit `Powerful (F k n) → n ≤ Msplice k`, hence `g5_finiteness` (**per-`k`** finiteness, for each fixed `k ≥ 5`)	Erdos137.powerful_bound_g5	theorem	false	theorem	0.125
+scottdhughes/erdos137	4	From it alone, `powerful_bound_g5` gives the explicit `Powerful (F k n) → n ≤ Msplice k`, hence `g5_finiteness` (**per-`k`** finiteness, for each fixed `k ≥ 5`)	Erdos137.g5_finiteness	theorem	false	theorem	0.125
+scottdhughes/erdos942	1	`frequency_lower_bound` (the frequency bound) | proved **modulo** the axiom `simultaneous_equidistribution_count` (Erdős–Turán–Koksma)	Erdos942.Frequency.frequency_lower_bound	theorem	false	theorem	0.5
+scottdhughes/erdos942	2	`upper_bound` (`h(n) ≪_ε n^{6/25+ε}`) | proved **modulo** the axiom `ft_curve_count` (Filaseta–Trifonov)	Erdos942.UpperBound.upper_bound	theorem	false	theorem	0.5
+seanm27lol/Liquid-TQFT-lean-CMCM	1	`CondensedAb` carries Mathlib's symmetric monoidal structure via `Sheaf.monoidalCategory`.	condensedAb_symmetricCategory	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	2	`AbstractTQFT.transfer`: braided monoidal functors preserve TQFT structure.	AbstractTQFT.transfer	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	3	The realization `semiNormedGrpToCondensedAb : SemiNormedGrp -> CondensedAb` is additive, faithful, and left exact, but not full, not conservative, and not right	semiNormedGrpToCondensedAb_faithful	theorem	false	theorem	0.06666666666666667
+seanm27lol/Liquid-TQFT-lean-CMCM	3	The realization `semiNormedGrpToCondensedAb : SemiNormedGrp -> CondensedAb` is additive, faithful, and left exact, but not full, not conservative, and not right	semiNormedGrpToCondensedAb_preservesFiniteLimits	theorem	false	theorem	0.06666666666666667
+seanm27lol/Liquid-TQFT-lean-CMCM	3	The realization `semiNormedGrpToCondensedAb : SemiNormedGrp -> CondensedAb` is additive, faithful, and left exact, but not full, not conservative, and not right	SheafNotFull.semiNormedGrpToCondensedAb_not_full	theorem	false	theorem	0.06666666666666667
+seanm27lol/Liquid-TQFT-lean-CMCM	3	The realization `semiNormedGrpToCondensedAb : SemiNormedGrp -> CondensedAb` is additive, faithful, and left exact, but not full, not conservative, and not right	EmbeddingProfile.semiNormedGrpToCondensedAb_not_reflects_isos	theorem	false	theorem	0.06666666666666667
+seanm27lol/Liquid-TQFT-lean-CMCM	3	The realization `semiNormedGrpToCondensedAb : SemiNormedGrp -> CondensedAb` is additive, faithful, and left exact, but not full, not conservative, and not right	EmbeddingProfile.semiNormedGrpToCondensedAb_not_preserves_epi	theorem	false	theorem	0.06666666666666667
+seanm27lol/Liquid-TQFT-lean-CMCM	4	A symmetric monoidal quotient imposing swap naturality, involutivity, and both hexagons; every commutative Frobenius datum in a symmetric target gives a strong 	CommFrobeniusData.toSymmetricTQFT2d	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	4	A symmetric monoidal quotient imposing swap naturality, involutivity, and both hexagons; every commutative Frobenius datum in a symmetric target gives a strong 	CommFrobeniusData.toCob2SymmetricFunctorBraided	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	4	The composite base-to-symmetric quotient functor recovers the original interpretation for every commutative Frobenius datum in a symmetric target.	CommFrobeniusData.toCob2SymmetricFunctor_comp_toSymmetricQuotient	theorem	false	theorem	0.3333333333333333
+seanm27lol/Liquid-TQFT-lean-CMCM	5	Evaluation at the generating circle and Frobenius interpretation are functors between strong braided functors out of the symmetric algebraic source and commutat	Cob2Symmetric.commFrobeniusUniversalEquivalence	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	5	Evaluation at the generating circle and Frobenius interpretation are functors between strong braided functors out of the symmetric algebraic source and commutat	Cob2Symmetric.functorReconstructionIso	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	5	Evaluation at the generating circle and Frobenius interpretation are functors between strong braided functors out of the symmetric algebraic source and commutat	Cob2Symmetric.frobeniusReconstructionIso	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	5	The arity-one object of the symmetric algebraic source carries its canonical commutative Frobenius datum. Interpreting this datum reconstructs the identity sour	Cob2Symmetric.canonicalInterpretationBraidedIso	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	6	Graph gluing satisfies both unit laws and associativity, so the wrapped normal forms `SurfaceNFObj` form a category.	Cob2NormalForm.instCategorySurfaceNFObj	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	6	`SurfaceNFObj` carries a lawful symmetric monoidal structure: tensor is disjoint union, the coherence maps are the verified arity transports, and the braiding i	Cob2NormalForm.SurfaceNFMonoidal.symmetricCategory	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	7	Every raw Cob2 word has a component/genus signature, the nine original commutative-Frobenius equations are sound for it, and the signature descends to an ordina	Cob2NormalForm.surfaceSignatureFunctor	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	7	The same signature respects the strengthened monoidal and symmetric relations and therefore descends to a strong braided monoidal functor from `Cob2SymmetricObj	Cob2NormalForm.surfaceSignatureSymmetricFunctorBraided	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	8	Two chosen-collared oriented cobordisms with a common parametrized boundary have a canonical compact `TopCat` pushout.	Cob2GeometricPrelude.CollaredOrientedParametrizedSmoothCobordism.topologicalGluingCarrier_isCompact	theorem	false	theorem	0.041666666666666664
+seanm27lol/Liquid-TQFT-lean-CMCM	8	Both piece maps and the unglued outer boundary are injective; a left point and right point agree exactly when they arise from a unique common seam point.	Cob2GeometricPrelude.CollaredOrientedParametrizedSmoothCobordism.topologicalGluingInl_injective	theorem	false	theorem	0.041666666666666664
+seanm27lol/Liquid-TQFT-lean-CMCM	8	Both piece maps and the unglued outer boundary are injective; a left point and right point agree exactly when they arise from a unique common seam point.	Cob2GeometricPrelude.CollaredOrientedParametrizedSmoothCobordism.topologicalGluingInr_injective	theorem	false	theorem	0.041666666666666664
+seanm27lol/Liquid-TQFT-lean-CMCM	8	Both piece maps and the unglued outer boundary are injective; a left point and right point agree exactly when they arise from a unique common seam point.	Cob2GeometricPrelude.CollaredOrientedParametrizedSmoothCobordism.topologicalGluingOuterBoundary_injective	theorem	false	theorem	0.041666666666666664
+seanm27lol/Liquid-TQFT-lean-CMCM	8	Both piece maps and the unglued outer boundary are injective; a left point and right point agree exactly when they arise from a unique common seam point.	Cob2GeometricPrelude.CollaredOrientedParametrizedSmoothCobordism.topologicalGluingInl_eq_inr_iff_existsUnique	theorem	false	theorem	0.041666666666666664
+seanm27lol/Liquid-TQFT-lean-CMCM	8	Consequently, the glued topological carrier is Hausdorff.	Cob2GeometricPrelude.CollaredOrientedParametrizedSmoothCobordism.topologicalGluingCarrier_t2Space	theorem	false	theorem	0.041666666666666664
+seanm27lol/Liquid-TQFT-lean-CMCM	8	Applied to the canonical gluing quotient, this proves that the glued carrier is second countable.	Cob2GeometricPrelude.CollaredOrientedParametrizedSmoothCobordism.topologicalGluingCarrier_secondCountable	theorem	false	theorem	0.041666666666666664
+seanm27lol/Liquid-TQFT-lean-CMCM	8	Together with charts transported through the piece inclusions away from the seam, these charts cover the pushout and define `topologicalGluingChartedSpace`; the	Cob2GeometricPrelude.CollaredOrientedParametrizedSmoothCobordism.topologicalGluingChartedSpace	definition	false	definition	0.0
+seanm27lol/Liquid-TQFT-lean-CMCM	8	Together with charts transported through the piece inclusions away from the seam, these charts cover the pushout and define `topologicalGluingChartedSpace`; the	Cob2GeometricPrelude.CollaredOrientedParametrizedSmoothCobordism.topologicalGluingCarrier_isManifold_zero	theorem	false	theorem	0.041666666666666664
+seewoo5/lean-poly-abc	1	This is a formalization of the proof of ABC theorem on polynomials (Mason-Stothers Theorem) and their corollaries (nonsolvability of Fermat-Catalan equation and	Polynomial.abc	theorem	false	theorem	0.2
+seewoo5/lean-poly-abc	2	This is a formalization of the proof of ABC theorem on polynomials (Mason-Stothers Theorem) and their corollaries (nonsolvability of Fermat-Catalan equation and	Polynomial.flt_catalan_aux	theorem	false	theorem	0.2
+seewoo5/lean-poly-abc	3	This is a formalization of the proof of ABC theorem on polynomials (Mason-Stothers Theorem) and their corollaries (nonsolvability of Fermat-Catalan equation and	Polynomial.flt	theorem	false	theorem	0.2
+seewoo5/lean-poly-abc	4	Then the elliptic curve defined by the Weierstrass equation $y^2 = x^3 + 1$ is not parametrizable by rational functions in $k(t)$.	no_parametrization_y2_x3_1	theorem	false	theorem	0.2
+seewoo5/lean-poly-abc	5	This is a formalization of the proof of ABC theorem on polynomials (Mason-Stothers Theorem) and their corollaries (nonsolvability of Fermat-Catalan equation and	Polynomial.davenport	theorem	false	theorem	0.2
+sgouezel/SmaleSpaceLean						no stated goal	0.0
+shosonoda/lean-shde						no stated goal	0.0
+siddhartha-gadgil/Polylean	1	`P` is torsion free; this is proved in `TorsionFree.lean`	P.torsionFree	theorem	false	theorem	0.5
+siddhartha-gadgil/Polylean	2	`P` has non-trivial units; this is proved in `GardamTheorem.lean`	Gardam.GardamTheorem	theorem	false	theorem	0.5
+singerng/steinberg-formalization	1	The main theorem states that in a particular Chevalley-like group (the graded, unipotent B3-large group), a certain subset of Steinberg relations is sufficient 	Steinberg.B3Large.full_relations_implied_by_weak_relations	theorem	false	theorem	1.0
+sinhp/HoTTLean	1	This repository formalizes in Lean the groupoid model of HoTT.				unfinished	0.0
+Siyuan23333/Transfer-System	1	Proposition 18 and Theorem 20 in the paper are proved.	product_ts	theorem	true	unfinished	0.0
+Siyuan23333/Transfer-System	2	Proposition 18 and Theorem 20 in the paper are proved.				unfinished	0.0
+smorel394/TS1	1	The file TS1.lean contains a proof of Corollary 4.8 of the paper;				unfinished	0.0
+smorel394/TS1	2	the file TS1/FiniteWeightedComplex.lean contains the definition of the weighted complex and a proof of its shellability (Theorem 4.3);				unfinished	0.0
+smorel394/TS1	3	the file TS1/FiniteCoxeterComplex.lean contains a proof of the shellability of the Coxeter complex of the symmetric group (Björner's theorem, Theorem 4.2 in the				unfinished	0.0
+SnO2WMaN/lean4-concatenation-theory	1	Main purpose of this repository is to formalize Grzegorczyk's Concatination Theory $\sf TC$ in Lean 4.	ConcatenationTheory.TC3	inductive	false	definition	0.0
+SpencerWoolfson/biyoneda						no stated goal	0.0
+staroperator/boolean-valued-models	1	ZFC can not prove CH:	FirstOrder.Language.Theory.zf.zfc_not_entails_ch	theorem	false	theorem	1.0
+sterraf/ChainBounding	1	the existence of a greatest *good* chain for every operator on the powerset of a poset;	ChainBounding.instTopElemG	definition	false	definition	0.0
+sterraf/ChainBounding	2	proof of the new principles of *Chain Bounding* and the *Unbounded Chain Lemma*;	ChainBounding.chain_bounding	theorem	false	theorem	0.3333333333333333
+sterraf/ChainBounding	3	proof of the new principles of *Chain Bounding* and the *Unbounded Chain Lemma*;	UnboundedChain	inductive	false	definition	0.0
+sterraf/ChainBounding	4	proofs of ZL and the Bourbaki-Witt Fixed Point Theorem using the latter.	zorn	theorem	false	theorem	0.3333333333333333
+sterraf/ChainBounding	5	proofs of ZL and the Bourbaki-Witt Fixed Point Theorem using the latter.	bourbaki_witt_of_complete	theorem	false	theorem	0.3333333333333333
+SteveWmoc/takeuti-glc	1	Complete variable substitution is defined across arbitrary finite type height, and its formation/type preservation theorems corresponding to Takeuti §§5.2.29–5.	TakeutiGLC.Variety.completeSubstituteVar?	definition	false	definition	0.0
+SteveWmoc/takeuti-glc	1	Complete variable substitution is defined across arbitrary finite type height, and its formation/type preservation theorems corresponding to Takeuti §§5.2.29–5.	TakeutiGLC.Formula.completeSubstituteVar?	definition	false	definition	0.0
+SteveWmoc/takeuti-glc	1	Complete variable substitution is defined across arbitrary finite type height, and its formation/type preservation theorems corresponding to Takeuti §§5.2.29–5.	TakeutiGLC.Functional.completeSubstituteVar?	definition	false	definition	0.0
+SteveWmoc/takeuti-glc	1	Complete variable substitution is defined across arbitrary finite type height, and its formation/type preservation theorems corresponding to Takeuti §§5.2.29–5.	TakeutiGLC.completeSubstituteVarArgs?	definition	false	definition	0.0
+SteveWmoc/takeuti-glc	1	Complete variable substitution is defined across arbitrary finite type height, and its formation/type preservation theorems corresponding to Takeuti §§5.2.29–5.	TakeutiGLC.Variety.HasType.completeSubstituteVar	theorem	false	theorem	0.2
+SteveWmoc/takeuti-glc	1	Complete variable substitution is defined across arbitrary finite type height, and its formation/type preservation theorems corresponding to Takeuti §§5.2.29–5.	TakeutiGLC.Variety.WellTyped.completeSubstituteVar	theorem	false	theorem	0.2
+SteveWmoc/takeuti-glc	1	Complete variable substitution is defined across arbitrary finite type height, and its formation/type preservation theorems corresponding to Takeuti §§5.2.29–5.	TakeutiGLC.Variety.IsTerm.completeSubstituteVar	theorem	false	theorem	0.2
+SteveWmoc/takeuti-glc	1	Complete variable substitution is defined across arbitrary finite type height, and its formation/type preservation theorems corresponding to Takeuti §§5.2.29–5.	TakeutiGLC.VarietiesHaveTypes.completeSubstituteVar	theorem	false	theorem	0.2
+SteveWmoc/takeuti-glc	1	Complete variable substitution is defined across arbitrary finite type height, and its formation/type preservation theorems corresponding to Takeuti §§5.2.29–5.	TakeutiGLC.Functional.WellFormed.completeSubstituteVar	theorem	false	theorem	0.2
+SteveWmoc/takeuti-glc	2	The next variable-substitution slice is the remaining identity/commutation theory in §§5.2.31–5.2.35.				unfinished	0.0
+SteveWmoc/takeuti-glc	3	Still to come in Milestone 2 are the remaining identity/commutation laws for complete variable substitution and substitution of functionals for function symbols				unfinished	0.0
+SteveWmoc/takeuti-glc	4	A Lean 4 formalization of Takeuti’s generalized logic calculus, including higher-type syntax, substitution, sequent derivations, restriction, and type elevation				unfinished	0.0
+SteveWmoc/takeuti-glc	5	A Lean 4 formalization of Takeuti’s generalized logic calculus, including higher-type syntax, substitution, sequent derivations, restriction, and type elevation				unfinished	0.0
+SteveWmoc/takeuti-glc	6	A Lean 4 formalization of Takeuti’s generalized logic calculus, including higher-type syntax, substitution, sequent derivations, restriction, and type elevation				unfinished	0.0
+sun123zxy/ninegates-lean4	1	for `n ≥ 2`, the full-sided waits are exactly the eight standard families `A`, `B`, `B'`, `C`, `C'`, `D`, `D'`, and `E`.	Mahjong.Hand.isFullWait_iff_eightFamily	theorem	false	theorem	0.3333333333333333
+sun123zxy/ninegates-lean4	2	for `n = 1`, the full-sided waits are exactly the six hands in `Standard.One`; all six are live.	Mahjong.Hand.orderOne_isFullWait_iff_isOrderOneFamily	theorem	false	theorem	0.047619047619047616
+sun123zxy/ninegates-lean4	2	for `n = 1`, the full-sided waits are exactly the six hands in `Standard.One`; all six are live.	Mahjong.Hand.Standard.One.a.isLiveFullWait	theorem	false	theorem	0.047619047619047616
+sun123zxy/ninegates-lean4	2	for `n = 1`, the full-sided waits are exactly the six hands in `Standard.One`; all six are live.	Mahjong.Hand.Standard.One.b.isLiveFullWait	theorem	false	theorem	0.047619047619047616
+sun123zxy/ninegates-lean4	2	for `n = 1`, the full-sided waits are exactly the six hands in `Standard.One`; all six are live.	Mahjong.Hand.Standard.One.c.isLiveFullWait	theorem	false	theorem	0.047619047619047616
+sun123zxy/ninegates-lean4	2	for `n = 1`, the full-sided waits are exactly the six hands in `Standard.One`; all six are live.	Mahjong.Hand.Standard.One.c'.isLiveFullWait	theorem	false	theorem	0.047619047619047616
+sun123zxy/ninegates-lean4	2	for `n = 1`, the full-sided waits are exactly the six hands in `Standard.One`; all six are live.	Mahjong.Hand.Standard.One.d.isLiveFullWait	theorem	false	theorem	0.047619047619047616
+sun123zxy/ninegates-lean4	2	for `n = 1`, the full-sided waits are exactly the six hands in `Standard.One`; all six are live.	Mahjong.Hand.Standard.One.d'.isLiveFullWait	theorem	false	theorem	0.047619047619047616
+sun123zxy/ninegates-lean4	3	for every `n ≥ 2`, every *live full-sided wait* is exactly `Standard.A n`.	Mahjong.Hand.liveFullWait_unique	theorem	false	theorem	0.3333333333333333
+SuvirRathore/lambda_adic_slice	1	`IsCompatibleFamily` is the `E_λ`-valued notion. It is a legitimate definition and is kept, but it is not what the companion theorem produces.	LambdaAdicSlice.IsCompatibleFamily	inductive	false	definition	0.0
+SuvirRathore/lambda_adic_slice	2	`exists_companion_family`: the family indexed by all λ away from the characteristic, obtained from `exists_companion` by choice. Proved, but it inherits that th	LambdaAdicSlice.exists_companion_family	theorem	true	unfinished	0.0
+sven-manthe/A-formalization-of-Borel-determinacy-in-Lean	1	This project formalizes Martin's theorem on [[https://en.wikipedia.org/wiki/Borel_determinacy_theorem][Borel determinacy]], using Lean 4 and mathlib.	GaleStewartGame.borel_determinacy	theorem	false	theorem	1.0
+T1mberland/Lean-Sudakov						no stated goal	0.0
+t4ccer/misere-games						no stated goal	0.0
+taeyool/lean-flag-algebras	1	The goal of this project is to formalize the results of the paper [Flag Algebras](https://people.cs.uchicago.edu/~razborov/files/flag.pdf) by Alexander A. Razbo				unfinished	0.0
+technosentience/united-monoids	1	This repository contains a formalization of [United Monoids: Finding Simplicial Sets and Labelled Algebraic Graphs in Trees](https://arxiv.org/abs/2202.09230) i				unfinished	0.0
+technosentience/united-monoids	2	This repository contains a formalization of [United Monoids: Finding Simplicial Sets and Labelled Algebraic Graphs in Trees](https://arxiv.org/abs/2202.09230) i				unfinished	0.0
+teorth/pfr	1	The statement is as follows: if $A$ is a non-empty subset of ${\bf F}_2^n$ such that $\lvert A+A\rvert \leq K\lvert A\rvert$, then $A$ can be covered by at most	PFR_conjecture'	theorem	false	theorem	0.3333333333333333
+teorth/pfr	2	After the primary purpose of the project was completed, a second stage of the project developed several consequences of PFR, as well as an argument of Jyun-Jie 	PFR_conjecture_improv'	theorem	false	theorem	0.3333333333333333
+teorth/pfr	3	Currently, the project is obtaining an extension of PFR to other bounded torsion groups, as well as formalizing a further refinement of Jyun-Jie Liao that impro	torsion_PFR	theorem	true	unfinished	0.0
+teorth/pfr	4	Currently, the project is obtaining an extension of PFR to other bounded torsion groups, as well as formalizing a further refinement of Jyun-Jie Liao that impro	better_PFR_conjecture'	theorem	false	theorem	0.3333333333333333
+teorth/symmetric_project	1	In particular, to prove the following result: if $s_k$ denotes the $k$^th elementary symmetric mean of $n$ real numbers, then $$ |s_l|^{1/l} \leq C \max((l/k)^{	main_theorem	theorem	false	theorem	1.0
+thefundamentaltheor3m/Sphere-Packing-Lean	1	This blueprint consists of an adaptation of Maryna Viazovska's Fields Medal-winning paper proving that no packing of unit balls in Euclidean space $\R^8$ has de	E8.Main	theorem	true	unfinished	0.0
+thefundamentaltheor3m/Sphere-Packing-Lean	1	This blueprint consists of an adaptation of Maryna Viazovska's Fields Medal-winning paper proving that no packing of unit balls in Euclidean space $\R^8$ has de	E8.Main'	theorem	true	unfinished	0.0
+thegreatseo/multivar-indep-formalize	1	The theorem is on a lower bound of the multivariate semiproper coloring polynomial (with two proper colors), which is tight in terms of degree sequences.	semiproper_multiaff_lower_bd	theorem	false	theorem	1.0
+thiago-monteiro/erdos11						no stated goal	0.0
+tokengr1nder/Erdos252	1	This source-only Lean development proves the statement of [Erdős Problem 252](https://www.erdosproblems.com/252) for every natural exponent:	Erdos252.erdos_252	theorem	false	theorem	0.5
+tokengr1nder/Erdos252	2	There are no conjectural assumptions or unproved analytic hypotheses in this theorem: `irrational_polynomial_sigma_geometric` in [PolynomialNumerator.lean](Poly	Erdos252.Generalizations.irrational_polynomial_sigma_geometric	theorem	false	theorem	0.5
+TokyoProbabilityGroup/SYK_CLT	1	The relative fluctuations $N^{q/2-1}(Z_N/\mathbb E Z_N-1)$ and centered logarithmic fluctuations $N^{q/2-1}(\log Z_N-\mathbb E\log Z_N)$ converge in distributio	SYK.CLT.GaussianSYK.syk_partition_and_log_partition_clt	theorem	false	theorem	0.16666666666666666
+TokyoProbabilityGroup/SYK_CLT	1	The relative fluctuations $N^{q/2-1}(Z_N/\mathbb E Z_N-1)$ and centered logarithmic fluctuations $N^{q/2-1}(\log Z_N-\mathbb E\log Z_N)$ converge in distributio	SYK.CLT.partition_and_log_partition_clt	theorem	false	theorem	0.16666666666666666
+TokyoProbabilityGroup/SYK_CLT	1	The relative fluctuations $N^{q/2-1}(Z_N/\mathbb E Z_N-1)$ and centered logarithmic fluctuations $N^{q/2-1}(\log Z_N-\mathbb E\log Z_N)$ converge in distributio	SYK.CLT.standard_partition_and_log_partition_clt	theorem	false	theorem	0.16666666666666666
+TokyoProbabilityGroup/SYK_CLT	2	`SYK.SuperConcentration.Main` proves that $\log Z$ is Lipschitz in the couplings (`SYK.logPartition_lipschitz`) and that its centered version satisfies a sub-Ga	SYK.logPartition_lipschitz	theorem	false	theorem	0.16666666666666666
+TokyoProbabilityGroup/SYK_CLT	2	`SYK.SuperConcentration.Main` proves that $\log Z$ is Lipschitz in the couplings (`SYK.logPartition_lipschitz`) and that its centered version satisfies a sub-Ga	SYK.logPartition_hasSubgaussianMGF	theorem	false	theorem	0.16666666666666666
+TokyoProbabilityGroup/SYK_CLT	2	`SYK.SuperConcentration.Main` proves that $\log Z$ is Lipschitz in the couplings (`SYK.logPartition_lipschitz`) and that its centered version satisfies a sub-Ga	SYK.logPartition_two_sided_tail_standardGaussian	theorem	false	theorem	0.16666666666666666
+TomasOrtega/test_dtgo	1	I formalize the Lemma below, which pertains to an extension of *Decentralized Optimization in Networks with Arbitrary Delays* without assuming bounded gradients	my_theorem	theorem	false	theorem	1.0
+tomdif/eml-lean	1	Odrzywołek discovered that a single binary operator `eml(x, y) = exp(x) - ln(y)` together with the constant **1**, generates the entire standard repertoire of a	eml_compilation_complete	theorem	false	theorem	0.3333333333333333
+tomdif/eml-lean	1	**`compile_correct`** (`Compile.lean`): over ℝ, unconditional. Real-domain evaluation uses `Real.log`, which satisfies `log(exp x) = x` for all `x : ℝ` (since `	compile_correct	theorem	false	theorem	0.3333333333333333
+tomdif/eml-lean	1	**`compile_correctC`** (`ComplexCompile.lean`): over ℂ, conditioned on a branch predicate `BranchOk x e` that asserts every `cLog` node's inner exponent stays i	compile_correctC	theorem	false	theorem	0.3333333333333333
+unaoya/Trapezoid	1	This repository provides a Lean 4 formalization of J. Koizumi's paper “Isosceles trapezoids of unit area with vertices in sets of infinite planar measure,” avai	main	theorem	true	unfinished	0.0
+urkud/SardMoreira	1	This project aims to formalize Moreira's version of Sard's Theorem.				unfinished	0.0
+uw-math-ai/Determinantal-Polynomials	1	Lean 4 formalization of Theorem 4.1 from [arXiv:2309.00806](https://arxiv.org/abs/2309.00806) (Al Ahmadieh '23), characterizing the fiber of a point in the imag	Matrix.hasTrivialFiber_iff	theorem	true	unfinished	0.0
+uw-math-ai/monogenic-extensions	1	**Lemma 3.2** (étale case): A finite injective étale extension of local rings R → S is monogenic: - `Monogenic.exists_adjoin_eq_top` — ∃ β ∈ S, R[β] = S	Monogenic.exists_adjoin_eq_top	theorem	false	theorem	0.16666666666666666
+uw-math-ai/monogenic-extensions	1	**Lemma 3.2** (the étale case): A finite injective étale map of local rings is monogenic, and the minimal polynomial has unit derivative.	Monogenic.isUnit_aeval_derivative_minpoly_of_adjoin_eq_top	theorem	false	theorem	0.16666666666666666
+uw-math-ai/monogenic-extensions	2	**Converse** (`IsAdjoinRootMonic.algebra_etale`): If S ≅ R[X]/(f) with f monic and f'(β) a unit, then R → S is étale.	IsAdjoinRootMonic.algebra_etale	theorem	false	theorem	0.3333333333333333
+uw-math-ai/monogenic-extensions	3	**Lemma 3.1** (partial étale case, `Monogenic.exists_isAdjoinRootMonic_of_quotientMap_etale`): Let R, S be local domains with R integrally closed and S a UFD (f	Monogenic.exists_isAdjoinRootMonic_of_quotientMap_etale	theorem	false	theorem	0.3333333333333333
+vasnesterov/HadwigerNelson	1	This repository contains a formalized theorem stating that the plane cannot be colored using 4 colors such that no two points at distance 1 from each other have				unfinished	0.0
+vasnesterov/HadwigerNelson	2	Specifically, we verify that the 510-vertex graph constructed by Marjin Heule is not 4-colorable.				unfinished	0.0
+velvetmonkey/kuramoto-lean	1	It extends the library with ODE existence and uniqueness via Picard-Lindelof	kuramoto_ode_exists	theorem	false	theorem	0.08333333333333333
+velvetmonkey/kuramoto-lean	1	It extends the library with ODE existence and uniqueness via Picard-Lindelof	kuramoto_ode_unique	theorem	false	theorem	0.08333333333333333
+velvetmonkey/kuramoto-lean	2	The Kuramoto order parameter satisfies `‖kuramotoR N θ‖ ≤ 1` for any positive number of oscillators and any phase configuration.	kuramotoR_norm_le_one	theorem	false	theorem	0.16666666666666666
+velvetmonkey/kuramoto-lean	3	The uniform Kuramoto vector field is the negative gradient of the Kuramoto potential `V`; equivalently, each component satisfies `kuramotoF K N i θ = -(∂V/∂θ i)	kuramoto_gradient_identity	theorem	false	theorem	0.16666666666666666
+velvetmonkey/kuramoto-lean	4	Weighted Kuramoto dynamics with symmetric coupling. It proves the weighted gradient identity, a symmetry cancellation lemma, and algebraic Lyapunov descent: the	weighted_gradient_identity	theorem	false	theorem	0.08333333333333333
+velvetmonkey/kuramoto-lean	4	Weighted Kuramoto dynamics with symmetric coupling. It proves the weighted gradient identity, a symmetry cancellation lemma, and algebraic Lyapunov descent: the	weighted_lyapunov_descent	theorem	false	theorem	0.08333333333333333
+velvetmonkey/kuramoto-lean	5	Hebbian phase-plus-weight dynamics. It proves the Hebbian weight gradient identity, the phase gradient identity for the joint Lyapunov function, and joint algeb	hebbian_weight_gradient_identity	theorem	false	theorem	0.08333333333333333
+velvetmonkey/kuramoto-lean	5	Hebbian phase-plus-weight dynamics. It proves the Hebbian weight gradient identity, the phase gradient identity for the joint Lyapunov function, and joint algeb	hebbian_phase_gradient_identity			unfinished	0.0
+velvetmonkey/kuramoto-lean	5	Hebbian phase-plus-weight dynamics. It proves the Hebbian weight gradient identity, the phase gradient identity for the joint Lyapunov function, and joint algeb	hebbian_joint_lyapunov_descent	theorem	false	theorem	0.08333333333333333
+velvetmonkey/kuramoto-lean	6	It extends the library with ODE existence and uniqueness via Picard-Lindelof, Lyapunov stability along trajectories, semicircle extremal contraction, pointwise 	lyapunov_derivative_eq	theorem	false	theorem	0.05555555555555555
+velvetmonkey/kuramoto-lean	6	It extends the library with ODE existence and uniqueness via Picard-Lindelof, Lyapunov stability along trajectories, semicircle extremal contraction, pointwise 	lyapunov_derivative_nonpos	theorem	false	theorem	0.05555555555555555
+velvetmonkey/kuramoto-lean	6	It extends the library with ODE existence and uniqueness via Picard-Lindelof, Lyapunov stability along trajectories, semicircle extremal contraction, pointwise 	lyapunov_nonincreasing_along_trajectory	theorem	false	theorem	0.05555555555555555
+velvetmonkey/kuramoto-lean	7	one documented `sorry` gap for full all-to-all convergence to synchrony	allToAll_convergence_to_synchrony	theorem	true	unfinished	0.0
+velvetmonkey/kuramoto-lean	8	convergence to synchrony for all-to-all AND general symmetric coupling with a uniform positive off-diagonal floor				unfinished	0.0
+Vepnar/AKS-primality	1	# AKS-primality	AKS	theorem	false	theorem	1.0
+WeAreDevo/efs_lean	1	Lean formalization of Smullyan's 'Elementary formal systems’ (which is also presented, along with the example formalized here, in ch 1 of the manuscript 'Theory	EFS	inductive	false	definition	0.0
+WeAreDevo/efs_lean	1	Lean formalization of Smullyan's 'Elementary formal systems’ (which is also presented, along with the example formalized here, in ch 1 of the manuscript 'Theory	Provable	inductive	false	definition	0.0
+Whysoserioushah/BrauerGroup						no stated goal	0.0
+wwylele/HahnEmbedding						no stated goal	0.0
+wwylele/Poncelet	1	`EuclideanGeometry.poncelet`: one circle in another on Euclidean plane.				unfinished	0.0
+wwylele/Poncelet	2	TODO: intersecting circles, cotangent circles, and separate circles				unfinished	0.0
+wwylele/Poncelet	3	TODO: intersecting circles, cotangent circles, and separate circles				unfinished	0.0
+wwylele/Poncelet	4	TODO: intersecting circles, cotangent circles, and separate circles				unfinished	0.0
+wwylele/Poncelet	5	TODO: conics in projective plane				unfinished	0.0
+XintaoYu/p_adic_L_function						no stated goal	0.0
+Xinze-Li-Moqian/The-polynomial-method-and-restricted-sums-of-congruence-classes	1	It is the most important theorem: Alon-Nathanson-Ruzsa Polynomial Method (Theorem 2.1).	ANR_polynomial_method	theorem	false	theorem	1.0
+YaelDillies/apap	1	* The **finite field case**: A proof that `R(F_q^n) ≤ q ^ (n - c * n ^ (1/9))` for some constant `c`.	ff	theorem	true	unfinished	0.0
+YaelDillies/apap	2	* The **integer case**: A proof that `R(n) ≤ N/exp(c * (log n)^(1/9)))`, using the same techniques as in the finite field case, except for the fact that we now 	int	theorem	true	unfinished	0.0
+YanYablonovskiy/AlgebraicWheelTheory	1	This project currently contains a definition of a Wheel, and a few basic results without any direct constructions as of yet.	Wheel	inductive	false	definition	0.0
+YanYablonovskiy/AlgebraicWheelTheory	2	Given a wheel $W$, then $\mathcal{R}_{W}$ is a semiring in * and +.	Wheel.instSemiRing	definition	false	definition	0.0
+YanYablonovskiy/AlgebraicWheelTheory	2	Given a wheel $W$, then $\mathcal{R}_{W}$ is a semiring in * and +.	Wheel.toSemiring	definition	false	definition	0.0
+YanYablonovskiy/AlgebraicWheelTheory	2	Given a wheel $W$, then $\mathcal{R}_{W}$ is a semiring in * and +.	Wheel.instLeftDistrib	theorem	false	theorem	1.0
+YanYablonovskiy/AlgebraicWheelTheory	3	Given a wheel $W$, then $\mathcal{S}_{W}$ is a commutative group in *.	Wheel.instCommGroup	definition	false	definition	0.0
+ybenmeur/dieudonne						no stated goal	0.0
+ybenmeur/schlessinger						no stated goal	0.0
+YijunYuan/HarderNarasimhan	1	Formalization of Harder-Narasimhan theory				unfinished	0.0
+YnirPaz/PCF-Theory	1	The long-term goal of the project is to formalize enough PCF theory to prove Shelah's theorem: $$ \text{If } \aleph_\omega \text{ is a strong limit cardinal, th				unfinished	0.0
+YnirPaz/PCF-Theory	2	The current short-term goal is prove the representation theorem for successors of singular cardinals (theorem 2.23), and use it to construct a Jónsson algebra o				unfinished	0.0
+YnirPaz/PCF-Theory	3	The current short-term goal is prove the representation theorem for successors of singular cardinals (theorem 2.23), and use it to construct a Jónsson algebra o				unfinished	0.0
+Yutrej/Lean_project						no stated goal	0.0
+YuvalFilmus/chvatal-lean	1	The main result is `Chvatal.exists_maximum_star` in [Chvatal/Main.lean](Chvatal/Main.lean).	Chvatal.exists_maximum_star	theorem	false	theorem	0.25
+YuvalFilmus/chvatal-lean	2	`exists_maximum_biased_star` chooses a single star that maximizes $\mu_p$ among all intersecting subfamilies of the downset.	Chvatal.exists_maximum_biased_star	theorem	false	theorem	0.25
+YuvalFilmus/chvatal-lean	3	**Kleitman's theorem with Kahn's formula.** These coefficients are nonnegative, sum to one, and satisfy	Chvatal.kleitman_kahn	theorem	false	theorem	0.25
+YuvalFilmus/chvatal-lean	4	**Projection packing theorem.** For every positive integer $d$, the largest packing value equals the largest star size.	Chvatal.projection_packing	theorem	false	theorem	0.25
+YuvalFilmus/Polymorphisms	1	Theorem 1.3 is found in `ReductionTo2.lean` under the name `trivial_iff_trivial_for_2`.	trivial_iff_trivial_for_2	theorem	false	theorem	0.16666666666666666
+YuvalFilmus/Polymorphisms	2	Theorem 1.4 is found in `ReductionTo1.lean` under the name `trivial_for_2_of_trivial_for_1`.	trivial_for_2_of_trivial_for_1	theorem	false	theorem	0.08333333333333333
+YuvalFilmus/Polymorphisms	2	The *furthermore* clause of Theorem 1.4 is found in `BooleanAux.lean` under the name `not_trivial_for_1B`.	not_trivial_for_1B	theorem	false	theorem	0.08333333333333333
+YuvalFilmus/Polymorphisms	3	Theorem 1.5 is found in `Symmetric.lean` under the name `symmetric_classification`.	symmetric_classification	theorem	false	theorem	0.08333333333333333
+YuvalFilmus/Polymorphisms	3	The *furthermore* clause of Theorem 1.5 is found in `SymmetricOnlyIf.lean` under the name `nontrivial_if_has_nonconst_counterexample'`.	nontrivial_if_has_nonconst_counterexample'	theorem	false	theorem	0.08333333333333333
+YuvalFilmus/Polymorphisms	4	The polymorphisms of NAE are determined in `NAE.lean`, specifically `NAE_polymorphisms`.	NAE_polymorphisms	theorem	false	theorem	0.16666666666666666
+YuvalFilmus/Polymorphisms	5	Theorem 1.6 is found in `SymmetricClassifyMain.lean` under the name `symmetric_polymorphisms`.	symmetric_polymorphisms	theorem	false	theorem	0.16666666666666666
+YuvalFilmus/Polymorphisms	6	Theorem 1.7 is found in `Unanimity.lean` under the name `trivial_iff_impossibility`.	trivial_iff_impossibility	theorem	false	theorem	0.16666666666666666
+zabolotskii/abercrombie_sequence	1	**Theorem.** $d_k(m)$ is eventually 2-periodic.	bc_are_periodic	theorem	false	theorem	1.0
+Zli-Math/Weil_Rep_finitefield						no stated goal	0.0

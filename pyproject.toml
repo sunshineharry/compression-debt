@@ -1,0 +1,46 @@
+[project]
+name = "ctd"
+version = "0.1.0"
+description = "Compression debt of formal mathematics: measurement and analysis code for the paper."
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+# Pinned to the versions the paper's numbers were produced with: bootstrap and null-model intervals depend on them.
+dependencies = [
+    "numpy==2.5.3",
+    "pandas==3.0.6",
+    "scipy==1.18.1",
+    "pyarrow==25.0.1",
+    "numba==0.68.1",
+    "llvmlite==0.50.0",
+    "requests==2.34.2",
+    "pyyaml==6.0.3",
+]
+
+[dependency-groups]
+dev = ["import-linter", "pyright", "ruff", "vulture"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ctd"]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "BLE", "SIM"]
+
+[tool.pyright]
+include = ["ctd"]
+pythonVersion = "3.12"
+# The pandas stubs report valid Series/DataFrame access as errors; these rules would only list that noise.
+reportAttributeAccessIssue = "none"
+reportArgumentType = "none"
+reportReturnType = "none"
+reportCallIssue = "none"
+reportOptionalSubscript = "none"
+reportOptionalMemberAccess = "none"
+reportOperatorIssue = "none"
+reportIndexIssue = "none"

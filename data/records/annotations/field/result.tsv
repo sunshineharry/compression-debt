@@ -1,0 +1,256 @@
+repo	msc	field
+Aaron1011/gromov	20	Algebra and number theory
+aaslyan/friedberg-muchnik-lean	03	Logic and computability
+abhijitaj1997/CMAbelianVarieties	11	Algebra and number theory
+acmepjz/lean-iwasawa	11	Algebra and number theory
+adamtopaz/tripod	11	Algebra and number theory
+adiSilber/rsk_mw_step_correspondence_hands_on	05	Combinatorics and geometry
+adri326/rubin-lean4	20	Algebra and number theory
+ahhwuhu/zeta_3_irrational	11	Algebra and number theory
+akreus/Prime-Orbit-Theorem-for-shifts-of-finite-type	37	Analysis and probability
+alerad/productinvariants	11	Algebra and number theory
+AlexKontorovich/PrimeNumberTheoremAnd	11	Algebra and number theory
+alexoltean61/hybrid_logic_lean	03	Logic and computability
+alexoltean61/msphml-lean	03	Logic and computability
+alja123/hyperstabilityES	05	Combinatorics and geometry
+amellendijk/lean-bombieri-vinogradov	11	Algebra and number theory
+AMOGUS-SUSSY/Formalization-High-Girth-High-Chromatic-Number	05	Combinatorics and geometry
+andremiguelc/wristband-loss-proofs	60	Analysis and probability
+ANR-FALSE/PadicModForms	11	Algebra and number theory
+Antoine-dSG/frieze_patterns	05	Combinatorics and geometry
+Antoine-dSG/laurent_phenomenon	13	Algebra and number theory
+AntoineChambert-Loir/DividedPowers4	13	Algebra and number theory
+AntoineChambert-Loir/Jordan4	20	Algebra and number theory
+arademaker/lean-nonhamiltonian	03	Logic and computability
+arexychen/Erdos180	05	Combinatorics and geometry
+AviCraimer/lax-logic-in-lean	03	Logic and computability
+b-mehta/ABC-Exceptions	11	Algebra and number theory
+b-mehta/AharoniKorman	06	Algebra and number theory
+b-mehta/ExponentialRamsey	05	Combinatorics and geometry
+b-mehta/Polychromatic	05	Combinatorics and geometry
+badly-drawn-wizards/noperthedron	52	Combinatorics and geometry
+BarinderBanwait/ramanujan_nagell	11	Algebra and number theory
+beetree/math_erdos_1112	11	Algebra and number theory
+bencinn/all-math	11	Algebra and number theory
+Bergschaf/Localic-Caratheodory-Extensions	28	Analysis and probability
+bprzybocki/doubly-saturated	05	Combinatorics and geometry
+BruceWestbury/certificates	17	Algebra and number theory
+bsniegowski/lean-planar-graphs	05	Combinatorics and geometry
+bsubercaseaux/EmptyHexagonLean	52	Combinatorics and geometry
+cboone/non-shannon-inequalities	94	Analysis and probability
+cboone/zhang-yeung-inequality	94	Analysis and probability
+chriscamano/Formal_Lipschitz	54	Combinatorics and geometry
+chrisflav/pi1	14	Algebra and number theory
+chrisflav/proetale	14	Algebra and number theory
+Command-Master/lean-bourgain	05	Combinatorics and geometry
+constantpi/Lean-QuantumInfo	94	Analysis and probability
+CuteSurtr/iwasawa-change-of-coordinates	22	Algebra and number theory
+dagurtomas/LeanCondensed	18	Algebra and number theory
+Danelnov/MV-Logics-and-Finitesatz	14	Algebra and number theory
+DanielRrr/braided-dialogue-categories	18	Algebra and number theory
+DennisTsar/spinpossible-lean	20	Algebra and number theory
+dglasscockUML/NSF_LEAPS	37	Analysis and probability
+dhyan-aranha/Monsky	52	Combinatorics and geometry
+DhyeyMavani2003/chip-firing-with-lean	05	Combinatorics and geometry
+dibbi2001/Formalizing-the-Consistency-of-Syntax-Theory	03	Logic and computability
+dobronx1325/Daboussi_Pnt	11	Algebra and number theory
+dozenalist/Partitions-mod-p	11	Algebra and number theory
+dwLG00/szemeredi	05	Combinatorics and geometry
+eiKeViN/Lean-LiebConcavity	47	Analysis and probability
+elanroth/UlmsTheorem	20	Algebra and number theory
+ElVec1o/moving-sofa-local-max	49	Analysis and probability
+ElVec1o/pythagorean-reflection-sequence	05	Combinatorics and geometry
+emilyriehl/infinity-cosmos	18	Algebra and number theory
+erdOne/REqualsT	11	Algebra and number theory
+erichou1/cofinite-derivative-zeros	30	Analysis and probability
+ericluap/AutLinOrd	06	Algebra and number theory
+evitchev/integrable-boundary-certificates	81	Analysis and probability
+fairflow/lax-logic-in-lean	03	Logic and computability
+fbarroero/heights	11	Algebra and number theory
+FordUniver/multicolorramsey	05	Combinatorics and geometry
+fpvandoorn/carleson	42	Analysis and probability
+FrankieLiu20/function-correcting-codes	94	Analysis and probability
+FrankieNC/2DKakeyaConjecture	42	Analysis and probability
+FredRaj3/SemicircleLaw	60	Analysis and probability
+gaetanserre/Lean-LIPO	60	Analysis and probability
+gaetanserre/LipoCons	90	Analysis and probability
+gaetanserre/SBS-Proofs	60	Analysis and probability
+gdahia/DenseSetsWithoutLargeSumsets	11	Algebra and number theory
+girving/bottcher	37	Analysis and probability
+girving/ray	37	Analysis and probability
+gleachkr/Completeness-For-Fine-Semantics	03	Logic and computability
+guptbot/free_will_lean	81	Analysis and probability
+gw90/GraphsAndDiscreteDirichletSpaces	31	Analysis and probability
+henry314159/Algebraic-Semantics-for-Goedel-Logic	03	Logic and computability
+HLXY-420/GuthKatzJointTheorem	52	Combinatorics and geometry
+hyeoniuwu/CiL	03	Logic and computability
+ibrahimmian36/centurion	11	Algebra and number theory
+ibrahimmian36/Karanos	20	Algebra and number theory
+IlPreteRosso/LEANearized-RadiiPolynomial	65	Analysis and probability
+ImperialCollegeLondon/FLT	11	Algebra and number theory
+Isaac-Wei-2026/sun-A000984-irreducibility	11	Algebra and number theory
+Ivan-Sergeyev/seymour	05	Combinatorics and geometry
+James-Oswald/Relevant-Logic-Lean	03	Logic and computability
+James-Oswald/suszko	03	Logic and computability
+jcommelin/lean-ctt-snapshot	03	Logic and computability
+jcpaik/erdos-tuza-valtr	52	Combinatorics and geometry
+jcreedcmu/Noperthedron	52	Combinatorics and geometry
+jeffrey-dot-li/lean-homology	05	Combinatorics and geometry
+jfab20/BallRivoal	11	Algebra and number theory
+jiajunma/geothetalean	22	Algebra and number theory
+JilinWang326/Begriffsschrift-in-lean	03	Logic and computability
+JilinWang326/Int-complete	03	Logic and computability
+jingxiangma/AxiomaticGW	14	Algebra and number theory
+jjdishere/CPAlgClosed	11	Algebra and number theory
+jjtowery/Bicategorical-Whitehead	18	Algebra and number theory
+joelriou/lean-derived-categories	18	Algebra and number theory
+joelriou/reedy	18	Algebra and number theory
+joelriou/SdgCat	18	Algebra and number theory
+joelriou/topcat-model-category	55	Combinatorics and geometry
+jpbald93/artin-correlations	11	Algebra and number theory
+jsm28/AperiodicMonotilesLean	52	Combinatorics and geometry
+jt496/AESBrandt	05	Combinatorics and geometry
+Julian-Kuelshammer/ExtensionClosedSubcategoriesOfAn	16	Algebra and number theory
+kashiwabarakenji/avg-rare	05	Combinatorics and geometry
+kashiwabarakenji/frankl_lean	05	Combinatorics and geometry
+kbuzzard/ClassFieldTheory	11	Algebra and number theory
+kbuzzard/Hochster	13	Algebra and number theory
+kebekus/ProjectVD	30	Analysis and probability
+KentaroKajiyama/SymmetricTensorProof	05	Combinatorics and geometry
+kiyo-e/CrooksJarzynskiLean	60	Analysis and probability
+KunhongDu/HoTT-Model	03	Logic and computability
+laughinggas/padic-L-functions4	11	Algebra and number theory
+lauramonk/FriedmanStrongConv	05	Combinatorics and geometry
+leanprover-community/con-nf	03	Logic and computability
+leanprover-community/flt-regular	11	Algebra and number theory
+leanprover-community/sphere-eversion	57	Combinatorics and geometry
+LennyTaelman/light-condensed-injective	18	Algebra and number theory
+LeonardoSanBenitez/lattice-volume-interpolation-lean	52	Combinatorics and geometry
+LiaMalato/StarCombinatoryCalculus	03	Logic and computability
+LidiaRR/LeanSensitivity	68	Logic and computability
+lluiseriksson/lean-2d-yang-mills	81	Analysis and probability
+lluiseriksson/lean-connes-kreimer	16	Algebra and number theory
+lluiseriksson/lean-zero-free-regions	82	Analysis and probability
+LodeVermeulen/Lean4_Bogdanovs_lemma	05	Combinatorics and geometry
+LordGoatius/planepartitions	05	Combinatorics and geometry
+LucDuponcheelAtGitHub/coEndoYoneda	18	Algebra and number theory
+LukeJ445/QWalkMixing	81	Analysis and probability
+M-Cotter/CCA-in-lean	13	Algebra and number theory
+m4lvin/lean4-pdl	03	Logic and computability
+mariainesdff/HassePrinciple	11	Algebra and number theory
+mariainesdff/LocalClassFieldTheory	11	Algebra and number theory
+mariainesdff/norm_extensions_lean_4	12	Algebra and number theory
+marozols/clifford-project	20	Algebra and number theory
+mbkybky/QuillenSuslin	13	Algebra and number theory
+mbouyack/angel-vs-devil	91	Analysis and probability
+mckoen/quasicategory	18	Algebra and number theory
+mdnestor/Integrodifference	45	Analysis and probability
+mfornet/busybeaver	03	Logic and computability
+mgignoux/lean4-gl-coalgebras	03	Logic and computability
+MichaelStollBayreuth/Weights	14	Algebra and number theory
+mik-jozef/etst	03	Logic and computability
+Mirebeau/2026_LEAN_GuaranteedSubsol	35	Analysis and probability
+mirjanic/wam_lean	40	Analysis and probability
+mistarro/local-rings	13	Algebra and number theory
+mitchell-horner/Supersaturation	05	Combinatorics and geometry
+Mrc-Smn/QWF_lean	15	Algebra and number theory
+nathan-albin/lean-modulus	05	Combinatorics and geometry
+nhurtig/lean-category	18	Algebra and number theory
+nickolasandersen/lean-partitions	11	Algebra and number theory
+nielsvoss/levy-steinitz	40	Analysis and probability
+NoahW314/KostkaNumbers	05	Combinatorics and geometry
+NoahW314/Lean-Tnorms	03	Logic and computability
+NoahW314/SymmetricIdeals	13	Algebra and number theory
+NoneMore/MorleyCategoricityTheorem	03	Logic and computability
+NoneMore/StabilityTheory	03	Logic and computability
+not-gary/pachner	57	Combinatorics and geometry
+npflueger/demazure	05	Combinatorics and geometry
+or4nge19/ThermodynamicsLean	80	Analysis and probability
+ou-school-repos/program-arrangement-extraconnectivity	05	Combinatorics and geometry
+PanakaKotarot/Lean	54	Combinatorics and geometry
+parabamoghv/DashedMonoids	18	Algebra and number theory
+Parcly-Taxel/Redhill	11	Algebra and number theory
+Paul-Lez/PersistentDecomp	55	Combinatorics and geometry
+peabrainiac/classifying-bundles	55	Combinatorics and geometry
+petekos-math/HarFunctionsOnGroups	60	Analysis and probability
+pfaffelh/separating	46	Analysis and probability
+pinsky-three/icah-lean	03	Logic and computability
+pitmonticone/FLT3	11	Algebra and number theory
+pokrc/jsp_claim	05	Combinatorics and geometry
+ppls-nd-prs/formalizing-axiomatic-theories-of-truth	03	Logic and computability
+pragyaangaur/Polyhex-Hull	52	Combinatorics and geometry
+pragyaangaur/Real-Power-Cauchy-Schwarz	26	Analysis and probability
+Qulinecier/KS_SAT	81	Analysis and probability
+Qulinecier/Ray_Chaudhuri_Wilson	05	Combinatorics and geometry
+rapgru/axioms-of-adaptivity	65	Analysis and probability
+ReemMelamed/greenFFT	20	Algebra and number theory
+RemyDegenne/brownian-motion	60	Analysis and probability
+RemyDegenne/e-values	62	Analysis and probability
+RemyDegenne/testing-lower-bounds	62	Analysis and probability
+Rida-Hamadani/LeanHS1960	05	Combinatorics and geometry
+rileytao/eulerbox	11	Algebra and number theory
+riyazahuja/Whitney-Graustein-Theorem	57	Combinatorics and geometry
+RobinPetit/CaroWeiType	05	Combinatorics and geometry
+roman3017/FinLin	15	Algebra and number theory
+rspencer01/planar_rooks	16	Algebra and number theory
+SamuelE0271194/YoungDiagram	05	Combinatorics and geometry
+scottdhughes/erdos137	11	Algebra and number theory
+scottdhughes/erdos942	11	Algebra and number theory
+seanm27lol/Liquid-TQFT-lean-CMCM	18	Algebra and number theory
+sebastian-griego/pgraph	05	Combinatorics and geometry
+seewoo5/lean-poly-abc	11	Algebra and number theory
+sgouezel/SmaleSpaceLean	37	Analysis and probability
+shosonoda/lean-shde	35	Analysis and probability
+siddhartha-gadgil/Polylean	16	Algebra and number theory
+singerng/steinberg-formalization	20	Algebra and number theory
+sinhp/HoTTLean	03	Logic and computability
+Siyuan23333/Transfer-System	55	Combinatorics and geometry
+smorel394/TS1	05	Combinatorics and geometry
+SnO2WMaN/lean4-concatenation-theory	03	Logic and computability
+SpencerWoolfson/biyoneda	18	Algebra and number theory
+staroperator/boolean-valued-models	03	Logic and computability
+sterraf/ChainBounding	03	Logic and computability
+SteveWmoc/takeuti-glc	03	Logic and computability
+sun123zxy/ninegates-lean4	05	Combinatorics and geometry
+SuvirRathore/lambda_adic_slice	11	Algebra and number theory
+sven-manthe/A-formalization-of-Borel-determinacy-in-Lean	03	Logic and computability
+T1mberland/Lean-Sudakov	60	Analysis and probability
+t4ccer/misere-games	91	Analysis and probability
+taeyool/lean-flag-algebras	05	Combinatorics and geometry
+technosentience/united-monoids	18	Algebra and number theory
+teorth/equational_theories	08	Algebra and number theory
+teorth/pfr	11	Algebra and number theory
+teorth/symmetric_project	26	Analysis and probability
+thefundamentaltheor3m/Sphere-Packing-Lean	52	Combinatorics and geometry
+thegreatseo/multivar-indep-formalize	05	Combinatorics and geometry
+theorasparrow/Ogawa2001	94	Analysis and probability
+thiago-monteiro/erdos11	11	Algebra and number theory
+tokengr1nder/Erdos252	11	Algebra and number theory
+TokyoProbabilityGroup/SYK_CLT	60	Analysis and probability
+TomasOrtega/test_dtgo	90	Analysis and probability
+tomdif/eml-lean	26	Analysis and probability
+unaoya/Trapezoid	28	Analysis and probability
+urkud/SardMoreira	58	Analysis and probability
+uw-math-ai/Determinantal-Polynomials	14	Algebra and number theory
+uw-math-ai/monogenic-extensions	13	Algebra and number theory
+vasnesterov/HadwigerNelson	05	Combinatorics and geometry
+velvetmonkey/kuramoto-lean	37	Analysis and probability
+Vepnar/AKS-primality	68	Logic and computability
+WeAreDevo/efs_lean	03	Logic and computability
+Whysoserioushah/BrauerGroup	16	Algebra and number theory
+WilliamCoram/PhD	11	Algebra and number theory
+wwylele/HahnEmbedding	06	Algebra and number theory
+wwylele/Poncelet	51	Combinatorics and geometry
+XintaoYu/p_adic_L_function	11	Algebra and number theory
+Xinze-Li-Moqian/The-polynomial-method-and-restricted-sums-of-congruence-classes	11	Algebra and number theory
+YaelDillies/apap	11	Algebra and number theory
+YanYablonovskiy/AlgebraicWheelTheory	08	Algebra and number theory
+ybenmeur/dieudonne	14	Algebra and number theory
+ybenmeur/schlessinger	14	Algebra and number theory
+YijunYuan/HarderNarasimhan	06	Algebra and number theory
+YnirPaz/PCF-Theory	03	Logic and computability
+Yutrej/Lean_project	11	Algebra and number theory
+YuvalFilmus/chvatal-lean	05	Combinatorics and geometry
+YuvalFilmus/Polymorphisms	68	Logic and computability
+zabolotskii/abercrombie_sequence	11	Algebra and number theory
+Zli-Math/Weil_Rep_finitefield	20	Algebra and number theory
