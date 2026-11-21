@@ -36,7 +36,7 @@ ctd/
   under `data/downloads/`.
 - `census.tsv` is the full sample list. It has one row per repository of the census frame, the row of Table 1 where the
   repository stops (`step`) and the reason (`reason`), in the wording of Table 1. The 255 census projects also carry the
-  measured commit, the Lean toolchain, the version date and the sample they belong to (`primary`, `extended` or
+  measured commit, the Lean toolchain, the directory of the Lake project inside the repository (`project_directory`), the version date and the sample they belong to (`primary`, `extended` or
   `full`; each sample contains the previous ones).
 - `annotations/` holds the results of the three steps that a language model performed: research level, field, and
   main results. We ran DeepSeek V4.1 Flash zero-shot with the prompt in `prompt.md` and then checked the output by hand.

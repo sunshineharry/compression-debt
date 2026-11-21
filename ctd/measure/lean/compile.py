@@ -7,6 +7,8 @@ pins (Mathlib itself is not compiled). The build happens in a temporary copy of 
 
 from __future__ import annotations
 
+import fcntl
+import json
 import logging
 import os
 import re
@@ -21,12 +23,12 @@ from ctd.measure.lean import export
 logger = logging.getLogger(__name__)
 
 
-def project_directory(checkout: Path) -> Path:
-    """The directory of the checkout that holds the Lake project (``lean-toolchain`` next to a ``lakefile``)."""
-    for candidate in [checkout, *sorted(p for p in checkout.glob("*") if p.is_dir())]:
-        if (candidate / "lean-toolchain").exists() and any(candidate.glob("lakefile.*")):
-            return candidate
-    raise FileNotFoundError(f"no Lake project in {checkout}")
+def project_directory(checkout: Path, recorded: str) -> Path:
+    """The directory of the checkout that holds the Lake project, as census.tsv records it (``project_directory``)."""
+    directory = checkout / recorded
+    if not (directory / "lean-toolchain").exists() or not any(directory.glob("lakefile.*")):
+        raise FileNotFoundError(f"no Lake project in {directory}")
+    return directory
 
 
 @contextmanager
@@ -109,8 +111,48 @@ def build_directory(project: Path) -> Path:
     raise RuntimeError(f"no build directory of the project in the library path {path.stdout.strip()}")
 
 
-def build(project: Path, cache: Path) -> int:
-    """Fetch the official Mathlib cache and run the project's default build; returns lake's exit status.
+def _head(directory: Path) -> str:
+    done = subprocess.run(
+        ["git", "-c", "safe.directory=*", "-C", str(directory), "rev-parse", "HEAD"], capture_output=True, text=True, check=False
+    )
+    return done.stdout.strip() if done.returncode == 0 else ""
+
+
+def pin_dependencies(project: Path, dependencies: list[dict[str, str]]) -> list[str]:
+    """Put every Lake dependency of the project at the commit recorded for it (lake_dependencies.tsv) before Lake runs.
+
+    A package that is not in the packages directory yet, or at another commit, is fetched by its commit hash and checked out; a
+    commit that is on no branch any more cannot be cloned but can be fetched this way. Lake then finds the package at the commit
+    its manifest names and clones nothing. Returns the packages that could not be put at their commit.
+    """
+    manifest = json.loads((project / "lake-manifest.json").read_text()) if (project / "lake-manifest.json").exists() else {}
+    packages = project / manifest.get("packagesDir", ".lake/packages")
+    problems = []
+    for row in dependencies:
+        if row["type"] != "git":
+            continue
+        directory = packages / row["package"]
+        if _head(directory) == row["rev"]:
+            continue
+        git = ["git", "-c", "safe.directory=*", "-C", str(directory)]
+        directory.mkdir(parents=True, exist_ok=True)
+        if not (directory / ".git").exists():
+            subprocess.run([*git, "init", "-q"], capture_output=True, check=False)
+            subprocess.run([*git, "remote", "add", "origin", row["url"]], capture_output=True, check=False)
+        fetched = subprocess.run([*git, "fetch", "-q", "origin", row["rev"]], capture_output=True, check=False)
+        # Lake finds the release of a package (ProofWidgets: its prebuilt JavaScript) by the tag at the commit: the tags come too
+        subprocess.run([*git, "fetch", "-q", "--tags", "origin"], capture_output=True, check=False)
+        if fetched.returncode == 0:
+            subprocess.run(
+                [*git, "-c", "advice.detachedHead=false", "checkout", "-q", row["rev"]], capture_output=True, check=False
+            )
+        if _head(directory) != row["rev"]:
+            problems.append(f"{row['package']} not at {row['rev'][:12]}")
+    return problems
+
+
+def build(project: Path, cache: Path, dependencies: list[dict[str, str]]) -> int:
+    """Pin the dependencies, fetch the official Mathlib cache and run the project's default build; returns lake's exit status.
 
     A build can fail on parts that are not Lean libraries (a C library of a dependency, an executable); the Lean modules
     that did compile have their .ilean files, and those are the ones measured.
@@ -122,7 +164,14 @@ def build(project: Path, cache: Path) -> int:
         "GIT_CONFIG_KEY_0": "safe.directory",
         "GIT_CONFIG_VALUE_0": "*",
     }
-    subprocess.run(["lake", "exe", "cache", "get"], cwd=project, env=env, check=False)
+    for problem in pin_dependencies(project, dependencies):
+        logger.error("dependency %s", problem)
+    cache.mkdir(parents=True, exist_ok=True)
+    with open(cache / ".get.lock", "w") as lock:
+        # The cache tool keeps a temporary file in the cache directory: two runs fetching into one directory at the same time
+        # delete each other's file and both fail. The files themselves stay shared, only the fetching takes turns.
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        subprocess.run(["lake", "exe", "cache", "get"], cwd=project, env=env, check=False)
     return lake(["lake", "build"], project, env).returncode
 
 
@@ -177,6 +226,6 @@ def export_constants(project: Path, exporters: Path, out: Path, modules: list[st
     export.run(binary, project, out, modules)
 
 
-def copy_checkout(checkout: Path, target: Path) -> Path:
+def copy_checkout(checkout: Path, target: Path, recorded: str) -> Path:
     shutil.copytree(checkout, target, ignore=shutil.ignore_patterns(".git", ".lake"), dirs_exist_ok=True)
-    return project_directory(target)
+    return project_directory(target, recorded)
