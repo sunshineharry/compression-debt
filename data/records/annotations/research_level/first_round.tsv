@@ -1,0 +1,1525 @@
+repo	label	note
+1a776/IMO-	N-comp	Formalization of two IMO problems
+2540825244/m2r-group-7	N-edu	Student project classifying groups of order up to 31.
+658060/topos	N-dup	Port of lean3 topos library following Mac Lane–Moerdijk
+A-M-Berns/Formalized-Agent-Foundations	N-ai	Formalizes AI agent-foundations and open-source game-theory papers.
+AEjonanonymous/The-Code-of-Hammurab-AI	N-ai	Type-theoretic code of conduct for autonomous AI agents
+AEjonanonymous/Whittaker-Zero-Invariant	N-crank	Private Whittaker-field electrodynamics framework with SystemVerilog
+ANSSI-FR/lean-cryptolib	N-cs	Cryptography verification support library; no research theorem
+ATOMSLab/LFSE2024	N-edu	Lean for Scientists and Engineers course materials
+ATOMSLab/LeanDimensionalAnalysis	N-infra	Formalized dimensional analysis foundations; no research theorem
+ATOMSLab/LeanLJ	N-infra	Lennard-Jones molecular simulation foundations in Lean
+ATOMSLab/LeanSMILES	N-nonmath	Formalizing SMILES molecular representations and chemistry/ML algorithms.
+AbdullahAlmanei/clifford-universality-lean	Y	Clifford+T approximate universality quantum result
+AbdullahAlmanei/two-control-lean	Y	Formalizes paper on optimal quantum gates with two controls.
+AbdullahAlmanei/two-control-toffoli-lean	N-cs	Optimal Toffoli gate implementation and lower bound; quantum computing
+Achxy/k-17-124	Y	Formalization accompanying paper on finite presentations of metabelian groups.
+Adi-Swag/lean-geometry-compiler	N-cs	Geometry theorem formalization/verification project and prover tool.
+AeneasVerif/icfp-tutorial	N-edu	Aeneas verification tool installation tutorial
+Akwardbro/RamificationGroup	N-infra	Formalization of ramification group theory in algebraic number theory.
+AlexBrodbelt/metric-spaces-and-topology-game	N-edu	lean4game template/skeleton for educational topology game
+AlexDuchnowski/rubiks-cube	N-other	Rubik's cube formalization and visualization; no research theorem
+AlexKontorovich/CoveringSpacesProject	N-infra	Covering spaces blueprint/library; standard topology, no specific research theorem.
+AlexKontorovich/PrimeNumberTheoremAnd	N-infra	Analytic number theory library: PNT, PNTAP, Chebotarev
+AlexKontorovich/RealAnalysisGame	N-edu	Real analysis learning game; educational.
+AlexKontorovich/quasi-rh	Y	Zero-free half-plane Re(s)>11/12 for zeta (quasi-RH)
+AlexLoitzl/pumping_cfg	N-unverified	No README; goal cannot be determined
+AlexeyMilovanov/GS	Y	Vereshchagin's matching rules for substitution and hierarchical tilings
+AlexeyMilovanov/kolmogorov-complexity-lean	N-edu	Formalizes algorithmic information theory from Shen/Uspensky/Vereshchagin text
+AlexisOlson/natural-latents	?Y	Formalizes natural-latents theorem from AI theory research.
+AlexisOlson/stochastic-to-deterministic-latents	?Y	Proves T(p) ≤ 2τ(p) for binary 2×2 laws; standalone research inequality.
+AmosNico/validator	N-cs	Verified validator for automated planning unsolvability certificates.
+AnandGokhale/LeanForControl	N-infra	Linear-systems/control theory library, no main theorem.
+AnirudhG07/LeanHuffmanCoding	N-cs	Course project implementing Huffman coding and proving algorithm optimal
+AnkYog/LeanTutorial1	N-edu	Lean tutorial code for YouTube and Lean 4 Web
+AntheaLiles/k7pl	N-cs	KonSept programming language implementation in Lean 4
+Antoine-dSG/frieze_patterns	Y	Formalizes Fibonacci maximum sequence for Coxeter frieze patterns.
+Archon4CR/test	N-cs	three NP-completeness reductions; framework test project
+Arij-Aziz/Selberg_improvement_general	Y	Extends Selberg majorant construction to squarefree moduli; research number theory.
+Arithmon/K7-Lean	N-crank	"Private ""Arithmon K₇"" unified framework with conditional statements"
+Arrow7000/boom	N-cs	Formalizes tree calculus triage variant; programming-language semantics
+Arrow7000/fhm	N-cs	Formalised Hindley–Milner type inference and language semantics.
+Arthur742Ramos/chess-lean	N-dup	Lean reimplementation/port of Isabelle/HOL chess kernel.
+Asad-Shahab/erdos-809-lean	Y	Burr–Erdős–Graham–Sós conjecture for seven-cycle (arXiv:2609.38286)
+AshishKumar4/Principia	N-ai	AI-scientist system for physics; machine-checked library and evidence ledger
+AviCraimer/relational-calculus-library-lean4	N-edu	Lean library and educational resource for relational calculus
+AxiomMath/AgreeToDisagree	?Y	Formalizes Aumann agreement theorem/paper on assumption accounting.
+AxiomMath/BerkovichUncu	Y	Bijective proof of Berkovich–Uncu partition theorem, arXiv:2608.05142
+AxiomMath/DedekindZetaZeroFree	Y	Quasi-Riemann hypothesis for Dedekind zeta functions, Theorem 1.1.
+AxiomMath/IMO2026	N-comp	IMO 2026 problems; competition benchmark.
+AxiomMath/PartitionPolynomial	Y	Partition polynomial reciprocals arXiv paper artifacts
+AxiomMath/PartitionZheng	Y	Formalizes Zheng's lower bound on odd partition values (Ono–Swaminathan appendix).
+AxiomMath/PrimeGapsLib	?Y	Prime gaps formalizations targeting research-level bounded-gap results.
+AxiomMath/PrimeNumberTheoremAnd	N-dup	Temporary local fork of Kontorovich's PrimeNumberTheoremAnd; duplicate.
+AxiomMath/Putnam2025	N-comp	Putnam 2025 problems solved by AxiomProver.
+AxiomMath/RogersRamanujan	Y	Formalizes Rogers–Ramanujan identities and q-series paper arXiv:2607.01544.
+AxiomMath/ZetaZeros	Y	Lamzouri's proof that over 2/3 of zeta zeros are simple.
+AxiomMath/ZetaZerosV2	Y	Lamzouri's proof: >2/3 zeta zeros simple and on critical line
+AxiomMath/dead-ends	Y	Accompanies paper arXiv:2602.05095 on square-free digit walks
+AxiomMath/fel-polynomial	Y	Fel's conjecture on syzygies of numerical semigroups; accompanies arXiv paper.
+AxiomMath/lattice-triangle	Y	Accompanies arXiv:2603.23928 on paucity of lattice triangles.
+AxiomMath/parity-differential	Y	Accompanies arXiv:2602.03722 on parity of k-differentials.
+AxiomMath/partial-regularity	Y	Accompanies paper arXiv:2602.05090 on partially regular primes
+AxiomMath/ramanujan-tau-misses-primes	Y	Accompanies arXiv paper: ABC implies Ramanujan tau misses almost all primes.
+Axiomatic-AI/lean-branch-number	N-cs	Formalizes Theorem 1 of branch-number algorithm paper (cryptography).
+Axiomatic-AI/lean-qkd	Y	Formalizes Lemma 1 of Lo-Chau 1998 QKD paper
+AydenLamp/thesis	N-unverified	README is only Lean blueprint template text.
+BaDaaS/feynman	N-edu	Verified illustrated quantum-mechanics book; educational physics text.
+Bacon-labs/tamago	N-cs	smart contract suite for Verity
+Bacon-labs/tamaswap	N-cs	Verified DEX modeled on Uniswap v2 smart contracts.
+Balthagas/Leslie2	N-cs	PLTS and probabilistic simulation soundness; concurrency/PL semantics formalization
+BarinderBanwait/ramanujan_nagell	Y	Formalizes Ramanujan–Nagell theorem; complete, no sorries.
+BasisResearch/VerifiedJS	N-cs	Verified JavaScript-to-WebAssembly compiler.
+BenFrohman/NS_Millennium_Proof	N-crank	Claims 3D Navier-Stokes global regularity via private framework.
+BenFrohman/Test-Practice-Repo	N-crank	"Claims Navier–Stokes global regularity via private ""Frohmanian"" theory."
+Beneficial-AI-Foundation/FloatSpec	N-dup	Port of Coq Flocq floating-point library
+Beneficial-AI-Foundation/KeyedVerificationAnonymousCredential-model	N-cs	Lean model of Orrù's keyed-verification anonymous credentials paper.
+Beneficial-AI-Foundation/PostQuantumeXtendedDiffieHellman-model	N-cs	Documentation for PQXDH post-quantum Diffie-Hellman protocol formalization
+Beneficial-AI-Foundation/curve25519-dalek-lean-verify	N-cs	Verification of curve25519-dalek Rust cryptography implementation
+Beneficial-AI-Foundation/deductive-vericoding	N-cs	Tactics-driven verified code generation and verification.
+Beneficial-AI-Foundation/kvac-mergequeue-test	N-cs	KVAC framework formalization from Orrù ePrint 2024/1552; cryptography.
+Beneficial-AI-Foundation/secure-messaging	N-cs	Formal verification of secure-messaging protocols and cryptographic primitives.
+Beneficial-AI-Foundation/vericoding	N-comp	Benchmark/evaluation set for formally verified program synthesis.
+BennyAvelin/AbsorptionCutoff	Y	absorption cutoff for rounded Gaussian random dynamics paper
+Bergschaf/Localic-Caratheodory-Extensions	?Y	Localic Carathéodory measure extension; research-level locale theory.
+Bergschaf/banach-tarski	Y	Old formalization of Banach-Tarski paradox.
+Bergschaf/lean-banach-tarski	Y	Formalizes Banach-Tarski paradox.
+BhorisDhanjal/KeplersLawsLean	N-edu	Kepler's laws via comoment maps; classical textbook theorem, educational.
+BochaoKong/nullstellensatz	?Y	Formalizes Rückert Noetherianity and local analytic-geometry foundational theorems.
+BoltonBailey/FormalQuestions	N-other	Personal collection of open questions with unclear research goal
+BoltonBailey/formal-snarks-project	N-cs	Linear PCP SNARKs cryptography formalization
+BrookWW/LeanStationaryHarmonicMaps	Y	Monotonicity formula for stationary harmonic maps
+Brunn-Minkowski-in-Lean/BrunnMinkowski	?Y	Brunn-Minkowski theory/inequality; classical but deep
+CBirkbeck/AINTLIB	N-infra	"AI-maintained number-theory library, ""mathlib for number theory."""
+CBirkbeck/FltRegulartest	Y	Fermat's Last Theorem for regular primes (Kummer).
+CBirkbeck/LeanBridge	N-unverified	README none; goal cannot be determined
+CBirkbeck/ModFormDims	N-unverified	Default Lean 4 project template; modular-forms name only
+CBirkbeck/WeilConverse	N-unverified	Default Lean 4 project template; target unclear
+CBirkbeck/hopf-s6-blueprint	N-crank	Blueprint for claimed six-sphere Hopf problem solution.
+CBirkbeck/padic-L-functions	?Y	Formalizes arXiv:2309.15692 lecture notes on p-adic L-functions
+CBirkbeck/uniform-sheafy-tate-domains-lean	Y	Two counterexamples in uniform sheafy Tate rings paper.
+Camille1024/Truel-Blueprint	N-edu	Formalizes classic three-player Truel game-theory puzzle
+CaptainSude/Liouville-Goldbach	Y	Goldbach-type theorem for Liouville function; paper and Lean proof
+CaptainSude/Liouville-Goldbach-Multiples-of-Four	?Y	Specific Liouville-Goldbach theorem for multiples of four
+CarlKCarlK/range-set-blaze-lean	N-cs	Proves Range Set Blaze Rust algorithms correct in Lean.
+ChanYuxu/domain-theory-book-formalization	N-cs	Formalizes Abramsky-Jung Domain Theory; denotational semantics foundations
+Clap-lang/clap-lean	N-cs	Compiler from Lean subset to SNARK circuits.
+Claredz/cordis-lean	N-cs	Formalizes and audits CS paper on spatiotemporal composability paradigm.
+CloK-Lab/OpenGA	N-infra	Geometric analysis/measure theory library; no single research theorem.
+Command-Master/lean-bourgain	Y	Bourgain extractor [Bou05], Szemeredi-Trotter in finite fields [BKT04].
+CoolRmal/Project1	N-unverified	README is only Lean 4 Project Template; goal undetermined
+CoolRmal/odd-zeta-irrationality	Y	Formalizes preprint proving irrationality of some higher odd zeta values.
+Corrram/copula	N-infra	Copula theory library on Mathlib; no single research main theorem.
+CusYojo/M4R_1	N-unverified	template README; goal unspecified
+CusYojo/M4R_weierstrass	N-unverified	template README; Weierstrass target unspecified
+Cypoe/isar-proofs	N-cs	Minimal combinatory calculus and categorical invariant kernel for dialects.
+DafinaTrufas/Intuitionistic-Logic-Lean	N-edu	Formalization of intuitionistic propositional logic; textbook logic material.
+DakeBU/Auto-Bandit-RL-Proof-In-Sleep	N-ai	ABRL automated theorem proving harness for bandit/RL theory
+DakeBU/Automization-Sampling-Optimisation-Geometry-Lib	N-cs	ATP system plus general sampling/optimisation/geometry Lean library.
+DakeBU/QuantumComputinglib-QuantumComputingBench	N-ai	quantum computing library plus QA benchmark for models
+Danelnov/Lambda-Calculus-Formalization	N-cs	Lambda-calculus formalization with de Bruijn indices; PL semantics.
+DanielDavalos93/reversible-occ-nets	N-cs	Full formalization of reversible occurrence nets (concurrency theory)
+DanielHL/autoformalization_pilot	N-comp	Template examples for an autoformalization dataset
+DannyExperiments/a211420-fixed-divisor	Y	Strengthening of OEIS A211420 fixed-divisor conjecture
+DavidLedvinka/MeanValueInequality	N-edu	Formalizes the classical mean value inequality.
+DawidLipin/Project_Tate_Thesis	Y	Formalizing Tate's thesis, research-level dissertation
+Deicyde/QFT	N-infra	Broad multi-book QFT foundations library; no single research theorem
+Deicyde/hartshorne	N-edu	Formalization of Hartshorne Chapter I textbook
+Deicyde/hatcher-at	N-edu	Formalization of Hatcher's Algebraic Topology textbook
+Deicyde/hilbert-smith	Y	Formalizes OpenAI proof of Hilbert–Smith conjecture, finite dimensions
+Deicyde/quaternion-algebras	N-infra	basic quaternion algebra theory following Voight Chapter 2
+Deicyde/wikifunctions	N-cs	Lean model/contracts for Wikifunctions software functions.
+Deicyde/zeta7-irrational	Y	Formalizes Anand's preprint claiming ζ(7) is irrational.
+Dengnifer/MIPStarRE-QPBT	Y	Four results from MIP*=RE (arXiv:2001.04383) Pauli test
+Dengnifer/MIPStarRE-QPBT-bak	Y	MIP*=RE quantum Pauli basis test, arXiv:2001.04383.
+DhyeyMavani2003/chip-firing-with-lean	Y	Complete formalization of Riemann–Roch theorem for graphs (Baker–Norine).
+DiagonaLean/DiagonaLean	N-cs	Tactic toolkit for computability-theoretic reasoning and undecidability.
+DikieDick/formalmethods-project	N-edu	Course project formalizing untyped lambda calculus models.
+Dishah3241/EdgeThresholdUniqueness	Y	Proves uniqueness of complete graph at C(d+2,2) edges
+Dishah3241/Erdos1007	Y	Extremal half of Erdős problem 1007, K₃,₃ result.
+Dishah3241/Erdos1007Dim5	Y	Dimension-five case of Erdos problem 1007; fifteen-edge minimum.
+Dishah3241/FKSEdgeThreshold	Y	Proves Theorem 3 of Frankl-Kupavskii-Swanepoel embedding graphs paper.
+Dishah3241/FKSProblem1	Y	Lean-checked proof of FKS Problem 1 for graphs on ≤2d vertices
+Dishah3241/FKSProblem2	Y	Proves d=3 case of FKS Problem 2 (Frankl-Kupavskii-Swanepoel).
+DominikPeters/ABCVotingLean	N-infra	Theory library for approval-based committee voting; no single main theorem
+DominikPeters/HardnessReductionsLean	N-cs	Catalog of NP-hardness reductions in Lean
+DominikPeters/KemenyHardnessLean	Y	Paper: Kemeny rank aggregation NP-hard for three voters (arXiv).
+DominikPeters/SocialChoiceLean	?Y	Arrow and Gibbard–Satterthwaite impossibility theorems; classical research results.
+Dominique-Lawson/Directed-Topology-Lean-4	?Y	Directed topology development aiming at Van Kampen theorem, research-level directed algebraic topology.
+EgoFakeFantasy/PCFAlephOmega4	Y	Shelah PCF theory, 2^aleph_omega < aleph_omega4 bound
+ElNando888/KrafftSieve	N-crank	Claimed Krafft sieve framework for twin primes.
+ElNando888/PoissonViaCRT	Y	"Granville–Kurlberg ""Poisson statistics via the CRT"""
+ElifUskuplu/Stlc_deBruijn	N-cs	Simply typed lambda calculus with de Bruijn indices
+EntropyIncreaser/Prism	Y	Formalizes Strassen's asymptotic spectra theory from survey.
+Esythium/collatz-endpoint-lean	N-crank	Claims Collatz-related endpoint sparsity result; no accepted paper.
+EvolvingPrograms/erdos-simonovits-degeneracy	Y	Disproves Erdős–Simonovits degeneracy conjecture for all r ≥ 2.
+FMLJohn/CanonicalMorphism	N-unverified	template README; canonical morphism target unspecified
+FMLJohn/HilbertPolynomial	N-edu	Formalizes classical Hilbert polynomial/Hilbert-Serre theorem for graded modules.
+FabioArnez/sigreg-vfe-correspondence-lean	N-cs	Formalizes algebraic core of an ML/JEPA theory paper
+FelipePenafiel/social_network_lean	Y	Formalizes stochastic social-network metastability paper arXiv:2607.19651.
+FernandoChu/LeanMinicurso2025	N-edu	Minicourse materials on formalizing mathematics in Lean
+FordUniver/multicolorramsey	Y	"Formalizes paper ""Upper bounds for multicolour Ramsey numbers"" (arXiv:2410.17197)."
+FormalSAT/trestle	N-cs	SAT utilities, solver APIs, research codebase.
+FormalizedFormalLogic/Arithmetization	N-infra	weak arithmetic/metamathematics theory library
+FormalizedFormalLogic/Foundation	N-infra	Mathematical logic theory library; broad, no single research main theorem.
+FormalizedFormalLogic/GodExistence	N-nonmath	Gödel ontological argument; philosophy/theology
+FormalizedFormalLogic/Incompleteness	Y	Formalization of Gödel incompleteness theorem and related metamathematics results.
+FormalizedFormalLogic/ProvabilityLogic	?Y	Mechanization of provability-logic research results (GL/Solovay-style).
+FormalizedFormalLogic/goodstein-independence	Y	Kirby-Paris Goodstein independence over PA
+FormulaRabbit81/ProkhorovTheorem	?N-edu	Formalizes Prokhorov's theorem; standard graduate probability, likely classical.
+FredRaj3/SemicircleLaw	?Y	Formalizes Wigner's Semicircle Law (Kemp Theorem 2.3), deep random matrix result
+FujiHaruka/information-theory	N-edu	Shannon information theory following Cover & Thomas textbook
+Gabriele-Cassese/MorreyTwoComponentsLean	Y	Accompanies paper solving Morrey's problem in 2×m.
+GasStationManager/ArtificialAlgorithms	N-edu	Instructive collection of AI-implemented verified algorithms.
+GasStationManager/ArtificialTheorems	N-cs	Library of AI/ML theoretical foundations.
+GasStationManager/CodeProofTheArena	N-ai	Website for AI coding with hallucination-free formal proofs
+GasStationManager/FormalizeWithTest	N-ai	Automated verification for autoformalization of coding problems
+GasStationManager/LeanTool	N-ai	Utility connecting LLMs with Lean code interpreter
+GasStationManager/SafeVerify	N-ai	Script checking submitted Lean code/proofs against exploits for AI
+Geoc2022/AlgebraGame	N-edu	Lean4 game about basic abstract algebra
+GoldenPhysicsProject/GPPVerify	N-crank	private shadow holography physics framework
+GoldenPhysicsProject/GPPVerify2	N-crank	"Shadow holography ""Golden Physics"" speculative framework; not accepted theory."
+Hanziwww/erdos260	Y	Complete formalization resolving Erdős Problem 260.
+Happyves/BerLean_Workshop	N-edu	Workshop installation materials for BerLean; educational.
+Happyves/LeanGrowAlpha	N-cs	Proof-search tactic similar to Aesop; tooling.
+Haruhiyuki/superpermutations-preimage-chain-lower-bounds	Y	Paper on preimage-chain lower bounds for superpermutations
+Hayata-Yamasaki-Group/lean-quantum	N-infra	finite-dimensional quantum information theory foundations library
+Hilbert-beinghappy/lean-descriptive-set-theory	N-infra	Descriptive set theory library: Borel codes, hierarchy, universal sets.
+Hilda-Hyh/lean-affine-curve-neighborhoods	?Y	Course project formalizing curve neighborhoods for the infinite dihedral group.
+HiraethEcho/lean-toric	?Y	Rebuilds lean-toric; targets Fujino–Sato foliation theorem
+Hyphaeic/fdrs_formal	N-crank	Self-defined Function-Defined Radix Systems private framework
+IamMikeHelsel/ctrl	N-cs	Applied math library for controls, robotics, simulation, perception.
+IlPreteRosso/LEANearized-RadiiPolynomial	?Y	Formalizes Radii Polynomial Method for computer-assisted proofs.
+ImperialCollegeLondon/AnnalsChallenge	N-comp	Benchmark collection of statements from 2020s Annals papers.
+ImperialCollegeLondon/FLT	Y	Buzzard-led formalization of Fermat's Last Theorem
+ImperialCollegeLondon/LAGinLean2024	N-edu	Linear Algebra and Groups course material
+ImperialCollegeLondon/formalising-mathematics-2024	N-edu	2024 course notes for formalising mathematics in Lean.
+Intelligent-Internet/ii-logos-one-postulate-	N-crank	unified kinematic framework claiming Einstein used too many postulates
+IntroductionToLean/IntroductoryLean	N-edu	Introductory Lean textbook in Chinese
+Ivan-Sergeyev/seymour	Y	Formally verifies Seymour's matroid decomposition theorem.
+Izzimach/EffSpec-lean	N-cs	Effect monads / Dijkstra monads for all, PL semantics
+JADekker/LeanBourbaki	N-edu	Bourbaki Topologie Générale linked to Mathlib; textbook
+JD-Jones-ASES/PlanarMidpoint	Y	Dimension-two case of Nielsen–Okamura Conjecture 9.1
+JD-Jones-ASES/fs-formal	N-dup	Self-described port of fs-lower-bound-lean.
+JD-Jones-ASES/l2-lean	Y	Characterization theorem for two-fold Langford sequences (3l ≥ 2d−1).
+JD-Jones-ASES/ns-lean	Y	Square-difference-free sets in F_3[T] past conjectured bound, research result
+JD-Jones-ASES/persistent-sos	Y	Counterexample showing persistent failure of quartic SOS exactness; research result.
+JD-Jones-ASES/sperner-t7-lean	Y	Formalizes 7-vertex tournament Sperner-capacity result exceeding transitive-subtournament order.
+JD-Jones-ASES/x-ray-lean	Y	Constructive theorems on binary permutation X-rays; research combinatorics
+JJYYY-JJY/lean-normal-forms	Y	arXiv artifact, Kannan–Bachem Smith reduction
+JadAbouHawili/KnightsAndKnaves-Lean4Game	N-edu	Educational Lean 4 theorem-prover game teaching basic proofs.
+JadAbouHawili/Raymond-Smullyan-KnightsAndKnaves	N-edu	Knights-and-knaves puzzles from Smullyan's book
+James-Hanson/junk-theorems-in-lean	N-other	Collection of surprising junk theorems, misc proofs
+JamesGallicchio/LeanColls	N-cs	General-purpose Lean 4 collections library
+JarodAlper/stacks-and-moduli	Y	Formalizes Alper's research monograph Stacks and Moduli.
+JasonShroyer/sgc-lean	N-other	"Experimental original ""spectral geometry of consolidation"" framework; not a literature result"
+Jeffrey-Kuan/type-D-asymptotics-lean	Y	Type D ASEP long-time asymptotics paper (Kuan)
+Jiyuan-Tan/CausalSmith	N-ai	AI system/formalized causal-inference working papers.
+JobPetrovcic/ArtinWedderburn	N-edu	Classical Artin-Wedderburn theorem formalization
+JokerXin2025/Calculus_21	N-unverified	README only a title; goal cannot be determined.
+JokerXin2025/Proof-Script.Demo20260901	N-dup	Demo copy of sphere-packing formalization with proof scripts.
+JokerXin2025/ProofScript	N-cs	Compile-time proof DSL and export tooling for Lean.
+JonBannon/Sak-AI	N-infra	Operator algebra library targeting Sakai and Takesaki texts.
+JonBannon/SpectralTriples	Y	Spectral triples from Connes' noncommutative geometry, toward Fredholm index.
+JonCYeh/PeterWeylThmFinite	N-edu	Classical Peter-Weyl theorem for finite groups
+JonCYeh/peter-weyl-lean	N-unverified	README only default Lean 4 Project Template; goal undeterminable.
+JonRademacher/standing-algebra	N-cs	Formal admissibility framework for multi-agent system transformations.
+Jostamon/bernstein_inequalities	Y	"Formalizes inequalities from Harris, ""Bernstein's Polynomial Inequalities"""
+Julian/generatingfunctionology.lean	N-edu	Formalization of Wilf's generatingfunctionology textbook
+JulsDE/MRiscX	N-cs	RISC-V assembly verification using Hoare logic.
+Jun2M/Main-theorem-of-polytopes	N-unverified	Empty README; goal not determinable.
+KShu-HU/Fermat	N-unverified	README is only Lean 4 Project Template; goal undetermined
+KeShih/coupling-independence-implies-zero-freeness	Y	two papers on coupling independence and zero-freeness
+KentBeck/BPlusTreeLean	N-cs	B+ tree specification and implementation in Lean 4.
+Kevin-ishimwe/CarnahanStarling	N-nonmath	Carnahan–Starling hard-sphere equation of state; physics/chemistry
+KitaKen1/finite-simple-groups-lean	N-infra	Library of explicit finite simple groups with simplicity certificates, no main theorem
+KnoWellian/topological-entropic-periodic-table	N-crank	"Unconventional topological-entropic cosmology ""proof matrix""; private framework."
+Komyyy/ado	?N-edu	Formalizes Ado's theorem (classical Lie algebra) following Tao's proof.
+Koukyosyumei/PoL	N-cs	Tutorial formalization/verification of blockchain consensus and computation concepts.
+Koukyosyumei/Runwai	N-cs	Refinement-typed DSL for zk AIR constraints; cryptography/PL tooling.
+KunhongDu/HoTT-Model	Y	Simplicial model of HoTT, arXiv:1211.2851
+LANA-Project/genl	Y	Formalizes Mochizuki's Arithmetic elliptic curves in general position.
+LANA-Project/iut4-sec1	Y	Formalizes Mochizuki IUT IV Section 1 log-volume estimates.
+LATechLean/dgcat-blueprint	N-infra	Foundations of differential graded categories following Keller survey
+LR-UK/Bounded-orbit-wandering-domains	Y	Absence of bounded-orbit wandering domains; open complex dynamics question.
+LR-UK/exp-chaotic	Y	Formalizes Shen–Rempe-Gillen chaotic exponential map and Misiurewicz theorem
+LayerZero-Labs/jolt-qed	N-cs	Formally verifying Jolt zk-VM completeness and soundness.
+Lean-MoDS/StatsMLlib	N-infra	Reusable probability, statistics, learning-theory library; no single theorem.
+Lean-zh/IMO_2024	N-comp	Formalized IMO 2024 competition problem solutions
+LeanEconomics/LeanEconomics	N-nonmath	Formalization of economic theory and model-solving algorithms
+LeanHorn/SMTLib-to-Lean	N-cs	SMT-LIB query translation tool into Lean propositions.
+LeanMachineLearning/LML	N-cs	machine-learning formalization library, no single research theorem
+LeanPool/lean-pool	N-infra	Archive/library preserving Lean formalizations outside Mathlib's scope.
+Leandr0ER/NewLeanProject	N-unverified	README is only Lean 4 Project Template; goal undetermined
+LeastAuthority/STIR	N-cs	Cryptographic protocol STIR verification blueprint; cryptography/CS.
+LeastAuthority/WHIR	?Y	Blueprint to verify WHIR Reed-Solomon proximity protocol paper
+LeoLourson/Learning-Lean	N-other	Personal learning repo on spectral reflection problem; no named paper.
+LiamSchilling/AutomatePolynomial	N-cs	Reflection/tactic experiment for polynomial cryptographic proofs
+LieLean/LowDimSolvClassification	?Y	Classification of solvable Lie algebras of dimension ≤3; borderline classification result.
+Linyxus/capless-lean	N-cs	Lean mechanization of System Capless type soundness
+Linyxus/semantic	N-cs	Semantic type soundness for various calculi; PL metatheory.
+LionSR/CertifiedGaps	?Y	Certified spectral gaps of quantum spin chains, research project
+LionSR/MIPStarRE	Y	Formalization around MIP*=RE (arXiv:2009.12982)
+LionSR/QICLean	N-infra	Finite-dimensional quantum information/channel theory library; no single main theorem.
+LionSR/TNLean	N-infra	Tensor-network theory library; no single research main theorem.
+LionSR/oh-my-formalization	N-cs	Lean 4 formalization starter kit/template, not a research project
+LizBonn/RubikCubeGame	N-edu	Rubik's cube game/formalization
+LodeVermeulen/Lean4_Bogdanovs_lemma	Y	Formalizes Bogdanov's lemma from MathOverflow, quantum optics thesis result
+LongWeihan/ricci-curve-estimates	Y	Perelman finite extinction estimates, Ricci flow research.
+Luka-O/polya-enumeration-theorem	N-edu	Formalization of classical Pólya enumeration theorem and applications.
+M-Ismail-ZA/IsmailsPrimitives	N-crank	Private unified decision-theory framework, not accepted.
+M32026/3d-sticky-kakeya	Y	Wang–Zahl sticky-Kakeya Assouad-dimension lower bound.
+MAO3J1m0Op/algebra-in-lean	N-edu	Interactive problem set for advanced abstract algebra course
+MJ141592/weighted-chains-paper	Y	Formalizes paper generalizing Sperner's theorem via weighted chains.
+Maokami/vqc_in_lean	N-dup	Lean port of the Coq Verified Quantum Computing project.
+MarcIlunga/random-systems	N-cs	Formalizes Maurer's cryptographic random-systems framework.
+MariusFurter/MAT740-Topology-in-Lean-HS25	N-edu	Topology course formalizing point-set topology.
+Matherunner/formalproofs	N-other	Personal Lean proofs for amusement; no specific research target.
+Mathias-Stout/Many-sorted-model-theory	N-infra	Framework for many-sorted logic extending Mathlib; general library
+MatthiasIrlbeck/online-mst-lean	Y	Formalizes paper on convergence of random-order online MST model
+MaxWellApexLab/BicausalOT	Y	Bellman value representation for bicausal optimal transport, research optimal transport.
+MaxWellApexLab/BicausalOT-palomar	N-dup	Submission snapshot copy of BicausalOT, for Palomar registry.
+MaxWellApexLab/OrdinalAnalysis	?Y	Proof-theoretic ordinal analysis development (research-level logic)
+MechMath/IMO2026	N-comp	Lean formalizations and solutions of IMO 2026 problems.
+MechMath/MechGeoBench	N-comp	Benchmark of Euclidean geometry problems with machine-checked proofs
+MerLeanProver/ACMaxConjecture	Y	Complete Lean proof of Kolokolnikov's ACMAX conjecture.
+MesTTo/LeaTTa	N-cs	Machine-checked MeTTa semantics, interpreter, distributed atomspace protocols
+MetalCreator666/WhitneyGraustein	?Y	Whitney–Graustein theorem via h-principle, master thesis
+MichaelStollBayreuth/EulerProducts	?Y	Euler products/L-series; includes Dirichlet primes-in-AP theorem.
+MichaelStollBayreuth/Heights	N-infra	Height functions general theory library; no single research main theorem.
+MichaelStollBayreuth/LegendreQF	?Y	Formalizes Legendre's theorem on diagonal ternary quadratic forms.
+MichaelStollBayreuth/QuadraticIterates	Y	Formalizes Stoll's 1992 paper on Galois groups of iterated polynomials.
+MichaelStollBayreuth/Weights	Y	Formalizes Elsenhans–Stoll Minimization of hypersurfaces (arXiv:2110.04625)
+MingchenXia/hironaka	Y	Hironaka resolution of singularities; de Jong alteration.
+MingchenXia/pshd-lean	Y	Formalizes theorem: linewise subharmonicity implies plurisubharmonicity/upper semicontinuity.
+Mira-acc/cvp	Y	GapCVP NP-hardness below exponent 1/2 formalization.
+MixedMatched/formalizing-game-theory	N-infra	General formalization/library of game theory foundations
+MohanadAhmed/LeanMathSigProc	N-infra	Signal processing/communication math library, general applied results.
+NUS-Math-Formalization/CalculusSkeleton	N-edu	lean4game math game skeleton/template.
+NUS-Math-Formalization/coxeter	N-infra	Formalizes Coxeter group theory, no single research main theorem.
+NUS-Math-Formalization/minicourse	N-edu	Lean 4 minicourse notes for NUS students
+NaveenMaurya749/VerifiedVersionControl	N-cs	Verified version control for collaborating agents.
+NethermindEth/CertiPlonk	N-cs	zk constraint-system verification framework for Plonky3.
+NethermindEth/Clear	N-cs	Yul program verification framework and VC generator; smart contracts.
+NethermindEth/CompPoly	N-infra	Computational multivariate polynomial rings library.
+NethermindEth/EVMYulLean	N-cs	Formal model of EVM and Yul
+NethermindEth/FF_CVC5_Lean	N-cs	Finite-field equation solver via CVC5 and proof reconstruction.
+NethermindEth/FVIntmax	N-cs	Verifies Intmax protocol main theorem 1.
+NethermindEth/sp1-fv-poc	N-cs	SP1 zk chip verification proof-of-concept infrastructure.
+Neuron-Group/LeanTopology	N-edu	Formalizes basic topology from a Zhihu exposition, not research.
+Nielius/Tensorlayouts	N-cs	Formal proof of tensor layout mergeability conditions; array programming.
+NoneMore/MorleyCategoricityTheorem	?Y	Morley's categoricity theorem; significant model-theory result.
+NyxFoundation/tsl-formal-verification	N-cs	Formal verification of TSL hash signatures, ePrint 2025/889.
+OliverNicolau/AVD-lean	Y	Formalizes abstract Voronoi diagrams theory from computational geometry research
+OliverNicolau/clarkson-shor-lean	Y	Clarkson–Shor 1989 random sampling, Lemma 2.1/Theorem 3.1
+Oscario0/LeanBisection	N-cs	Bisection root-finding algorithm implementation and proofs.
+Oxelra-AI/Bandeira-0.2a-open-source	Y	Disproof of Bandeira's matrix AM–GM Open Problem 0.2(a).
+PalomarRegistry/PalomarTemplate	N-unverified	Submission template with toy theorem; no research goal.
+Panta-Rhei-Research/taulib	N-crank	"Independent ""theory of reality"" framework; not accepted research"
+Parcly-Taxel/Redhill	Y	"Formalizes paper ""Improved Lower Bounds for Strong n-Conjectures"""
+PatrickMassot/GlimpseOfLean	N-edu	Introduction to Lean theorem proving.
+PatrickMassot/verbose-lean4	N-cs	Controlled natural language tactics and commands for Lean.
+Paul-Antoine-Bonin/autoform-bot-intel-mac	N-ai	AutoformBot Lean formalization agent/CLI tooling
+Paul-Antoine-Bonin/cdis-lean	N-edu	Formalizes probability chapters of Mines Paris course CDIS.
+Paul-Lez/HodgeConjecture	?Y	States the Hodge conjecture for Formal Conjectures; research-level statement.
+Paul-Lez/PersistentDecomp	Y	Barcode decomposition theorem for persistence modules
+PerAlexandersson/RealRooted	N-infra	Real-rooted polynomials/interlacing theory library, no single theorem
+PhillipKerger/zero-order-bounds-lean-verification	Y	Companion to derivative-free convex optimization lower-bound manuscript.
+Philogy/remco-mul-verification	N-cs	Verifies Remco's 256x256-bit mulDiv arithmetic.
+PieroBorgatta/CollatzShadowing	N-crank	"""Phantom Orbit Shadowing"" private program on the Collatz conjecture"
+PierreSenellart/descriptive-complexity	N-infra	Descriptive complexity theory library on Mathlib ModelTheory; no single theorem.
+PierreSenellart/provenance-lean	N-cs	database provenance semiring framework (Green et al.)
+Polarnova/CryptBoolean	N-cs	Cryptographic Boolean-function theory library following Carlet.
+Polarnova/FABL	N-edu	Formalizes O'Donnell's Analysis of Boolean Functions textbook
+Polarnova/ProbabilityApproximation	N-edu	Classical Berry–Esseen and CLT approximation bounds; standard probability material
+Project-Navi/cd-formalization	Y	Formalizes existence theory in Spence's Creative Determinant nonlinear elliptic BVP paper.
+Project-Navi/fd-formalization	Y	Formalizes box-counting dimension of (u,v)-flower graphs
+Project-Navi/takens-formalization	Y	Takens' delay embedding reconstruction theorem formalization
+ProofOfKeags/btc-verified	N-cs	Machine-checked Bitcoin protocol components; consensus verification.
+QCL-SUAT/QECLean	N-infra	Foundational library for quantum error correction/stabilizer codes, no single research theorem
+QDU-Math-in-lean/elementary-number-theory	N-edu	Formalizes elementary number theory lecture notes; educational.
+Qiuzhen-CFSG/CFSG	Y	Classification of Finite Simple Groups, ongoing.
+QuAIR/Lean-QIT	N-infra	Infrastructure library for finite-dimensional quantum information theory.
+QuanyuTang/polya-dirichlet-simply-connected-formalization-Palomar-version	Y	Strict Dirichlet Pólya inequality for simply connected planar domains
+QudeLeap/Lean-QuantumAlg	N-cs	Framework for verifying quantum algorithms with Mathlib.
+Queuingtheorydotcom/11SquaresFormalized	Y	Formalizes optimal eleven-square packing with numerical certificates.
+QuijoticResearch/banach-levy-lean	Y	Formalizes Fontes paper on operator factorization and stable Levy processes.
+QuijoticResearch/operator-derivative-lean	Y	Formalizes Fontes' paper on operator derivative in stochastic calculus.
+QuijoticResearch/volterra-levy	N-nonmath	Mathematical-finance Volterra-Levy pricing/hedging paper
+QuixiAI/collatz	N-crank	claims formalized proof strategy for Collatz Conjecture
+RGConj/fourth-consecutive-ratio-palomar	Y	Fourth consecutive Dirichlet eigenvalue ratio, Palomar registry
+RamanujanMachine/zeta2_four_trajectory_matrices	Y	Irrationality measure of ζ(2), Ramanujan Machine proof paper
+RemyDegenne/CLT	N-edu	Formalizes the classical central limit theorem in Lean.
+RemyDegenne/Chase2026Tight	Y	Formalizes Chase–Ito–Mehalel bandit lower bound arXiv:2511.00257.
+RemyDegenne/Ito2026Adversarial	Y	Formalizes Ito et al. COLT 2026 adversarial bandit learning paper.
+RemyDegenne/MaynardZhang2026Complexity	Y	Maynard-Zhang COLT 2026 linear bandits paper
+RemyDegenne/Wang2026Almost	Y	Formalizes Wang–Agrawal–Ramdas testing-by-betting paper arXiv:2602.08888.
+RemyDegenne/brownian-motion	N-infra	Brownian motion/stochastic integration theory library.
+RemyDegenne/colt-2026-83	Y	COLT 2026 linear bandits adaptivity paper formalization
+RemyDegenne/entropy-mdp	Y	COLT 2026 entropic best policy identification sample complexity
+RemyDegenne/kolmogorov_extension4	N-edu	Formalizes the classical Kolmogorov extension theorem.
+RemyDegenne/testing-lower-bounds	?Y	Information divergences and hypothesis-testing error bounds theory
+Rickerd1234/RelationalAlgebra	?N-edu	Thesis formalizing classical equivalence of relational algebra and first-order logic.
+RikHeurter/LeanBscThesisFormalisation	N-edu	BSc thesis formalization based on Lean template; educational
+Robby955/FormalSLT	N-infra	Statistical learning theory library: VC, Rademacher, PAC-Bayes
+Robby955/verified-reserving	N-nonmath	Actuarial claims reserving (Mack chain ladder) library
+RobertoZunino/ITPCourse	N-edu	Interactive theorem proving course materials
+RuifengCao/sofa-formal	Y	Baek, Optimality of Gerver's Sofa (arXiv:2411.19826)
+RyanGibb/package-calculus	N-cs	Lean mechanisation of package dependency-resolution calculus paper.
+SAIRcompetition/equational-theories-lean-stage2	N-comp	Competition benchmark for equational implication over magmas.
+SJTU-AI4Math/KIP126	N-unverified	README lists only dependencies; no stated project goal
+SamuelSchlesinger/analysis-of-boolean-functions	N-edu	O'Donnell's Analysis of Boolean Functions textbook
+SamuelSchlesinger/complexitylib-v1	?N-infra	Archived complexity-theory library; no single research theorem.
+SamuelSchlesinger/sensitivity-conjecture	Y	Huang's sensitivity conjecture lower bound for Boolean functions
+SamuelSchlesinger/shannon-1948-formalization	Y	Formalizes Shannon 1948 entropy characterization theorem
+Sanghyeok0/Buchberger	N-infra	Groebner basis criterion and Buchberger algorithm formalization
+Sanghyeok0/Buchberger-backup	N-infra	Formalizes Buchberger's algorithm and Gröbner bases; computational algebra infrastructure.
+SashaIr/qt-catalan	N-unverified	Only Lean 4 project template; goal undetermined
+SauersML/group-approximation	Y	Existence of a non-MF group, research result.
+SciSolv/weingarten-lean	Y	Weingarten calculus for classical groups
+Seasawher/mathlib4-help	N-cs	Documentation/tool listing Mathlib4 #help output.
+SecPriv/leandy	N-cs	symbolic protocol verification library
+ShangtongZhang/rl-theory-in-lean	N-cs	Reinforcement-learning theory formalization; ML/CS, not research mathematics
+Shilun-Allan-Li/tcslib	N-cs	General theoretical computer science Lean library
+Shin0113T/sample	N-unverified	Only Lean 4 project template; goal undetermined
+ShirleyLIYuxin/Lean4PHYS_web	N-unverified	README is only Lean 4 Project Template; goal undetermined
+Shreyas4991/Algolean	N-cs	Library of algorithms and complexity theory, no single main theorem.
+Shreyas4991/DGAlgorithms	N-edu	Follows textbook Distributed Algorithms by Hirvonen and Suomela.
+SlefV/lean-unfoldings	?Y	Polyhedral unfoldings/overlap phenomena research geometry scaffold
+SlopDotCash/proximityprize	?Y	Formalization contributions for Proximity Prize coding-theory challenge.
+SnO2WMaN/provability-toy	Y	Formalizes Beklemishev–Shamkanov arXiv paper on abstract Gödel incompleteness
+StatLean/Stat-Lean	N-infra	General library formalizing statistical theory
+Stavan-Jain/QECLean	N-infra	Stabilizer formalism/QEC foundation library, no single research main theorem
+SteveWmoc/riemann-roch	?N-edu	Formalizing classical Riemann-Roch; substantial but textbook theorem.
+SuccessMoses/MarkovCategory	N-unverified	README is only Lean 4 Project Template; goal undetermined
+T-Brick/ControlFlow	N-cs	Graph and control-flow-graph library with algorithms.
+T-Brick/c0deine	N-cs	Reference compiler and formal semantics for C0.
+T-Brick/lean-wasm	N-cs	Formalization of WebAssembly semantics for compiler verification.
+TSGut/LeanFun	N-infra	Orthogonal polynomials, special functions, spectral approximation library.
+TankTechnology/CLRS-Lean	N-edu	Formalizes mathematical core of CLRS algorithms textbook
+TauCetiProject/TauCeti	?N-infra	AI-maintained formal-math repository with multiple roadmaps, no single theorem.
+TauCetiProject/TauCetiRoadmap	N-infra	Roadmap repo steering general Tau Ceti Mathlib library.
+Th0rgal/morpho-verity	N-cs	Lean/Verity verification of Morpho smart-contract protocol properties
+Timeroot/ComputableReal	N-infra	Library for computations with computable real numbers
+Timeroot/Lean-QuantumInfo	N-infra	Quantum information theory library; merged into Physlib.
+TintifaxTheGreat/zeta-rigidity	Y	Zeta rigidity characterization forcing abstract primes to be ordinary primes
+TokyoProbabilityGroup/SYK_CLT	Y	Formalizes arXiv CLT for high-temperature SYK model
+TomOleDiem/QuantumRepresentationTheory	N-edu	Sketch toward hydrogen atom spectrum; standard quantum mechanics
+TomasOrtega/Sidon	Y	Formalizes arXiv:2110.13447 on extremal Sidon sets and Fourier uniformity
+Tomodovodoo/Erdos_1197	Y	Erdős problem 1197 solved via PNT+ plumbing.
+Tomodovodoo/firstproof	N-comp	Lean workspace for selected FirstProof problems; only Problem 9 solved.
+Trequetrum/lean4game-logic	N-edu	Game about propositional logic in Lean.
+Tristan-sdu/LeanRefiner	N-ai	LLM-based Lean proof optimization and verifier tool
+TristanCacqueray/advent-of-lean	N-edu	Advent-style coding puzzles in Lean; learning project.
+TyDHC/LBPTest	N-unverified	Only generic Lean 4 blueprint project template; no stated goal.
+UCLA-StarAI/ddnnf-negation	?Y	Formalizes paper proof d-DNNF not closed under negation.
+UCSCFormalMethods/LeanLTL	N-cs	Framework/library for linear temporal logics in Lean.
+ULSO-Webmaster/EisensteinSeries	N-infra	Lean–LMFDB bridge library for Eisenstein series; no single main theorem.
+UdaraJay/Maths	N-edu	Personal math notes building from foundations outward
+VCA-EPFL/graphiti	N-other	README only build instructions; project purpose unclear.
+VCA-EPFL/lean-star	N-cs	Refinement by flushing, program implementation/specification semantics.
+VTrelat/BEer	N-cs	certified B proof-obligation to SMT-LIB translator tool
+VTrelat/ZFLean	N-infra	ZFC set-theory relational calculus library inside Mathlib.
+VeriInfra-Lab/VeriTile	N-cs	Triton-style kernel DSL correctness verification in Lean
+Verified-zkEVM/ArkLib	N-cs	Framework for formally verifying SNARK arguments of knowledge.
+Verified-zkEVM/CompPoly	N-cs	verified polynomial operations library for zk circuits
+Verified-zkEVM/PolyFun	N-cs	program/system interaction semantics library
+Verified-zkEVM/VCVio	N-cs	Cryptographic game/protocol proof library; CS cryptography infrastructure.
+Verified-zkEVM/clean	N-cs	Lean DSL for writing zk circuits (AIR, PLONK, R1CS)
+Verified-zkEVM/evm-asm	N-cs	Verified macro assembler/zkEVM tooling.
+Verified-zkEVM/leanerVM	N-cs	Lean implementation/formalization of a hash-based SNARK virtual machine
+VerifiedQC/ForShor	N-cs	Formal verification and resource estimation for Shor's algorithm.
+VerifiedQC/Lean-QEC	N-unverified	Empty README; project goal cannot be determined.
+Vilin97/MazurTheorem	Y	Mazur's classification of rational torsion on elliptic curves.
+Vilin97/forward_euler	N-edu	Formal convergence proof for the classical forward Euler ODE method.
+VivienCabannes/ConcentrationInequalities	N-infra	Mathlib-oriented library of scalar, vector, matrix concentration inequalities.
+VivienCabannes/HighDimStats	N-infra	Blueprint/library for formalizing high-dimensional statistics
+VivienCabannes/besov-space	N-infra	Mathlib theory of Besov spaces, no single main theorem
+VivienCabannes/ltfp	N-edu	Formalizes Francis Bach's learning-theory textbook and exercises.
+VladimirReshetnikov/ProveIt	N-infra	Broad machine-checked math and proof-certificate repository, no single theorem.
+WangFrankie/QuadraticNumberFields	N-infra	General quadratic number field library for Mathlib.
+WenrongZou/FormalGroupLaws	N-infra	Master's theory project on formal group laws; no main theorem
+Whysoserioushah/BrauerGroup	N-infra	Brauer group theory development library in Lean.
+WillWhistler/Regts-Sevenster	Y	Regts–Sevenster conjecture proof; accompanying arXiv paper.
+WilliamCoram/PhD	Y	PhD thesis: quaternionic modular forms, slopes of compact Hecke operators
+WuProver/GroebnerTactic	N-cs	Lean tactics automating Gröbner basis verification
+WuProver/MonomialOrderedPolynomial	N-cs	Verified polynomial identity testing data structure.
+WuProver/groebner_proj	N-infra	Gröbner basis theory infrastructure for computational algebra.
+WuProver/lean_characteristic_set	N-infra	Formalizes Wu's characteristic set method; general algebraic geometry infrastructure.
+Xinze-Li-Moqian/astrolabe-template-ramanujan-nagell	N-dup	Astrolabe visualization template for Ramanujan-Nagell formalization
+Xinze-Li-Moqian/astrolabe-template-sphere-eversion	N-dup	Astrolabe visualization template for the sphere eversion formalization.
+Xinze-Li-Moqian/astrolabe-template-strongpnt	N-dup	Visualization template for another Strong PNT project.
+XioAISolutions/gaugegap-foundry	N-ai	AI-for-science finite reproducible experiment infrastructure
+YSinfcat/goedel-architect	N-ai	AI pipeline decomposing and proving Lean theorems
+YaelDillies/apap	Y	Digitizes proofs of arithmetic progressions almost periodicity, research additive combinatorics.
+YaelDillies/cam-combi	N-edu	Formalising Cambridge combinatorics lecture courses
+YaelDillies/chandra-furst-lipton	Y	Formalizes Chandra–Furst–Lipton communication complexity paper
+YaelDillies/forbidden-matrix	N-infra	Digitising forbidden matrix theory definitions and theorems
+YaelDillies/gibbs-measure	N-infra	Digitising Gibbs measure theory library
+YaelDillies/mean-fourier	?Y	Formalizes Bohr's almost-periodic functions and mean Fourier theory.
+YaelDillies/misc-yd	N-other	Personal collection of miscellaneous Lean formalization ideas and partial projects.
+YaelDillies/toric	N-infra	Theory library for toric varieties, no single main theorem.
+YanYablonovskiy/AlgebraicWheelTheory	?Y	Formalizes Carlström's algebraic wheel theory results
+YellPika/quasi-borel-spaces	Y	Formalizes Quasi-Borel Spaces and Pre-Domains theory papers.
+YijunYuan/HarderNarasimhan	Y	Harder–Narasimhan Games of Chen & Jeannin; filtration theory.
+YijunYuan/SphericalCompleteness	?Y	Spherical completeness in ultrametric/non-Archimedean spaces; research-level topic.
+YnirPaz/PCF-Theory	Y	Formalizes Shelah's PCF theory in set theory
+YssnBkd/mathlib4-computable-analysis	N-unverified	README only a research-template boilerplate; goal unclear
+YuZh98/aldous-broder-lean	Y	Aldous–Broder tree law, order-mass identity, stopped covering-walk forest law; companion paper.
+YuanheZ/lean-stat-learning-theory	N-infra	General foundation library for statistical learning theory, no single main theorem
+Yunlei-Wang/svw-half-density	Y	Formalizes half-density uncertainty principle manuscript by Ming Wang and Yunlei Wang.
+ZKForAll/learning-muCMZ	N-edu	From-paper learning reimplementation of μCMZ crypto primitives
+Zetetic-Dhruv/formal-learning-theory-kernel	N-infra	Formalized learning theory kernel/library, no specific research theorem.
+Zetetic-Dhruv/zetesis-puremath	N-unverified	README only links to blueprint/docs; no stated goal.
+a-dangelo/Lean-AG	N-edu	Formalizes selected results from Görtz-Wedhorn Algebraic Geometry I textbook
+a2435191/lean-logic-formalization	N-edu	Formalization of Lou van den Dries' logic textbook notes.
+aadityabaruah/diagram-to-lean-theorem-assistant	N-ai	VLM tool translating diagrams into Lean theorem candidates
+abhishan82/Minimum-balanced-bipartitions-of-planar-graphs	Y	Formalizes Shantanam paper on balanced bipartitions of planar triangulations
+abhishan82/Pancyclicity-in-4-connected-planar-graphs	Y	Formalizes paper toward Malkevitch conjecture on pancyclic 4-connected planar graphs.
+acmepjz/lean-iwasawa	Y	Formalization of Iwasawa theory, a research-level number theory development
+adamtopaz/acl_geom	Y	Evans–Hrushovski–Gismatullin reconstruction theorem
+adamtopaz/otriangle	Y	Formalizes Hoshi's Introduction to Mono-anabelian Geometry.
+adas1236/SphereObstructionHilbertShiftQuotient	Y	Obstruction to Hilbert embeddability of shift quotient sphere
+adomani/MA4N1_Theorem_proving_with_Lean	N-edu	University of Warwick theorem-proving course module.
+adomani/PreCFSG	N-edu	Group theory and formalisation workshop lecture materials
+aetilley/banach-tarski	Y	Formalizes Banach–Tarski paradox, classical deep named theorem.
+agenticsnz/unsorry	N-ai	Distributed AI agent swarm turning sorries into proofs
+agostbiro/my-lean	N-other	Personal monorepo of Lean exercises and projects
+agpalindrome/pacioli	N-nonmath	Accounting mechanics formalization, not mathematics
+ah1112/synthetic_euclid_4	?N-edu	Formalizes Euclid Elements Book 1 via Avigad-Dean-Mumma formal system
+ahayat16/Infinite_tunneling	?N-other	Formalizes own unpublished 'Infinite Zero' manuscript; provenance unclear
+ahhwuhu/zeta_3_irrational	Y	Formalizes irrationality of ζ(3), accompanying arXiv:2503.07625
+aimmerwahr/lean-math-exercises	N-edu	Collection of mathematical exercises in Lean.
+akp2003/prob-book	N-edu	Grinstead and Snell Introduction to Probability textbook formalization
+alainchmt/RingOfIntegersProject	Y	certifying rings of integers in number fields paper
+alerad/iching_	N-nonmath	Mathematical/philosophical formalization of the I Ching
+alerad/leancert	N-cs	Certified-numerics tactic/tool for Lean inequalities and roots.
+alexeikolesnikov/lean-seminar	N-edu	Semester working seminar exploring Lean 4 and Mathlib.
+alexjgreig/QHL-Lean	N-cs	Quantum Hoare logic program-verification tool
+alexkassil/natural_number_game_lean4	N-edu	Natural Number Game educational Lean 4 game
+alexkeizer/QPFTypes	N-cs	QPF-based codata/datatype package for Lean 4.
+alja123/hyperstabilityES	Y	Hypergraph hyperstability theorem for paths
+alma-n/ConstructiveLogicCourseGame	N-edu	Constructive logic course game/template; educational lean4game material.
+alma-n/Polya-lean	N-edu	Formalizes Pólya's theorem via Lean blueprint.
+alok/ConvolutedProofs	N-other	Overcomplicated proofs of simple facts; not research
+alok/JordanCurveTheorem	?Y	Kanovei–Reeken nonstandard proof of Jordan curve theorem
+alok/lean-inf	N-cs	Levi-Civita field calculator/autodiff implementation
+alonamaloh/csp-lean	Y	CSP Dichotomy Theorem via Zhuk, arXiv:2404.01080
+alonamaloh/schoenflies-lean	Y	Formalization of the Jordan–Schönflies theorem; deep topology.
+alonamaloh/zhuk-lean	Y	Formalizes Zhuk's theorem on left centre of subdirect relations.
+amazake13/rough-path-lean	Y	Hairer's A Course on Rough Paths; selected advanced rough-path theorems
+amazake13/rudin-lean	N-edu	Formalization of Rudin's Functional Analysis textbook.
+amcknight/qtility	N-other	Speculative quantum decision-theory framework, not from literature
+amelieloher/hoermander-rothschild-stein	Y	Hörmander hypoellipticity and Rothschild–Stein regularity theory.
+amellendijk/lean-bombieri-vinogradov	Y	Blueprint formalizing the Bombieri–Vinogradov theorem
+amellendijk/selberg-sieve4	N-dup	Port of existing formalization of Selberg sieve fundamental theorem.
+andrejbauer/higher-rank-syntax	N-unverified	No README or description; goal cannot be determined
+andrejbauer/partial-combinatory-algebras	N-infra	Formalizes partial combinatory algebras as foundational theory library.
+andremiguelc/wristband-loss-proofs	?Y	Formalizes wristband-uniformity iff Gaussian-input theorem for Wristband loss
+anlucia/ChromaticPolynomial	N-edu	First formalization of chromatic polynomial and elementary theorems
+anoma/goose-lean	N-cs	Object-oriented specification layer for Anoma Resource Machine.
+anoma/juvix-lean	N-cs	Verifies Juvix compiler runs; compiler correctness.
+anthropics/fermats-last-theorem	Y	Machine-checked proof of Fermat's Last Theorem.
+antoine-olivier/rh-up-to-15-lean	?N-other	Finite numerical verification of RH to height 15; not research frontier
+apnelson1/Matroid	N-infra	Matroid theory library aimed at Mathlib
+aquemy/measure-to-measure-transformers	Y	Geshkovski–Rigollet–Ruiz-Balet measure-to-measure interpolation paper
+arademaker/vizagrams	N-cs	Visualization/diagramming DSL framework, not a math research formalization.
+argotorg/EquiVM	N-cs	EVM bytecode refinement proofs; smart-contract verification.
+arienmalec/axler	N-edu	Axler's Linear Algebra Done Right textbook
+aroheebhoja/vizing	N-edu	Formalizes Misra-Gries edge coloring algorithm; classical Vizing theorem.
+artie2000/real_closed_field	N-other	Only a link; real-closed-field project goal unclear.
+ashleighratcliffe/diophantine_lean	N-unverified	template README only; goal undetermined
+ashleighratcliffe/diophantinelean	N-unverified	template README only; goal undetermined
+astrainfinita/Algorithm	N-cs	Verified efficient algorithms in Lean 4; early-stage CS library
+athanor-ai/pythia	N-infra	Broad library of 1100+ applied math/CS theorems
+atlas-computing-org/CoqLeanTranslation	N-infra	Tooling for porting libraries between Coq and Lean
+atrieu/lean-cryptolib	N-infra	Math library for verifying cryptography implementations
+attila-ac/hyperlocal	N-crank	"Claims a proof of the Riemann Hypothesis via a private ""hyperlocal"" framework"
+auto-res/lean-rademacher	N-edu	Formalizes standard Rademacher-complexity generalization bound; textbook learning theory
+autosciencelabs/scilib	N-ai	AI verifier for semi-formal scientific reasoning over theory hypergraphs
+avaneeshjoshi/Axlerate	N-ai	AI math workspace formalizing questions into Lean; AI tooling
+avigad/LeanSudoku	N-dup	Port of Markus Himmel's Lean 3 sudoku project
+avigad/lamr	N-edu	Course materials and textbook for Logic and Mechanized Reasoning
+avigad/mathematics_in_lean_source	N-edu	Mathematics in Lean textbook source
+avigad/verification_demo	N-other	Build/demo instructions only; purpose unclear
+awodey/joyal	?Y	Formalizes Joyal representation theorem for Heyting algebras.
+az9713/torchlean-demo	N-dup	Demo/fork copy of TorchLean neural-network formalization.
+b-mehta/ABC-Exceptions	Y	Studies exceptional set in abc conjecture; research number theory
+b-mehta/AharoniKorman	Y	Verifies Hollom's disproof of Aharoni-Korman/fishbone conjecture.
+b-mehta/HighlyAbundant	Y	MathOverflow question on highly abundant LCMs
+b-mehta/PrimeCert	N-cs	Primality certificate generator implementing Pocklington's test; computational tooling.
+b-mehta/formalising-mathematics-notes	N-edu	Course notes for formalising mathematics in Lean.
+bally65/degiorgi-lean-v432	N-dup	Identical README/snapshot of scottnarmstrong/DeGiorgi formalization
+banr1/forked-FLT	N-dup	Fork of FLT formalization project (Fermat's Last Theorem)
+banr1/forked-strongpnt	Y	AI-generated formalization of strong Prime Number Theorem.
+banr1/tailored-FLT	Y	Ongoing formalization of Fermat's Last Theorem.
+banr1/tailored-brownian-motion	N-infra	Theory library for Brownian motion and stochastic integrals.
+banr1/tailored-carleson	Y	Formalized proof of a generalized Carleson's theorem.
+batchatco/flt-cyclotomic-nt	Y	Number theory core for FLT Vandiver and regular-prime routes.
+batchatco/flt-regular-extended	?Y	Extends FLT for regular primes beyond 13 (Kummer); classical theorem formalization.
+batchatco/flt-stickelberger	?Y	Integral Stickelberger relation and Gauss sum factorization; classical but directed at FLT
+batchatco/flt-vandiver	Y	FLT for prime exponents 17≤p<1000 via Vandiver
+batchatco/flt-vandiver-primes	Y	Per-prime FLT certificates for the flt-vandiver project (Vandiver primes)
+batchatco/flt-vandiver-primes-kernel	Y	Kernel-checked FLT/Vandiver prime certificates without native_decide.
+beetree/math_erdos_1201	Y	Formalization of paper on Erdős Problem 1201
+benbrastmckie/BimodalLogic	?Y	Formalizes bimodal tense-modality logic with soundness and completeness.
+bencinn/eulermascheroni	N-unverified	README is only Lean 4 Project Template; goal undetermined
+bjbraams/lean-SCV	N-infra	Several complex variables theory library for Mathlib.
+bjbraams/lean-codes	N-infra	Carlson special functions theory library for Mathlib
+bjoernkjoshanssen/interest	N-nonmath	Interest theory (actuarial/economics) in Lean.
+bjoernkjoshanssen/math654	N-edu	Homework and lecture notes for Math 654
+bkase/splat	N-cs	Linear algebra / succinct proofs underlying succinct argument systems.
+bkase/verified-gpu	N-cs	Graded-effect semantics and race-free WebGPU kernel model; programming languages.
+bkc39/axiomatic-geometry	N-infra	Hilbert plane axioms and basic theory; library intended for Mathlib.
+bkc39/lean-nix-example	N-other	Playground blueprint demo proving √2 irrational; not research.
+bksaiki/mpfx-lean	Y	paper When Double Rounding is Correct
+bmorphism/satreadout	N-nonmath	Perceptual color-space result, not mathematics
+bohanfang/fs-fltz-minimal	Y	Liouville-geometric equivalence theorem in FS–FLTZ comparison
+boogie-org/lean-itrees	N-cs	Interaction trees for effectful program semantics
+braylon-dunn/conway-refinement	Y	proof of Conway's Refinement Conjecture
+brettkoonce/lean4-mlir	N-cs	Verified deep learning via Lean 4 to MLIR/GPU compiler
+bridgekat/claude-formalizer	N-ai	Claude autoformalization workspace for First Proof challenge Question 6.
+bridgekat/filter-game	N-edu	Student maths group project/filter game
+bridgekat/leansubst	N-cs	Lean automation library for syntactic theories with binders
+bryangingechen/CombinatorialRigidity	?Y	autoformalization of a combinatorial rigidity paper
+bryangingechen/zheng-body-pin-blueprint	?Y	Blueprint for Zheng's three-dimensional body-pin rigidity paper.
+bwangpj/DRP	N-unverified	Default Lean 4 project template; no project goal
+bwangpj/GBundle	N-unverified	README is only Lean 4 Project Template; goal undetermined
+bwangpj/Moduli	Y	Formalizes Grothendieck coherence theorem (EGA III, Stacks 02O5).
+c0ldzy17/three-sum-lean	N-cs	deterministic 3SUM complexity bound formalization
+cadamcat/anderson-ac-lean4	Y	Anderson model absolutely continuous spectrum; Simon Problem 1.
+cadamcat/atomic-ionization-lean4	Y	Uniform ionization bounds for nonrelativistic Coulomb atom
+cadamcat/catalan-lean4	Y	Formalizes Catalan's conjecture (Mihăilescu's theorem).
+cadamcat/homotopy-hypothesis-lean4	Y	Grothendieck homotopy hypothesis for coherators (Maltsiniotis–Ara)
+cadamcat/max-modulus-points-lean4	Y	maximum-modulus counting for entire functions
+cadamcat/totient-fibers-lean4	Y	Erdős Problem 821: large totient fibers
+calcu16/lean_complexity	N-unverified	No README; goal cannot be determined
+cameronfreer/computable-analysis	N-infra	Computable analysis library: Type-2 machines, Weihrauch reducibility
+cameronfreer/exchangeability	?N-edu	de Finetti–Ryll-Nardzewski theorem, classical probability textbook material
+cameronfreer/graphon	?Y	Graphons and Aldous–Hoover–Kallenberg theory; research-level probability formalization.
+cameronfreer/infinitary-logic	N-infra	Library for infinitary logic and classical model theory results.
+carlohamalainen/partitioning-3-homogeneous-latin-bitrades	Y	Formalizes author's 2008 paper on partitioning 3-homogeneous latin bitrades.
+carlok/LeanFrontier	N-ai	Library of machine-generated, kernel-verified mathematics; AI output project.
+carlok/diaz-modulus-lean	?Y	Applies transcendence theory to Diaz's conjecture on algebraic logarithms
+carlok/moebius-transcendental-lean	Y	Formalizes companion paper on conjugation degree on transcendental locus.
+catskillsresearch/scott1964	Y	Formalizes Dana Scott's 1964 measurement structures paper.
+catskillsresearch/scott1972	Y	Formalizes Dana Scott's 1972 Continuous Lattices paper.
+catskillsresearch/scott1976	Y	Scott 1976 Data Types as Lattices
+catskillsresearch/scott2026	Y	Formalizes Furber–Mardare–Panangaden–Scott CSL 2026 paper on lambda calculus in domain-valued random variables
+catskillsresearch/scott_models	?N-cs	Scott domain theory presentation-equivalence theorems (domain/PL semantics)
+cavargar/SHSLib	N-infra	Library formalizing Hespanha's stochastic hybrid systems framework; no single theorem
+celioboulay/expander-graphs	N-infra	Expander graphs and spectral graph theory library
+chakri4123/lean-theorem-forge	N-unverified	template README only; goal undetermined
+chenjulang/rubikcubegroup	N-dup	Fork of AlexDuchnowski/rubiks-cube adding cube second fundamental theorem
+chenson2018/LeanScratch	N-other	Personal scratch collection formalizing books; not a research target.
+chenyili0818/optlib-dependency_graph	N-unverified	README is a blueprint template; goal undetermined.
+chinmayhegde/lea-hadamard	Y	Autonomous formalization of arXiv paper counting partial Hadamard matrices.
+chokmah-me/fragile-proof-audit	N-crank	Private audit framework targeting fragile proofs, FLT, ζ(5).
+chords-project/itc-course	N-edu	DM861 Concurrency Theory course repository
+chrisflav/bruhat-tits	?N-edu	Classical Bruhat-Tits tree, proof it is regular of degree q+1.
+chrisflav/proetale	Y	Formalizes Bhatt–Scholze proétale cohomology, Theorem 5.6.2.
+claby2/axiomatic-set-theory	N-edu	Enderton-style axiomatic set theory; textbook
+clambro/erdos-270-transcendence	Y	Erdős Problem 270 affine case algebraic independence
+cmu-l3/ntp-toolkit	N-ai	Neural theorem-proving toolkit/dataset generation for Lean repositories.
+codyroux/traat-lean	N-edu	Formalization of rewriting theory from Term Rewriting and All That
+compiler64/category-theory-notes	N-edu	Lecture notes for MIT category theory class
+cornell-pl/wnetkat-lean	N-cs	WeightedNetKAT network semantics formalization
+corun1024/4ct	Y	Lean formalization of the Four Colour Theorem following Gonthier–Werner.
+cristianoc/ohearn-riecke-full-abstraction-lean	N-cs	Formalization of O'Hearn–Riecke full abstraction for PCF
+cryspen/hax-lean	N-dup	Mechanical copy of hax Lean proof support library
+cslib-community/AlgoLib	N-infra	general algorithms library for Mathlib
+cslib-community/complexitylib	N-cs	Computational complexity theory library: algorithms, reductions, lower bounds
+cslib-community/fad	N-cs	Lean adaptation of Algorithm Design with Haskell; algorithms and verification.
+cstephanUP/SpectralTripleReconstruction	N-unverified	Only Lean 4 project template; goal undetermined
+cstephanUP/christoph_lean_test	N-unverified	template README only; goal undetermined
+ctchou/AutomataTheory	N-cs	Automata theory results being ported to CSLib.
+ctchou/my_lean	N-other	Personal Lean playground
+czdg7tg2jk-crypto/nth-tropical-nevanlinna-formalization	Y	Korhonen–Tan tropical Nevanlinna theory, arXiv:2602.03500
+dagurtomas/LeanCondensed	Y	Formalizes condensed mathematics (Clausen–Scholze).
+daira/zcash-lean	N-cs	Zcash protocol specification proofs; cryptography verification
+daizisheng/erdos-971-lean	Y	Affirmative solution to Erdős Problem #971
+damek/convex_subgaussian	Y	Sharp Gaussian convex comparison theorem with accompanying paper.
+damek/counting_hadamard	Y	Formalization behind arXiv:2603.30013 on partial Hadamard matrices.
+damek/gd-lean	N-edu	gradient descent convergence rate; standard convex optimization, LLM benchmark
+danielfagerstrom/scale-space-lean	N-infra	Shared library for hemigroup/causal scale-space kernels articles.
+danielkopp4/lean-fp	N-cs	Floating-point arithmetic formalization modeled on Flocq.
+danlyng/Econlib	N-nonmath	Formal political economy and preference theory library
+dappalumbo91/FSOT-2.1-Lean	N-crank	Fluid Spacetime Omni-Theory theory of everything
+davidkinkead/conceptual_mathematics	N-edu	Companion formalizing Lawvere–Schanuel textbook definitions and exercises.
+davidmunozlahoz/veclat	N-infra	Theory library for vector/Banach lattices; Kakutani-Bohnenblust-Krein representation.
+davidturturean/erdos-696	Y	Erdős Problem #696, normal orders of chain functions
+davidturturean/erdos-870	Y	Negative answer to Erdős Problem #870.
+davorrunje/neural-network-proofs	?Y	Formalizes universal approximation theorems for neural networks.
+dbsanfte/RiemannGaussian	N-crank	Aims at Lean proof of Riemann hypothesis; unaccepted open-problem project.
+dcposch/kakeya-lean	?Y	thin wrapper around math-inc/KakeyaFiniteFields; Dvir's theorem
+deancureton/MovingSofa	Y	Gerver's sofa optimality; moving sofa problem solved by Baek.
+deancureton/jacobian	Y	Counterexample to Jacobian conjecture formalized in Lean 4
+deancureton/sphere-six-complex	Y	Complex structure on six-sphere from paper
+delegadism/delegadism-formalism	N-nonmath	Formal spec of Delegadist system/social architecture
+dernett/Lean61200J	N-edu	Formalizes MIT 6.1200J Mathematics for Computer Science course
+dev-dwlee/QEDesk	N-cs	Containerized Lean/LaTeX proof desk and AI proof tooling
+dhyan-aranha/Monsky	?Y	Monsky's theorem on odd equidissections of the square.
+digama0/lean4lean-model	N-cs	Model constructions over lean4lean type theory; proof-assistant metatheory
+digama0/tpil25	N-edu	"""Theorem Proving in Lean"" class materials"
+dignissimus/Untangle	N-cs	Lean widget for string diagram rewriting; tooling
+djvelleman/HTPILeanPackage	N-edu	"Accompanies the ""How To Prove It with Lean"" textbook."
+djvelleman/STG4	N-edu	Set Theory Game using Lean4 Game Engine; educational game.
+dkaysin/lean-coarse-geometry	N-infra	Coarse geometry and geometric group theory library for Mathlib.
+dongryul-kim/lean4-novikov	Y	Novikov descent arXiv:2402.17852 main results
+dongwook0826/FaugereF4	N-cs	Formalizes Faugère's F4 algorithm; computer-algebra algorithm verification.
+doxtor6/MerLean-examples	N-ai	Example outputs of AI agent formalizing research papers
+doxtor6/MerLean_FormalQualBench	N-ai	MerLean prover results on FormalQualBench benchmark.
+dozenalist/290Formalization	N-unverified	README only project setup/template; no stated formalization goal.
+dpusceddu/lean4-amm	N-cs	Formalizes Bartoletti et al. theory of automated market makers.
+dracoanguis/temporal-graphs	?Y	Master's thesis formalization library on temporal graphs
+drisspg/lean_ua	N-edu	Formalizations of Abbott's Understanding Analysis textbook exercises
+dsm054/kasami_cyclic_additive	Y	Proof of Carlet's Kasami cyclic-additive conjecture.
+dtq1997/zeta2-zeta3-linear-independence	Y	Lean proof that 1, ζ(2), ζ(3) are Q-linearly independent
+duckki/quantum-computing-lean	N-infra	Core API for basic quantum computing definitions
+dududuguo/HighDimProb	N-infra	High-dimensional probability and random matrix library
+dwrensha/Chess.lean	N-cs	Incomplete chess implementation in Lean
+dwrensha/NopertTriakisTetrahedron	Y	Proves 11/20 triakis tetrahedron lacks the Rupert property.
+dwrensha/Rupert.lean	?Y	Formalizes research-level Rupert problem for convex polyhedra.
+dwrensha/animate-lean-proofs	N-cs	Tool animating Lean proofs via Blender
+dwrensha/compfiles	N-comp	catalog of olympiad-style math problems and solutions
+dylgre/gaussian-product-inequality	Y	Formalizes proof of Gaussian product inequality conjecture
+ecyrbe/lean-units	N-infra	Small SI/Imperial units and dimensions library
+edegeltje/FreeCLT	N-unverified	no README; FreeCLT target cannot be verified
+edemaine/lean-trominoes	Y	Undecidability of tiling with a tromino, arXiv paper.
+edemaine/mean	N-cs	Lean language layer/tool for readable math statements.
+edu-ap/legal-lean	N-nonmath	Legal reasoning monograph; law, not mathematics.
+edwin1729/bppl-logic	N-cs	Mechanization of Core Lilac probabilistic separation logic; PL semantics.
+egnang/Composition_Lemma	N-unverified	template README; composition lemma target unspecified
+eiKeViN/DeepSeek-STC	N-cs	Metatheory audit of programming-paradigm paper (spatiotemporal composability).
+eic/EpsilonEridani	N-infra	Formal physics library roadmap built on Tau Ceti
+eigenergy/quantum-power-flow-limits	Y	Formalizes numbered claims in 'Proving the Limits of Quantum Power Flow'.
+ejgallego/verso-algebraic-combinatorics	N-dup	Verso Blueprint port of existing Algebraic Combinatorics blueprint.
+ejgallego/verso-carleson	N-dup	Verso port of Carleson blueprint (upstream submodule)
+ejgallego/verso-flt	N-dup	Port of the FLT Blueprint, upstream formalization as submodule.
+ejgallego/verso-noperthedron	N-dup	Verso Blueprint port of the Noperthedron formalization.
+ejgallego/verso-sphere-packing	N-dup	Verso Blueprint port of Sphere Packing Blueprint; formalization upstream
+elazarg/GameTheory	N-infra	Library for finite/discrete game theory; Nash, Bayesian, correlated equilibria
+elliotglazer/erdos501	Y	Formalizes both questions of Erdős problem #501.
+elliotglazer/nf-not-wpp	Y	Proof that NF proves ¬WPP, set theory research.
+emberian/graphplay	N-other	Personal exploration of equitable-partition quotients of quantum walks, no paper cited
+emduart2/staged-tree	N-infra	formalizes staged tree models from algebraic statistics; theory library
+emilyriehl/ReintroductionToProofs	N-edu	Lean game introducing proofs and dependent type theory.
+emilyriehl/infinity-cosmos	Y	Theory development of infinity-cosmoi (Riehl).
+empath-nirvana/polyclone	?Y	Polynomial clone generation of R[x,y], likely a research-level algebra question.
+endi-hajdari/lean-formalization-lorenz-trapping-region	N-edu	ICARM summer-school project on classical Lorenz trapping-region lemma.
+eneoli/dLean	N-cs	Formalizes differential dynamic logic and uniform substitution; logic/verification
+enricozb/buffon-lean	N-edu	Buffon's Needle; classical probability exercise
+enricozb/logic	N-edu	Follows a mathematical logic textbook with examples and exercises
+ergun818/jsp000179-lean-blueprint	Y	Blueprint for Erdős–Straus non-averaging sets Lemma 2.1 (JSP-000179).
+eric-vergo/Rokicki-s-Constant	?Y	Formalizes named Rokicki constant and its value.
+eric-wieser/lean-matrix-cookbook	N-infra	Provides Matrix Cookbook identities as a Lean lemma library.
+ericlisg/erdos768-lean	Y	Formalizes Erdős Problem 768.
+ericluap/OrderedSemigroups	?N-edu	Hölder's theorem for ordered semigroups/groups; classical result
+eshelyaron/lean4-bdd	N-cs	Binary decision diagram implementation and formalization; CS data structure
+ethanxli/lean-regression	N-infra	Library for OLS, Frisch–Waugh–Lovell, Gauss–Markov regression foundations.
+ethereum/EthLib	N-cs	verified Ethereum primitives library
+eureka-aii/eureka	N-ai	Autonomous AI agent swarm for Lean proof generation
+evaristebernhard/Stokes	N-edu	Formalizes compact-support Stokes' theorem
+ezhuchko/RLTL-derivatives	N-cs	Lean formalization of symbolic derivatives for ERE/LTL/RLTL
+ezhuchko/extended-regexes	N-cs	Formalization of extended regex matching with lookarounds; algorithm/PL verification.
+facebookresearch/algebraic-combinatorics	N-edu	Formalizes Grinberg's algebraic combinatorics textbook, not a research result.
+facebookresearch/atlas-lean	N-edu	LLM-formalized textbook mathematics library at scale.
+faenuccio-teaching/M2Lyon2425	N-edu	Lyon master's Lean course website and materials
+fairflow/lax-logic-in-lean	Y	Mechanizes Propositional Lax Logic (Fairtlough–Mendler 1997) and extensions.
+fderuiter/Asymptotic-Density-of-Attracting-Sets-in-Generalized-Arithmetic-Dynamical-Systems	?Y	Formal verification of research on attracting-set density in arithmetic dynamics.
+felixpernegger/pibase-lean	N-infra	Formalizes π-Base topology properties/theorems as reusable library.
+formal-applied-math/formal-mathfin	N-infra	Mathematical finance stochastic-calculus library; no single research theorem.
+formalproofs/MDPLib	N-cs	Verified Lean algorithms/proofs for tabular Markov decision processes.
+fplaunchpad/explainable-cryptography	N-cs	cryptographic specifications and protocol attacks library
+fplaunchpad/sal	N-cs	MRDT data structures (RGA, Peritext) formalization and implementation
+fpvandoorn/BonnAnalysis	N-edu	Collaborative Analysis formalisation seminar course
+fpvandoorn/BonnLeanSeminar	N-edu	Lean seminar notes, files, and slides
+fpvandoorn/LeanCourse24	N-edu	Bonn Lean course lectures and assignments
+fpvandoorn/LeanCourse25	N-edu	Bonn Lean course lectures.
+fpvandoorn/carleson	Y	Formalizes generalized Carleson's theorem
+fpvandoorn/sard	Y	Towards Morse-Sard and Sard-Smale theorems.
+fradamt/simplified-dc-lean	N-cs	Blockchain FG-SA/Goldilocks finality gadget protocol formalization
+fradamt/verified-consensus	N-cs	Machine-checked consensus proof for decoupled consensus protocol paper.
+frans60018-svg/anderson-problem-8a-reproduction	Y	Formalizes negative answer to Anderson 2014 Problem 8(a)
+fraware/leanverifier	N-cs	Formal checks of affine binary classifiers over rationals.
+frenzymath/Anderson-Conjecture	Y	Resolves Anderson's Problem 8a with weakly quasi-complete Noetherian local ring counterexample.
+frenzymath/Archon-FirstProof-Results	N-ai	Lean outputs generated by Archon autonomous formalization agent
+frenzymath/FATE-H	N-comp	Benchmark of 100 challenging abstract algebra exercises from textbooks/exams
+frenzymath/FATE-M	N-comp	Benchmark of 150 easy abstract algebra textbook exercises
+frenzymath/FATE-X	N-comp	FATE-X benchmark of 100 hard algebra exercises.
+frenzymath/HolomorphicAnosov	Y	Formalizes Jiesong Zhang arXiv on holomorphic Anosov diffeomorphisms.
+frenzymath/LaverTable	Y	Theorem 1.1 from Qi's Notes on Laver Tables (arXiv:2501.06733)
+frenzymath/MiyaokaMori-CharZero	Y	Miyaoka–Mori criterion from Dong–Gao–Guo–Sun–Wu–Xie paper.
+frenzymath/PoincareConjecture	Y	Poincaré conjecture following Morgan–Tian Ricci flow.
+frostynumeral/hilbert-polya-lean-verification	N-crank	"Riemann Hypothesis Hilbert–Pólya spectral ""verification"" framework; not accepted proof"
+functionally/crypto-lean4	N-cs	Experimental cryptographic functions implementation in Lean 4
+future-ai-org/lean4-toolkit	N-edu	Personal Lean 4 learning examples and explanations
+gaearon/conway-refinement	Y	Proof of Conway's Refinement Conjecture from On Numbers and Games
+gametheoryinlean/EconCSLib	N-nonmath	Computational economics library and knowledge base
+garfieldnate/am_complexity_proof	Y	Machine-checked #P-completeness of Analogical Modeling score
+gdanezis/lean-dag	N-other	README only provenance; purpose unclear from available text.
+geoconuk/lean-misc-math	N-other	Miscellaneous classical mathematical results collection.
+gersh/attested-compute	N-cs	Attested computation infrastructure, SparkInterval verification
+gersh/ternary-goldbach-lean	Y	Formalizes Helfgott's ternary Goldbach theorem.
+gexahedron/sabidussi-lean	Y	Formalizes Sabidussi compatibility conjecture for finite labelled endpoint multigraphs.
+ghostofpokemon/lean-abc-true-almost-always	Y	Autoformalizes de Bruijn's abc-conjecture almost-always theorem
+girafe-ai/lean-course	N-edu	Lean course, fork of Buzzard's Formalising Mathematics
+girving/aks	Y	Formalizes Ajtai–Komlós–Szemerédi O(n log n) sorting network.
+girving/bottcher	?Y	Verified computation of Mandelbrot Bottcher series (complex dynamics).
+girving/interval	N-cs	Conservative interval arithmetic and floating-point verification library.
+girving/ray	?Y	Formalizes deep result that Mandelbrot set and complement are connected.
+girving/ray-render	N-cs	Verified rendering of Mandelbrot set using interval arithmetic.
+girving/series	N-infra	Exact power series arithmetic library built on interval arithmetic
+giuliocaflisch/mahler	N-unverified	"Template README with only ""Mahler"" title; target unclear"
+glams-lean-2024/formal-2024	N-edu	GlaMS course on formalising mathematics in Lean
+gmDevi/zeta-7-21-lean	?Y	Unrefereed new result: one of ζ(7)…ζ(21) is irrational
+gmDevi/zeta2-7-9-11-lean	Y	Novel 2-adic zeta values irrationality result; unrefereed research.
+gmDevi/zeta2-7-9-lean	?Y	Unrefereed new result: at least one of ζ₂(7), ζ₂(9) irrational
+gmDevi/zeta2-7-lean	Y	Formalizes AI-produced proof that 2-adic ζ₂(7) is irrational.
+goedelarchitect/goedel-architect	N-ai	AI blueprint-generation/refinement system for Lean theorem proving
+goldstrn/lean2024	N-unverified	Default Lean 4 project template; no stated target
+google-deepmind/alphaproof-nexus-results	N-ai	AlphaProof Nexus generated Lean proof outputs dataset
+google-deepmind/cryptids	Y	verified Busy Beaver/Turing machine conjecture checking
+google-deepmind/debate	N-cs	Formalizes correctness of Brown-Cohen et al. stochastic debate protocol.
+google-deepmind/formal-conjectures	N-comp	Dataset of formalized conjecture statements
+google-deepmind/formal-imo	N-comp	Benchmark of Lean formalizations of IMO problem statements.
+google-deepmind/formal-putnam-like	N-comp	Benchmark of Putnam-like competition problems in Lean.
+google-deepmind/miniF2F	N-comp	Fork of MiniF2F Olympiad-level theorem-proving benchmark.
+gotrevor/tao-collatz	Y	Formalizes Tao's arXiv:1909.03562 almost-bounded Collatz orbits theorem
+gsierra99/ExFormMathL4	N-edu	Solutions to Buzzard's Formalising Mathematics course exercises
+guanyangwang/ktv-swap-lean	Y	spectral gap for binary fixed-margin swap chain
+guanyangwang/ktv-swap-lean-comparator	Y	Verifies spectral gap Theorem 2.2 of binary fixed-margin swap-chain paper
+gubars/KontsevichSegal	Y	Kontsevich-Segal QFT axioms formalization
+hanwenzhu/hammer-demo-irrational-two	N-ai	Demo of LeanHammer proving sqrt 2 irrational
+hanwenzhu/miller-rabin	N-cs	Formalizes Miller-Rabin primality test and its error probability
+haraldschilly/math-mattila-sjolin	Y	Formal proof of Mattila–Sjölin distance-measure regularity theorem.
+hardekbc/cs292-lean	N-edu	UCSB introductory Lean course materials.
+harmonic-ai/IMO2025	N-comp	Formalizations of IMO 2025 problems 1–5.
+hcWang942/gametheory-blueprint	N-unverified	Generic blueprint template; no stated result
+hdmkindom/mathmatic_in_elementary_number_th	N-edu	Formalizes elementary number theory lecture notes
+heartpunk/learnability	N-cs	Formalizes behavioral specification and learnability results for software systems.
+hehepig166/TCSLean	N-cs	Library of theoretical computer science results formalized in Lean.
+hehepig166/lean-jot	N-unverified	README is only a Lean 4 project template.
+henryrobbins/flare	N-ai	LLM-based theorem proving for verifying MILP reformulations
+herakles-dev/lean-proof-agents	N-ai	Claude Code proof-agent tooling with Lean challenge modules; AI-focused.
+hgoldstein95/palamedes-lean	N-cs	Random generator synthesis tactic from logical predicates.
+hhu-adam/Robo	N-edu	Lean 4 learning game (Robo/Scribble).
+hirokifukui/equalnorm-paper	Y	Verification artifact for paper on weighted equal-norm K3 surfaces.
+hirokifukui/rd-quartics-thm7prime	Y	Formalizes Theorem 7′ repair of Buchholz–MacDougall quartic classification.
+hojonathanho/isoperimetric	?N-edu	Classical isoperimetric, Brunn-Minkowski, Prékopa-Leindler inequalities from Tao blog
+homeowmorphism/finitely-generated-positive-cones-in-fnz	Y	Su's arXiv paper: positive cones in Fₙ × ℤ
+hongjin-he/erdos-lean	Y	Formalizes negative answer to Erdős Problem #996.
+honicky/erdos884	Y	Formal disproof of Erdős Problem #884
+hora-algebra/gsh_bootstrap	?Y	generalized star-height problem research workspace
+hotherio/paper-igl	N-cs	Lean formalization of ML paper Intrinsic Green's Learning (IGL)
+hrmacbeth/Simons2025	N-edu	Teaching materials for Simons Foundation Lean workshop
+hrmacbeth/metaprogramming	N-unverified	No README; metaprogramming goal undetermined
+hwatheod/galeshapley-lean	?Y	Stable matchings/Gale-Shapley following Dumont's paper.
+hxypqr/squarefree-pairwise-sums	Y	Partial formalization of paper on squarefree pairwise sums.
+ianjauslin-rutgers/lean-complex-has_primitives	N-edu	Rutgers seminar; classical theorem that holomorphic functions have primitives
+iasakura/lean-yjs	N-cs	Formal verification of Yjs sequence-integration convergence.
+igorkhavkine/lean-dg-frobenius	N-unverified	README is only the generic Lean 4 project template
+iiis-lean/ParsellVinogradov	Y	Formalizes Section 8 of Parsell–Vinogradov paper arXiv:1804.02488.
+ikelax/algebraic-complexity	N-unverified	README is default Lean 4 project template text
+ilyahoffman/euclidean-chromatic-upper-bound	Y	Complete Lean proof of a Euclidean chromatic number upper bound.
+ilyasergey/langlib	N-cs	Semantics of esoteric programming languages; PL formalization.
+ilyasergey/lean-move	N-cs	Formalization of Move borrow checker / PL metatheory, OOPSLA artifact
+ilyasergey/vermilion	N-cs	Lean backend translating Verus/Rust verification conditions.
+imbrem/debruijn-ssa	N-cs	SSA semantics and completeness proof, PL semantics.
+imbrem/discretion	N-unverified	No README, description, or listed files; goal indeterminate.
+imstudyingmath/first-isomorphism-theorem-blueprint	N-unverified	Only template README; first isomorphism theorem target unclear
+inQWIRE/LeanQuantum	N-cs	Quantum computing verification library in Lean, inspired by QuantumLib.
+informatica-unica/pl-lean	N-edu	Programming Languages lab; introduction to functional programming and theorem proving
+int-y1/proofs	N-other	Random personal Lean proofs; Busy Beaver summaries, unclear target
+intgrah/metalean	N-cs	Verified typechecker for idealised type theory
+intgrah/qdt	N-cs	dependent type elaboration/compiler implementation
+inventor1975/VRCycle	N-other	Personal VR Cycle series; research target unclear.
+iroha1203/AlgebraicArchitectureTheoryV2	N-other	Software architecture theory/SFT personal framework, not research math
+itsalissonsilva/lean-ml	N-cs	Formally verified machine learning algorithms library
+ivankobe/FactorizationSystems	N-infra	General theory library for factorization systems; no specific research theorem.
+ixaxaar/monoid.space	N-other	Agda-based website, unclear purpose, not Lean 4
+j-mayoral/agda-lean-lambda-world	N-edu	Workshop code for Agda and Lean functional programming and proving
+jaalonso/Calculemus2	N-edu	Solutions to Calculemus blog exercises
+jaalonso/Calculemus2_es	N-edu	Solutions to educational Calculemus blog exercises.
+jackburrus/breakthroughs	Y	Targets OEIS A060841 open conjecture with machine-checkable proof attempt.
+jalex-stark/pcp-rpg	Y	PCP theorem NP = PCP(log n, 1) formalization.
+jamesj64/lean-modal-logic	N-edu	Soundness/completeness for modal logics K and S5, textbook logic
+janmasrovira/mlda	N-cs	Formalizes Gabbay paper on modal logic for distributed algorithms
+janmasrovira/prim-parser	N-cs	Total parser combinator library using graded monad
+jasondavies/iwaniec-linear-sieve	Y	Iwaniec's linear sieve, Acta Arith. 1971
+jaumededios/ETHZ_Formalizing_Math	N-edu	Companion repository for ETHZ Formalising Mathematics course; exercises.
+jaumededios/LMLF	N-infra	Special-function library with definitions, approximants, and error bounds.
+jaumededios/RandomVarSPR	Y	Autoformalizes stable phase retrieval preprint main result.
+jaumededios/Schiffer	Y	Counterexamples to Schiffer's conjecture, uniform bifurcation estimate
+jaumededios/moore-bounds	Y	Hypergraph Moore Bound arXiv preprint formalization
+jaumededios/sharp_smoothing	Y	Formalizes Theorem 1.4 from arXiv:2604.25074 on smoothest average.
+jaypantone/superperm-upper-43-80	?Y	Explicit superpermutation length constructions, research combinatorics bounds
+jcpaik/erdos-tuza-valtr	Y	"Formal verification of paper ""On the Erdős-Tuza-Valtr Conjecture""."
+jcreedcmu/Noperthedron	Y	Formalizes Noperthedron counterexample from arXiv:2508.18475, no Rupert property.
+jessemichaelpaul/concentricitycorollaries	N-crank	"""Octonionic RH"" master framework, unaccepted Riemann Hypothesis claim."
+jfairfaxball-348/Hadwiger-conjecture	Y	Counterexample to Hadwiger's conjecture from a preprint.
+jhanschoo/tm-models	N-cs	tm-models project; no research theorem stated
+jiaxinzhang2/lean-template	N-unverified	README is only Lean 4 Project Template; goal undetermined
+jinzijian/lean-ai-challenge	?Y	ζ(3) irrationality proof from accompanying arXiv paper; classical target.
+jjaassoonn/DimensionTheory	N-edu	Formalizes dimension theory from Serre's Local Algebra
+jjdishere/EG	N-infra	Euclidean geometry formalization library.
+jngross95/schule	N-unverified	README only generic GitHub setup; no formalization goal stated
+joachimneu/distinct-reciprocal-subset-sums	Y	Erdős Problem #320, machine-checked Theorem 1.1
+joaquimortega/Phaseless	?Y	Square coercivity/Bergman space results from research manuscript on phase retrieval
+joaquimortega/RieszEuclidean	Y	Riesz bases in Euclidean space paper
+joaquimortega/Rieszenergy	Y	Main theorem of Beltrán–Marzo–Ortega-Cerdà optimal L² cap discrepancy paper
+joehattori/crosvm-verif	N-cs	Verification of crosvm core components via Aeneas.
+joelriou/topcat-model-category	?Y	Quillen equivalence of Top and simplicial set model structures.
+jonhanke/quadratic_forms_in_lean	N-infra	Theory of quadratic forms and Witt ring
+josephmckinsey/Flean	N-cs	Attempt to formalize floating-point numbers in Lean; CS/software topic.
+joshpoll/lean-park-pham	Y	Formalizes Park–Pham expectation-threshold theorem via Tran–Vu proof.
+jpsaha/blueprinttest	N-unverified	template README only; goal undetermined
+jsm28/AperiodicMonotilesLean	Y	Formalizes aperiodic monotile papers (Smith, Myers, Kaplan, Goodman-Strauss).
+jsm28/IMOLean	N-comp	Conventions and examples for IMO problem statement formalization
+jthulhu/2ltt	N-cs	Two-level type theory implementation, HoTT function extensionality.
+jtriley2p/quantum-lean	N-cs	Formalizing quantum computing algorithms in Lean
+jtristan/lffi	N-cs	Exploration of Lean FFI
+junwei-lu/Lean-Asymptotic-Statistical-Theory	N-infra	Asymptotic statistics theory library; broad formalization, no single theorem.
+junwenwaynepeng/LinearAlgebra	N-edu	Lean files for a linear algebra course
+jurepustos/master-theorem	N-edu	Course project on Master theorem and Landau notation
+jyh/saltworks	N-cs	Verified RISC-V processor/compiler stack; hardware verification
+jzuiddam/GroupTheoreticShannonCapacity	Y	Formalizes arXiv paper on group-theoretic Shannon capacity
+jzuiddam/omega-nine-quarters-all-fields	Y	ω(F) ≤ 9/4 over every field
+jzxia/WhiteheadTheorem	N-edu	Formalized proof of the classical Whitehead theorem.
+k3nfalt/longtails	N-ai	Automatic-research/AI framework claiming new optimization results.
+karirogg/strong-roberson-conjecture-for-split-off-minors	Y	Strong Robertson conjecture for split-off minors.
+karlesmarin/formalizations	N-other	Personal collection of Mathlib formalizations across areas
+katydid/regex-deriv-lean	N-cs	Regular-expression derivatives for the katydid validation algorithm.
+katzenpost/cryptlib	N-cs	Lean cryptographic library using dependent types.
+kbuzzard/ClassFieldTheory	Y	Local and global class field theory main theorems
+kbuzzard/ComplexNumberGame	N-edu	Educational game to build complex numbers interface; Lean 4 port.
+kbuzzard/DurhamAlgGeom2024	N-edu	Graduate-level algebraic geometry workshop experiments in Lean
+kbuzzard/FilterGame	N-edu	Game teaching the definition of filters.
+kbuzzard/Hochster	N-unverified	Default Lean 4 project template README
+kckennylau/EllipticCurve	N-infra	Elliptic curves over schemes, intended for Mathlib.
+kdwong/surreal	N-edu	Undergraduate study of surreal-number construction and arithmetic.
+kebekus/ProjectVD	?Y	Formalizing value distribution / Nevanlinna theory, research-level analytic theory
+keilambda/ttfpi	N-edu	Formalization of Nederpelt and Geuvers' type theory textbook.
+kejace/cd4vt	Y	converse discrete four-vertex theorem, Tabachnikov problem
+kencyke/quantum-system	?Y	Quantum reconstruction theorems via operator algebras and cohomology
+khanukov/p-np2	N-crank	P vs NP formalization project; famous open problem.
+kim-em/Balanced_Vectors	?Y	Symmetric log-concave functions maximized on balanced weak compositions
+kim-em/KnuthClaudeLean	Y	"Knuth's ""Claude's Cycles"" Hamiltonian-cycle digraph decomposition"
+kim-em/erdos-unit-distance	Y	Formalizes Alpöge's disproof of uniform Erdős unit-distance conjecture
+kim-em/erdos-unit-distance-comparator	N-cs	Comparator verification tool for Erdős unit-distance formalization; not a formalization itself
+kim-em/hex-dev	N-infra	Development repo for verified computational algebra Hex libraries.
+kim-em/lean-sage	N-other	AIM workshop working repo; no single theorem
+kim-em/lean-training-data	N-ai	Tools for extracting Lean/Mathlib data for ML training.
+kimihiro64/Robin1984	Y	Robin's 1984 criterion for Riemann hypothesis
+kkaunda/SIAT	N-crank	Claims formal reduction of Twin Prime Conjecture
+kkaunda/spgf	N-other	Unclear prime-gaps formalization; no named paper or result
+kkytola/ExtremeValueProject	N-edu	Course project for Aalto formalized mathematics course, extreme value distribution.
+kkytola/FormalMathIntro2025	N-edu	Course repository for Introduction to Formalized Mathematics
+kkytola/VirasoroProject	?Y	Research-level Virasoro algebra theory development with blueprint.
+klavins/LeanW26	N-edu	Course notes in Lean for type theory and proof assistants.
+kmill/LeanTeX-mathlib	N-cs	LeanTeX pretty printers for Mathlib; tooling.
+kmill/cse290q-25sp	N-edu	Course materials on interactive theorem provers.
+knowsys/CertifyingDatalog	N-cs	Verified Datalog proof-tree/DAG checker; logic verification tool.
+knowsys/Formale-Systeme-in-LEAN	N-edu	Formalization of an undergraduate Formal Systems lecture
+korbonits/duffin-schaeffer-blueprint	Y	Skeleton blueprint for Duffin-Schaeffer conjecture (Koukoulopoulos-Maynard).
+korbonits/ricci-flow-blueprint	Y	Ricci flow blueprint targeting Hamilton's 1982 positive Ricci theorem
+korrektness/chartreux	N-cs	Verified dataflow analysis framework and Kildall algorithm; CS verification.
+kostadinstoyanovuk/schur-cohn	N-edu	Classical Schur-Cohn stability criterion, early smoke examples
+kovach/etch	N-cs	Indexed streams and contraction programs correctness proofs and compiler
+krzysztofwos/hyperreals	N-other	Exploratory infinitesimal arithmetic computation interface.
+kunwuz/dsreg	N-cs	Code for an ML paper on representation learning; not math formalization
+kvanvels/Algebra0Lean	N-unverified	README is generic Lean 4 project template
+kvanvels/lean_epsilon	N-unverified	template README only; goal undetermined
+kvanvels/measure_project	N-unverified	README is only Lean 4 Project Template; goal undetermined
+kvanvels/topology_temp	N-unverified	README is only Lean 4 Project Template; goal undetermined
+l-oksanen/autoip	N-infra	Autoformalized linear regularization theory and functional analysis; no single research theorem.
+lacey-gatech/CantorSzemeredi	Y	Paper: Szemerédi's theorem along Cantor sets
+lacey-gatech/Density-Bounds-in-Hua-s-Theorem-for-Prime-Squares	Y	Formalizes Lacey–Mousavi–Rahi density bounds in Hua's theorem.
+lamafab/algebra	N-edu	Personal study notes on algebra and cryptography.
+lamafab/octra-hfhe-lean	N-cs	Formalizes Octra HFHE homomorphic encryption scheme; cryptography.
+lambda-fairy/taleve	N-cs	Formal model of Tetris-style stacker game rules.
+lambdaclass/supertensor_lean	N-cs	Verified tensor graph optimization and code generation.
+lambdaclass/truth_research_zk	N-cs	Compiles Lean ZK specifications to optimized implementations; cryptography tooling.
+lana-agents/cm-globalization	?Y	CM globalization of p-adic fields; focused research construction, no paper cited.
+lana-agents/configuration-spaces	Y	Research development on configuration spaces and Fadell–Neuwirth sequence
+lana-agents/curves-jacobian	N-infra	AG of curves/Jacobians infrastructure for anabelian/Weil RH work
+lana-agents/formal-schemes	N-infra	Formal schemes following EGA; foundational algebraic geometry library
+lana-agents/generalized-albanese	?Y	Research-level generalized Albanese varieties for normal-crossings complements; partial formalization.
+lana-agents/iut	?Y	IUT/ABC theory development, disclaims verifying IUT
+lana-agents/local-class-field-theory	?N-edu	Classical local class field theory; local reciprocity for mixed-characteristic local fields.
+lana-agents/orbicurve-cores	Y	Formalizes Proposition 2.7 of Mochizuki's absolute anabelian geometry paper.
+lana-agents/padic-hodge	Y	p-adic Hodge theory toward Mochizuki relative Grothendieck conjecture/IUT
+lana-agents/tempered-fundamental-groups	Y	Tempered fundamental groups over integral models, following Lepage.
+lana-agents/weil-curves	Y	Weil RH for curves via Stepanov–Bombieri
+langlerangle/NashEmbedding	Y	Nash C∞ isometric embedding theorem via Günther's method
+lauramonk/spectral_theory_graphs	N-infra	small classical graph spectral theory library; no single research theorem
+lean-dojo/LeanMillenniumPrizeProblems	N-comp	Lean formulations of Millennium Prize problem statements.
+lean-dojo/TorchLean	N-cs	Neural-network/tensor formalization and ML tooling in Lean.
+lean-ja/lean-by-example	N-edu	Lean language tutorial with code examples.
+lean-machines-central/lean-machines	N-cs	Framework for modeling and refinement of stateful systems
+lean-machines-central/lean-machines-examples	N-cs	Example specifications for stateful-system modelling and verification framework
+lean-phys-community/PhysLean_notes	N-infra	Documentation notes for the PhysLean physics formalization library.
+lean-summer-research/LeanblueprintTesting	N-other	Blueprint testing/layout demo; no identifiable mathematical target.
+lean-summer-research/finalized	N-unverified	Generic Lean project/blueprint scaffold; no specific theorem stated.
+lean-workspace/brownian-motion	N-infra	Brownian motion/stochastic integration blueprint library
+lean-workspace/prime-number-theorem-and	Y	Prime Number Theorem formalization companion with classical error terms
+lean-workspace/sphere-packing-lean	?Y	Blueprint companion for Viazovska sphere-packing formalization.
+leanprover-community/LeanProject	N-unverified	Lean 4 blueprint-driven project template; goal undetermined.
+leanprover-community/NNG4	N-edu	Natural Number Game; educational Lean game.
+leanprover-community/add-combi	N-infra	General library for additive combinatorics; no single main theorem.
+leanprover-community/con-nf	Y	Formalizes Holmes' consistency proof of Quine's New Foundations.
+leanprover-community/flt-regular	Y	Fermat's Last Theorem for regular primes
+leanprover-community/mathematics_in_lean	N-edu	Mathematics in Lean textbook and tutorial
+leanprover-community/mathlib-phrasebook	N-edu	Phrasebook documentation on how to say math in Mathlib.
+leanprover-community/mathlib3port	N-dup	Mathlib Lean 3-to-4 port/mirror.
+leanprover-community/mathport	N-cs	Lean 3 to Lean 4 translation tool for Mathlib.
+leanprover-community/physlib	N-infra	Community physics formalization library foundations
+leanprover-community/sphere-eversion	Y	Sphere eversion existence theorem formalization
+leanprover/SampCert	N-cs	verified randomized algorithms and discrete Gaussian sampler
+leanprover/TensorLib	N-unverified	README only gives project name; goal cannot be determined
+leanprover/cslib	N-infra	General Lean library for computer science theories
+leanprover/hex	N-infra	Aggregator for verified computational algebra libraries.
+leanprover/lean-eval	N-comp	Comparator-based Lean benchmark for formal mathematics.
+leanprover/sos	N-cs	Verified sum-of-squares decision procedure for nonlinear real arithmetic.
+leansolving/SqueezeBench	N-comp	Benchmark of verified bounds on extremal combinatorics (Ramsey, cap sets)
+leansolving/leancsp	N-cs	CSP formalization plus Lean-to-solver constraint programming tool.
+lecopivo/LeanBLAS	N-cs	BLAS bindings/specifications; formalizes numerical library mathematics, not a research theorem.
+lecopivo/SciLean	N-infra	Scientific computing library for ODEs, optimization, ML; general foundations.
+lecopivo/scientific-computing-lean	N-unverified	README only project title; purpose unclear.
+ledger/ledger-semantics	N-nonmath	Formal semantics of double-entry accounting/bookkeeping; not mathematics
+leloykun/steepest-descent-lean	N-other	Art project deriving steepest-descent convergence bounds; no research paper.
+lengyijun/goldbach_tm	N-cs	27-state Turing machine halting iff Goldbach false; TM construction
+lenianiva/Prismriver	N-nonmath	Music theory formalization and composition DSL
+leonardoalt/evm-smith	N-cs	AI framework for writing and proving safe EVM bytecode
+lf-lang/reactor-model	N-cs	Formalization of Lingua Franca Reactor model of computation
+lfglabs-dev/verity	N-cs	Verified Solidity-to-EVM smart-contract compiler.
+lgruen/separated-nets-lean	Y	Paper on low-discrepancy quasi-uniform digital nets in every dimension
+lindy-labs/aegis	N-cs	Tool verifying Cairo smart-contract code.
+lindy-labs/corelib_verification	N-cs	Verification of Cairo smart-contract corelib using Aegis.
+lindy-labs/wadray_verification	N-unverified	No README or Lean files; goal cannot be determined.
+linglib-community/linglib	N-nonmath	Lean library for formal linguistics, not mathematics.
+linhaowei1/sum-diff-proof	Y	Formalizes paper Settling Optimal Exponent Relating Sumsets and Difference Sets
+lioristhmus/ramanujan-petersson	Y	Rank-two Ramanujan–Petersson bound reduction after Deligne
+lixiang90/smallgroups	N-edu	classification of small finite groups, classical enumeration
+llSourcell/Solving_Erdos_Problems_with_AI	N-ai	AI-focused content on solving Erdős problems with AI
+lnz/sparse-incidence-homomorphisms	Y	Formalizes paper FPT = PTIME for Homomorphism Problems
+localparty/tt-bost-connes-lean	Y	Companion to paper on Tomita–Takesaki theory of Bost–Connes algebra.
+loganrjmurphy/LeanEuclid	N-ai	Autoformalizing Euclidean geometry; code for ICML paper.
+logical-intelligence/erdos-unit-distance	Y	Formalizes disproof of Erdős planar unit-distance conjecture (OpenAI 2026).
+logical-intelligence/proofs	Y	Formal proof of Telgarsky's Conjecture 6.3 central binomial tail bounds.
+long-mathematics/zeta5-irrationality	Y	ζ(5) irrationality, Fauzan paper on Zenodo
+longdie/ProofStruct	N-cs	Tool extracting structured proof blueprints from Lean files for Infoview.
+lowrank/gd-lower-bound-fourblock-lean	Y	Sharpened gradient-descent lower bound from recent optimization research
+lua-vr/ergodic-decomposition	N-unverified	Default Lean 4 project template; ergodic name only
+lua-vr/pointwise-birkhoff	?Y	Formalization of pointwise Birkhoff ergodic theorem.
+lua-vr/variational-principle	N-edu	Blueprint/Verso project on the classical variational principle.
+lukasliehr/Grad-Conjecture	Y	"Formalizes paper ""Counterexamples to Grad's conjecture"" (arXiv)."
+lunar-starlight/triposes	N-edu	course formalization of triposes
+lyw-ops/General_Scarf	Y	Formalizes Ivanov's Scarf theorems/oriented matroids arXiv:2207.10832.
+m4lvin/Gossip-in-Lean	N-cs	Verifies gossip protocol results, including 2n-4 call sufficiency.
+m4lvin/lean4-pdl	Y	Craig interpolation for Propositional Dynamic Logic, research logic theorem
+madvorak/chomsky	N-cs	Formalizes classical Chomsky hierarchy; automata/formal language theory
+madvorak/duality	N-infra	Formalizes Farkas/linear optimization duality theory; classical theory library.
+madvorak/read-lean	N-edu	Teaching material on how to read Lean mathematics.
+madvorak/vcsp	N-infra	Valued CSP theory playground preceding Mathlib contribution; general library.
+mahi97/InfoLean	N-infra	Information-theory library roadmap: entropy, mutual information, divergence.
+manuelpuebla/amo-lean	N-cs	Verified optimizing compiler for cryptographic primitives
+manvirjaswal/generalized-fermat-257-lean	Y	Formalizes preprint on generalized Fermat equation x² + y⁵ = z⁷.
+marcellop71/EM	?Y	Mullin's conjecture / Euclid–Mullin sequence formalization
+marcmorningstar/lean4-ergodic-theory	Y	Oseledets MET, Kolmogorov–Sinai entropy, Krieger generator theorem
+marco-david/ainfinity-lean	Y	Research project formalizing A∞ category theory in Lean
+marcusm117/ProofNet-Verified	N-comp	ProofNet benchmark/evaluation set of verified Lean proofs
+mario-ullrich/Lean-Discretization	Y	Formalizes Chkifa–Dolbeault–Krieg–Ullrich norm discretization theorem.
+mario-ullrich/Lean-SNumbers	N-infra	Pietsch s-numbers theory library for Banach operators.
+mariovagomarzal/higher_category_theory	Y	Formalizes Cosme Llópez's research on higher-order categories
+marozols/SIC-existence	?Y	SIC-POVM existence (Zauner conjecture) formalization
+marozols/clifford-project	Y	Structure theorem for single-qudit Clifford group, from research paper
+marpaia/crnt-lean	N-infra	Chemical Reaction Network Theory library, no single research theorem
+marpaia/grn-lean	N-nonmath	Formal verification of gene-regulatory circuits, systems biology.
+marsxiang5902/semi-streaming-matching-lean	Y	Semi-streaming matching lower bounds, arXiv:2607.14644
+martyall/euclid-primes	N-edu	Euclid's theorem that there are infinitely many primes
+matematiflo/CompAssistedMath2024	N-edu	Seminar/course materials on computer-assisted mathematics.
+matematiflo/SumsOfSquares	N-infra	Basic sums-of-squares theory library aimed at real closure.
+math-ai-org/IMO2026	N-comp	Formalizations of IMO 2026 competition problems.
+math-inc/Erdos1196	Y	Formalizes solution to Erdős Problem #1196 on primitive sets
+math-inc/FormalQualBench	N-comp	Benchmark of PhD qualifying-exam-level theorem statements.
+math-inc/FrontierMathOpen-Hypergraphs	Y	FrontierMath open Ramsey hypergraph extremal lower bounds.
+math-inc/KakeyaFiniteFields	Y	Dvir 2008 finite-field Kakeya set lower bound
+math-inc/RiemannHypothesisCurves	Y	Formalizes Riemann Hypothesis for hyperelliptic curves over finite fields
+math-inc/ZkLinalg	N-cs	Certifying FRI zero-knowledge protocol, cryptography
+math-proof/lemma	N-cs	Lean4 ML/Torch framework formalization project.
+math-xmum/AbstractAlgebra	N-edu	lean4game abstract-algebra game skeleton; educational template.
+math-xmum/Brouwer	N-edu	Nash equilibrium existence in finite games; classical game theory.
+math-xmum/gametheory	N-infra	General Mathlib-based game theory formalization library
+mathTensor/AI4Math-Putnam2025	N-ai	AI system for Putnam 2025; AI4Math prover
+matheconlib/matheconlib	N-nonmath	Economics library; microeconomic theory foundations.
+mathlib-initiative/sum_product	Y	Formalizes Bloom–Sawin–Schildkraut–Zhelezov sum-product disproof.
+matt-w-horn/lean-self-audit-template	N-infra	Template for Lean+Mathlib library with honesty/audit gates
+matthieu-perso/open-theory	N-infra	DL theory library/blueprint, no single research theorem.
+matthunz/circuitlib	N-cs	Circuit verification library for Lean 4.
+mattrobball/BridgelandStability	Y	Bridgeland stability conditions, Annals 2007
+mbkybky/InfiniteGaloisTheory	N-edu	Formalizes standard infinite Galois theory, graduate textbook material.
+mbkybky/KoszulComplex	N-infra	Koszul complex theory library; standard homological algebra, no research main theorem
+mbkybky/module_localProperties	N-infra	Local properties of modules from Stacks Project
+mbrcic/ai-safety-formalization-atlas	N-infra	AI safety mathematical infrastructure library
+mccorvie/classification-of-surfaces	N-comp	Lean Eval challenge proof of classification of compact surfaces
+mcdoll/DispersiveEquations	Y	Well-posedness of Schrödinger/dispersive equations, research PDE
+mcdoll/DynamicalSystems	N-infra	General library for dynamical systems, stability and bifurcation theory.
+mckoen/quasicategory	Y	Kerodon 0066 internal hom quasi-category proof
+mdbrnowski/apportionmentlib	?Y	Formalizing apportionment/social choice theory; Balinski–Young statements.
+mdgeorge4153/cglean	N-cs	verified computational geometry library; exact arithmetic and planar geometry
+merely-true/merely-true	N-ai	Repository for AI-generated mathematics with permissive rules.
+merfijang/yang-mills-gap	N-crank	Yang–Mills mass gap Clay problem blueprint; unsolved
+metamatematico/Metamatematico---Razonamiento-Formal-con-Lean	N-ai	LLM-plus-kernel AI mathematical reasoning system
+metareflection/vickrey	N-nonmath	Vickrey auction strategy-proofness; mathematical economics
+metinersin/AutoBlueprint	N-cs	Tool auto-generating leanblueprint content.tex file
+mfornet/busybeaver	Y	Lean proof BB(5)=47,176,870, recent research result
+mgignoux/lean4-gl-coalgebras	Y	Formalizes Craig interpolation for Gödel–Löb provability logic.
+mhogrefe/azurite	N-infra	Verified computable computer-algebra library for mathematical objects
+micah541/kaczynski-mathematical-works	Y	Kaczynski's published mathematical papers and dissertation
+micah541/parabolic-short-time-lean	Y	Short-time existence for higher-order parabolic equations; companion paper.
+michelsol/bounding-sphere-math	N-edu	Proof of classical Jung theorem on bounding spheres
+midspiral/LemmaScript	N-cs	TypeScript verification toolchain generating Dafny/Lean; tooling.
+misaka10987/archimedes	N-infra	Euclidean 3D geometry library; no single research theorem.
+mitchell-horner/ErdosStoneSimonovitsKovariSosTuran	?Y	Formalizes classical Erdős–Stone–Simonovits and Kővári–Sós–Turán theorems
+miuchan/ript	N-cs	Research library for typed resource-indexed processes; PL/CS theory.
+mjc191812/The-3-Decomposition-Conjecture	Y	Formalizes arXiv paper proving the 3-Decomposition Conjecture for subcubic graphs.
+mkaratarakis/HopfieldNet	N-cs	formalizations related to Hopfield networks
+mlyean/lean-coxeter	N-edu	Formalizes textbook results on Coxeter groups.
+mmaaz-git/stable-marriage-lean	N-cs	Stable marriage and Gale-Shapley algorithm; CS
+mmasdeu/analysis_roquette	?Y	Formalizes Roquette's research monograph on elliptic functions over local fields
+mo271/FormalBook	N-edu	Collaborative formalization of Proofs from THE BOOK
+mo271/MathlibSynergies	N-edu	Hands-on Lean workshop session materials
+mo271/Zeta5	N-crank	Claimed proof that ζ(5) is irrational; Zenodo preprint.
+moltproof/toy-double	N-other	toy Challenge/Solution formalization; no named research theorem
+monoid-gmbh/actus-spec-lean	N-nonmath	Formal specification of ACTUS financial contracts standard
+morganfshirley/CommComp	N-cs	Communication complexity definitions and theorem proofs.
+mortarsanjaya/IMOSLLean4	N-comp	Formalizes IMO Shortlist competition problems.
+mostlyharmfuleconometrics/lean-hansen-econometrics	N-nonmath	Formalizes Hansen's econometrics textbook; economics, not mathematics.
+mr1awrence/themaffclub	N-other	personal portfolio of systems architect/data engineer
+mrdouglasny/OSforGFF	Y	Constructs Gaussian Free Field and proves Osterwalder–Schrader axioms.
+mrdouglasny/bochner	N-edu	Classical Bochner and Minlos Fourier transform theorems.
+mrdouglasny/gaussian-field	?Y	Gaussian measures on nuclear Fréchet duals construction
+mrdouglasny/hille-yosida	N-edu	Classical Hille-Yosida, Bernstein, BCR Bochner semigroup theorems.
+mrdouglasny/jacobian-challenge	?N-edu	Buzzard's Jacobian Challenge; classical compact Riemann surface Jacobian theorem.
+mrdouglasny/lgt	N-infra	Lattice gauge theory foundations in Lean, mass-gap roadmap.
+mrdouglasny/markov-semigroups	N-infra	Markov semigroup and functional inequality library; no single research theorem.
+mrdouglasny/pphi2	Y	constructive P(Φ)₂ Euclidean QFT, Glimm-Jaffe/Nelson
+mrdouglasny/seiberg-witten	N-nonmath	Formalizes unproven physics Seiberg–Witten QFT result, not rigorous mathematics
+mrdouglasny/spectral-positivity	N-infra	Shared Perron-Frobenius/Jentzsch positivity theory library; no single research theorem.
+mrigankpawagi/LeanearTemporalLogic	N-cs	Formalizes linear temporal logic syntax, semantics, and lemmas.
+mroximut/dLean	N-cs	Shallow embedding of differential dynamic logic; cyber-physical verification
+mseri/BET	?Y	Formalizes Birkhoff's ergodic theorem in Lean 4.
+mtoohey31/tabular-types	N-cs	PL paper proofs: Extensible Data Types with Ad-Hoc Polymorphism.
+must-show-your-work/atlas	N-cs	Toolset for formalizing literature and managing formalization metadata.
+mwillsey/cs263	N-edu	UC Berkeley course website on reasoning about programs
+na0b/superposition-lean	Y	Formalizes Liu–Manfredi paper on superposition for infinity Laplacian
+nanand2/aristotle_putnam25	N-comp	Putnam 2025 problems with Aristotle-generated Lean proofs; competition benchmark.
+napkin-community/proofs	N-edu	"Lean proofs for ""An Infinitely Large Napkin"" textbook"
+nasa-jpl/PropertyKindCalculus	N-nonmath	Ontology of physical/chemical/biological properties; not mathematics.
+nasqret/fineqs	Y	Formalizes Barańczuk arXiv:1906.11174 on few equations over finite fields
+nasqret/vietnam2026	N-edu	VIASM mini-course on automatic theorem proving in Lean
+nathan-albin/lean-modulus	?Y	Formalizes author's modulus research; theory development without named main theorem.
+naype888-cloud/nava-robertson-schrodinger	N-other	Unclear personal exploration of uncertainty relation on three-torus
+ndrwnaguib/principia	N-other	Historical Principia Mathematica formalization; not a research paper
+nemustudies/self-attention-loop	N-ai	Self-attention loop machine-learning experiment
+nickgou-nuke/info-geometry-lean	N-other	Personal finite algebraic model/info-geometry notes; purpose unclear.
+nielstron/langlib	N-cs	Formal language theory, Chomsky hierarchy, automata library
+nikhgarg/AppliedModelingLib	N-nonmath	Lean library for economics and computation papers.
+niklasmohrin/lean-seminar-2023	N-edu	Seminar project constructing a flow equivalent forest in Lean 4.
+nikomatsakis/rusty-logic	N-cs	Research project on formal logic foundations of Rust's type system
+nimarasekh/Formalization-SoSe25	N-edu	University seminar course webpage on Lean formalization
+nirapod-labs/pasta-glv-proofs	N-cs	Machine-checked proof of GLV scalar multiplication algorithms for pasta_curves.
+nitromannitol/subdiffusive-process	Y	Armstrong–Bou-Rabee–Kuusi anomalous scaling limit paper.
+nktkt/gondolin	N-cs	Neural-network framework with typed tensors, graph IR, verification.
+nktkt/starlib	N-cs	SNARK verification library / cryptographic proofs
+nockchain/pure-nock-lean	N-cs	Formalization of Pure Nock verifiable VM language.
+npflueger/brill-noether-graphs	Y	Brill–Noether theory and gonality of graphs.
+npflueger/demazure	Y	Demazure product paper by Pflueger
+nuu/PvsNP_MAG	N-crank	Claims P ≠ NP via unaccepted group-theoretic MAG framework.
+nwsrnbr/Classification-FRG	N-unverified	README only default Lean 4 Project Template; goal undeterminable.
+nwsrnbr/Classification-Reflection-Group	N-unverified	README is only Lean 4 Project Template; goal undetermined
+nwsrnbr/IntegralLattice-Lean	N-unverified	README is only Lean 4 Project Template; goal undetermined
+nwsrnbr/ReflectionGroup_and_RootSystem	N-unverified	README is only Lean 4 Project Template; goal undetermined
+nwsrnbr/RootLattice	N-unverified	README is only Lean 4 Project Template; goal undetermined
+nwsrnbr/blueprint_test	N-unverified	Only default Lean 4 blueprint project template.
+nytio/Demonstrata	N-ai	Theorem-proving workflow/tool for Codex and Lean.
+oOo0oOo/LeanSage	N-cs	SageMath integration/tooling for Lean 4.
+objectionary/proof	N-cs	Computer-checked confluence proof for φ-calculus program normalization.
+ochodosh/NoCompromise	Y	Chodosh–Gianocca liquid drop model paper arXiv:2608.11517.
+oe-parks/Blossom	N-cs	Formalization of Edmonds' Blossom algorithm, hackathon.
+ofitzharding/sq17-lean	Y	Formalizes optimal square packing of seventeen unit squares.
+okswr/LeanProject	N-unverified	Only Lean 4 project template; goal undetermined
+oliver-butterley/SpectralThm	N-edu	Spectral theorem for bounded normal operators; classical functional analysis.
+ooovi/Polyhedral	N-infra	General polyhedral geometry/combinatorics library for Mathlib.
+openai/LongGapsBetweenPrimes	Y	"Formalizes research paper ""Improved Long Gaps Between Primes"""
+openai/NavierStokesAndEuler	N-crank	Claimed finite-time Navier–Stokes blowup; community not accepted.
+openai/PrimeGaps186	Y	Conditional prime-gap bound at most 186; numerical certificate.
+openai/cdc-lean	Y	Kernel-checks unconditional cycle double cover theorem (Jaeger–Kilpatrick).
+openai/ten-proofs	Y	Formalizations of ten research advances in math and TCS.
+opencompl/lean-mlir	N-cs	SSA theory and MLIR compiler verification tooling
+openvm-org/openvm-fv	N-cs	Formal verification of OpenVM RISC-V zkVM opcodes
+optpku/CAM-Bench	N-comp	Benchmark of 778 computational/applied math theorem-proving exercises
+optsuite/optlib	N-infra	General library for convex analysis and mathematical optimization.
+or4nge19/MCMC	N-edu	basic Markov chains, MCMC, Perron-Frobenius textbook material
+or4nge19/NeuralNetworks	N-infra	NN-related mathematical structures, concept library.
+or4nge19/SpinGlass	Y	Formalizes Talagrand's Mean Field Models: Parisi formula, Guerra interpolation
+orlp/polyxor	N-cs	PolyXOR128 universal hash function and implementation
+pannous/hyper-lean	N-other	hyperreal-number formalization, no research paper target
+parabamoghv/DashedMonoids	Y	PhD thesis formalization: symmetrization of categorical groups, categorical abelianization.
+paradigmxyz/solidity-lean	N-cs	machine-checked Solidity semantics and execution
+paradigmxyz/solidus	N-cs	Formally verified Solidity-to-EVM compiler project.
+parcadei/sylvester-gallai-lean4	N-edu	Classical Sylvester-Gallai theorem; not research literature
+pbrosnan/terpsols	N-edu	Solutions to UMD mathematics exams formalized in Lean
+peabrainiac/lean-catdg	N-infra	General categorical differential geometry / orbifold theory library, no single research theorem
+pedrotradacete/DSTBL3	Y	Paper: Coordinate systems and maximal order complexity in Banach lattices.
+pelicanhere/AutoGeneralization	N-cs	Tool finding weaker type class assumptions; metaprogramming.
+penghuiyao/Lean-start	N-edu	Learning project on Analysis of Boolean Functions and quantum information.
+pengzhang91/Feige	Y	Proves Feige's 1/e conjecture in Lean
+pengzhang91/learn-to-lean	Y	Ten math.CO arXiv papers formalized end-to-end
+pfaffelh/probability	N-infra	Verso blueprint/library for probability theory formalized in Lean; foundational.
+phulin/finite-flat	?Y	Formalization project on finite flat Galois representations.
+physicslib/physicslib4	N-infra	Physics foundations library aimed at Hilbert's sixth problem.
+pimpale/llm.lean	N-ai	Lean LLM implementation; README only development checkboxes.
+pingjuhsieh/Econlib-lean	N-nonmath	Microeconomic theory library; economics, not mathematics
+pitmonticone/DualOfLp	N-edu	Dual of Lp (classical functional analysis) workshop project at ItaLean 2025
+pitmonticone/FLT3	?Y	Formalized FLT for exponent 3; classical named theorem, with blueprint.
+pitmonticone/FRISoundness	N-cs	Lean blueprint for soundness of the FRI cryptographic protocol.
+pitmonticone/Hochster	N-unverified	README is generic Lean 4 blueprint template.
+pitmonticone/ItaLean2025	N-unverified	README only install/clone instructions; project goal unclear.
+pitmonticone/LeanCHANGE	N-edu	Seminar demo on blueprint-driven formalization
+pitmonticone/LeanInVienna2024	N-edu	Lean tutorial materials from Vienna 2024
+pitmonticone/QuadraticIntegers	N-unverified	README only a title; goal undetermined
+plasma-ai/erdos-111	Y	Formalizes results on Erdős Problem 111, bipartizing subgraphs
+plasma-ai/erdos-173	Y	Erdős Problem 173, monochromatic triangles in plane colorings
+plasma-ai/erdos-408	Y	Erdős Problem 408 on iterated totient heights.
+plasma-ai/erdos-420	Y	Formalizes result for Erdős Problem 420 on divisor counts.
+plasma-ai/erdos-809	Y	Proves Burr–Erdős–Graham–Sós threshold for rainbow odd cycles; Erdős Problem 809.
+platypii/integer-mult-bounds-lean	Y	Harvey–van der Hoeven n log n integer multiplication bound.
+plby/HopfProblem	N-crank	Claims complex structure on S^6; unaccepted Hopf problem proof.
+pokrc/jsp_claim	N-comp	Formalizes statements from Justin Sun Prize problem bank.
+postechsv/DMC-Logic	N-cs	Protocol verification (Bakery, Needham-Schroeder-Lowe) with Expresso framework.
+powdr-labs/apc-optimizer	N-cs	Verified constraint-system optimizer
+pragyanmanadhata/ErdosPrimitiveSet	Y	Formalizes Lichtman's proof of Erdős primitive set conjecture
+pragyanmanadhata/PrimesX2NY2	?Y	Formalizes Cox's book on primes x²+ny², class field theory, complex multiplication.
+pramaana-labs/imo2026-lean	N-comp	Lean proofs for IMO 2026 competition problems.
+project-numina/LeanGeo	N-edu	Classical plane geometry theorems and proofs on LeanEuclid axioms
+project-numina/LeanTriathlon	N-comp	Benchmark suite of mathematical theorems formalized in Lean.
+project-numina/Numina-Putnam2025	N-comp	Putnam 2025 competition benchmark solved by Numina agent.
+project-numina/annotation-guidelines	N-ai	Project Numina annotation guidelines; AI dataset pipeline
+project-numina/combinatorics	N-infra	Combinatorics library enhancing Mathlib, follows textbook
+project-numina/kakeya-3d	Y	Formalizes three-dimensional Kakeya argument following Guth–Wang–Zahl.
+project-numina/lean-exemples	N-comp	Project Numina formalization examples and best practices
+proofs-and-programs/proofs-and-programs-25	N-edu	"Course materials for ""Proofs and Programs"" at IISc."
+provables/groebner	N-infra	Groebner basis theory library; no single research theorem
+provables/sequencelib	N-infra	Platform/library formalizing OEIS sequences; no single research theorem
+provables/special-numbers	N-edu	"Formalizes Chapter 6 ""Special Numbers"" of Concrete Mathematics."
+proximity-prize/proximity-prize	N-comp	Lean challenges for Reed-Solomon proximity reduction thresholds
+qiangwu2/ParisiFormula	Y	Talagrand's proof of the Parisi formula
+qidaolake/political-entrenchment-sanctions-lean	N-nonmath	Companion to political economy paper on sanctions
+qinz1yang/differential-geometry	?N-infra	Differential geometry/geometric analysis library focused on Ricci flow infrastructure.
+rahul3613/ProofNet-lean4	N-comp	Lean 4 port of ProofNet competition dataset
+rahul3613/miniF2F-lean4	N-comp	Lean 4 port of miniF2F competition benchmark dataset
+rainrzk/LeanPolyLog	Y	Sixteen polylog integral identities from yuanzhu 2022 paper.
+rajarshi-mukherjee24/statlib-decision-theory	N-infra	Stat-lib contribution: Neyman–Pearson, testing error, f-divergence inequalities.
+rami3l/PLFaLean	N-edu	Learning Lean by proving exercises from PLFA book
+ramlaf/scalar-lean	N-unverified	template README only; goal undetermined
+ravst/Hopscotch	N-cs	Framework for game-hopping cryptographic proofs, arXiv paper.
+ravst/SymbolicCryptographyLean	N-cs	Symbolic cryptography library with garbled-circuit security proof.
+redsnic/TheoremProver	N-ai	AI-assisted proof-workflow/prover tool for Lean 4
+reilabs/gnark-lean-demo	N-cs	Formal verification demo for Gnark circuits using Lean extractor; cryptography tooling
+reilabs/proven-zk	N-cs	Lean library for verifying zero-knowledge circuits; cryptography software.
+remimimimimi/leansec	N-dup	Port of Agdarsec parser combinators to Lean 4.
+resolutionorg/hironaka	Y	Formalizes Hironaka's resolution of singularities in characteristic zero.
+rhovision-org/quantum-logical-framework	N-crank	Quantum Logical Framework unified theory; unaccepted private framework
+riccardobrasca/KummerCriterion	?Y	Formalizes Kummer's criterion characterizing regular primes via Bernoulli numbers
+riccardobrasca/LFTCM2024	N-edu	Conference lecture repository for Lean For The Curious Mathematician 2024.
+riccardobrasca/Numbers	N-edu	Educational formalization journey through number systems.
+riccardobrasca/SDG	Y	Formalizes Kock's research monograph on synthetic differential geometry.
+riccardobrasca/demontrer2025	N-edu	"French Lean course ""Démontrer avec un ordinateur""; educational."
+riccardobrasca/flt3	?N-edu	Classical Fermat Last Theorem exponent 3 (Euler), textbook-level
+riccardobrasca/kaplanski4	N-edu	Formalizes Kaplansky's classical criterion for UFDs.
+riddickzhou/GFNBoundsLean	Y	Formalizes proofs from Universality and Convergence of Generative Flows appendices.
+rishigajjala/erdos-796-lean	Y	Formalizes corrected Erdős Problem 796 on multiplicative representation.
+ritsumei-aoi/osp-triviality	?Y	Unclear topic; blueprint port suggests research formalization
+riyazahuja/cLean	N-cs	DSL for writing, verifying, and executing GPU kernels.
+rkirov/category-theory-in-context-lean	N-edu	Lean companion to Riehl's Category Theory in Context textbook.
+rkirov/jacobian-claude	?Y	Buzzard's Jacobians API challenge formalization
+rkirov/jacobian-fable	?Y	Builds Jacobian of compact Riemann surfaces API for Buzzard challenge
+rkirov/jordan_pick	N-edu	Formalizes classical Pick, Jordan curve, and Radó theorems.
+rkirov/linear-algebra-done-right-lean	N-edu	Companion to Axler's Linear Algebra Done Right textbook.
+rlkeaton3/West--Graph-Theory	N-unverified	template README; repo name suggests West graph theory textbook
+rndmx/MULTI-PROJ-BLOW	N-infra	Formalization of multi-graded Proj schemes; algebraic geometry library.
+ro-gut/turan3	N-edu	Classical Turán theorem proof from The Book
+robertmartin8/AmericanPutConvexity	Y	Log-convexity of American put exercise boundary, research draft
+robertorubboli/A-complete-characterization-of-conditional-entropies	Y	Accompanies arXiv:2601.23213 on conditional entropies.
+roed-math/gq2-lean	Y	Explicit presentation of absolute Galois group of Q₂
+roman3017/FinBin	Y	Formalizes results from arXiv:2606.09045 on finite unary functions
+roman3017/FinLin	Y	Formalizes arXiv 2510.20167 on finite-set functions becoming linear under embedding.
+rookie-joe/automatic-lean4-compilation	N-ai	Tool compiling JSON Lean statements for prover pipeline
+roos-j/lean-booleanfun	N-edu	Formalizes basic results from Analysis of Boolean Functions textbook.
+roos-j/lean-dfr	Y	Curved three-simplex Hilbert transform L^p bounds; Durcik–Fraccaroli–Roos paper.
+roos-j/lean-discretesw	Y	Discrete Carleson operator of Stein–Wainger type
+roos-j/lean-lt-carleson	Y	Carleson's theorem via Lacey–Thiele method
+roos-j/lean-nct	Y	Norm-variation of multiple ergodic averages for commuting transformations
+roos-j/lean-spherical	?Y	Formalizes spherical maximal function theory with restricted dilation sets.
+roos-j/lean-superorthogonality	Y	Formalizes Gressman–Pierce–Roos–Yung superorthogonality square-function estimates.
+roos-j/lean-trilinearht	Y	L³×L³×L³→L¹ boundedness of trilinear Hilbert transform
+roos-j/lean-twocommuting	Y	Formalizes pointwise ergodic convergence for two commuting transformations.
+roza/lean-test	N-unverified	Only Lean 4 project template; goal undetermined
+runtimeverification/evm-equivalence	N-cs	EVM model equivalence proof, verification engineering
+ruobingzuo66/NSPI	N-ai	Neuro-symbolic LLM polynomial inequality proving system
+rupakm/leslie	N-cs	TLA+ temporal logic of actions formalized in Lean.
+ruplet/formalization-of-bounded-arithmetic	?Y	Formalizing research results in bounded arithmetic, Cook–Nguyen monograph.
+rutgers-apl/FLoPS	N-cs	Formal semantics of P3109 floating-point representations; hardware standard verification.
+rvazdev-ex/gamma-pochhammer	Y	"Formalizes paper ""Pochhammer Gamma Kernels"", arXiv:2312.07754 (Karp's problem)"
+rwst/Subspace-Theorems	N-infra	Arithmetic heights/subspace theorems; Northcott, Siegel, successive minima
+saasom/Erdos1144	Y	Kernel-checked proof of Erdős Problem #1144
+sairmath/anderson4d_lean	Y	Paper-to-Lean formalization project for the anderson4d result.
+samdengler/business-rules-verified	N-nonmath	Business offer/order domain model; not mathematical research
+samlavery/Robespierre	N-crank	Claims proof of Riemann Hypothesis
+samuelborza/IsTranscendentalPi	N-edu	Wiedijk theorem 53: classical transcendence of pi.
+samvanderpoel/Excluding-Stars-Lean	Y	Main results of paper on excluding induced star in random graphs
+samvang/StoneDualityInLean	N-edu	Classical Stone duality between Boolean algebras and profinite spaces
+santacodes/gptlean	N-ai	Lean module for formalizing GPT models with AI tactics
+sascha2718/lean-branching-processes	N-infra	Formalizes Galton-Watson branching processes; probability theory development.
+satnam6502/bird-meertens	N-cs	Bird-Meertens program-calculation formalism, computer science methodology.
+savarin/hlawka-schatten	Y	Dimension-independent Hlawka constants for Schatten norms, research results.
+savarin/lean-malliavin	Y	Clark–Ocone representation theorem, Gaussian Banach space
+savarin/lean-operator-theory	Y	Operator theory: von Neumann inequality and Crouzeix–Palencia numerical-range bound.
+savarin/lean-spectral-theory	N-edu	Formalizes classical spectral theorem and Stone's theorem for Hilbert spaces.
+savarin/lean-stochastic-calculus	N-edu	Classical Itô integral, Girsanov theorem, and Black-Scholes pricing
+schildep/verified-3d-mesh-intersection	N-cs	Verified 3D mesh intersection/CSG implementation.
+schildep/verified-polygon-intersection	N-cs	Formally verified multipolygon intersection algorithm implementation
+scholzhannah/CWComplexes	N-infra	Bachelor thesis formalizing CW-complexes; general topology infrastructure.
+sciencraft/LeanCat	N-comp	LeanCat category-theory proof-generation benchmark dataset.
+scorpsj77/ResourceAwareLean	N-cs	Framework for cost-model algorithm analysis in Lean
+scottnarmstrong/CaffarelliKohnNirenberg	Y	Formalizes Caffarelli–Kohn–Nirenberg partial regularity and suitable Leray solutions.
+scottnarmstrong/CoarseDeGiorgi	Y	Coarse ellipticity and De Giorgi–Nash–Moser theory (arXiv:2610.11879)
+scottnarmstrong/CoarseGraining	Y	Formalizes Armstrong–Kuusi coarse-graining theory for elliptic equations.
+scottnarmstrong/DOZZ	Y	Kupiainen–Rhodes–Vargas DOZZ formula for Liouville CFT.
+scottnarmstrong/DeGiorgi	?Y	Large-scale formalization of De Giorgi–Nash–Moser elliptic regularity theory
+scottnarmstrong/EscauriazaSereginSverak	Y	Formalizes Escauriaza–Seregin–Šverák Navier–Stokes theorem
+scottnarmstrong/Frohlich-Spencer	Y	Fröhlich–Spencer phase transitions and Kosterlitz–Thouless localization papers.
+scottnarmstrong/HighContrastHomogenization	Y	Formalizes arXiv paper on homogenization at polynomial scale in high contrast.
+scottnarmstrong/LiebThirring	Y	stability of matter, Lieb-Thirring inequality
+scottnarmstrong/MarkovProcess	N-infra	Library of Markov/Feller semigroups and continuous-path processes
+scottnarmstrong/Superdiffusion	Y	Formalizes Armstrong–Bou-Rabee–Kuusi arXiv paper on superdiffusion.
+sdiehl/caverna-formal	N-other	Hobby proof about board game Caverna strategy; non-research
+sdiehl/zero-to-qed	N-edu	Introductory book/tutorial on formality in Lean 4
+seb488/LeanComplexAnalysis	N-edu	Collection of classical complex analysis theorems, including Poisson integral.
+seewoo5/DifferentProofs	N-edu	Alternative proofs of classical results like Fermat's little theorem.
+seewoo5/cohn-elkies-refactor	Y	Cohn–Elkies / sign uncertainty formalization refactor
+seewoo5/lean-poly-abc	?Y	Mason–Stothers theorem and polynomial FLT, integrated into Mathlib
+selanavot/matrix-multiplication-all-fields	N-dup	Fork of OpenAI math repo, extends ω ≤ 9/4 to all fields.
+selanavot/omega_le_nine_quarters_all_rings	Y	ω ≤ 9/4 over every ring, OpenAI matrix multiplication preprint
+serhatemrecoban/PerfectFunctionalRepresentationsLean	Y	"Formalizes ISIT paper ""On Perfect Functional Representations""."
+sgouezel/LeanDemos	N-unverified	template README only; goal undetermined
+shalliso/KnightModel	Y	Knight models generalizing a construction from Knight's 1977 JSL paper.
+shamEiNew/erdossquarefree	N-unverified	README is only Lean 4 Project Template; goal undetermined
+shengtongz/bilu-linial-opus	Y	Bilu-Linial counterexample, false by tiny margin
+shengtongz/lovasz-opus	Y	Hamilton cycles in polylog-degree Cayley graphs theorem
+shlyakhtenko/free-bobkov-hermite	Y	Formalizes free Bobkov–Hermite research results.
+shosonoda/lean-deepgen	?Y	Formalizes arXiv:2505.15064 state-transition model of deep learning.
+shosonoda/lean-ksk2026	N-edu	Lecture materials on Lebesgue integration.
+shosonoda/lean-math-note	N-edu	Introductory Lean lecture notes for mathematicians.
+shosonoda/lean-ridgelet	?Y	Formalizes ridgelet transform/neural-network integral representation theory
+shosonoda/lean-tends2ridgelet	Y	Formalizes Sonoda's arXiv:1805.07517 Ridgelet transform paper.
+shosonoda/pontryagin	?N-edu	Formalization challenge for classical Pontryagin duality theorem.
+shwestrick/dc-merge-work-proof	N-cs	Parallel divide-and-conquer merge linear-work proof; CS
+siddhartha-gadgil/LeanAide	N-ai	AI autoformalization tools for Lean
+siddhartha-gadgil/LeanLangur	N-edu	Talks, demos, and programming-focused Lean introduction
+siddhartha-gadgil/LeanLion	N-edu	Workshop on formal proofs and Lean materials
+siddhartha-gadgil/MetaExamples	N-cs	Metaprogramming examples for Lean video tutorials.
+siddhartha-gadgil/Polylean	Y	Gardam's disproof of Kaplansky Unit Conjecture (Annals).
+siddhartha-gadgil/Saturn	N-cs	Lean SAT solver-prover based on DPLL; tool.
+siddhartha-gadgil/proofs-and-programs-2023	N-edu	Source code for Proofs and Programs course website
+silentgenta/myproject1	N-unverified	Default Lean 4 project template; no project goal
+singerng/steinberg-formalization	Y	Formalizes O'Donnell–Singer recent paper arXiv:2411.05916 on Chevalley group presentations.
+sinhp/HoTTLean	?Y	Groupoid model of HoTT, research-level semantics development
+sinhp/LeanFibredCategories	N-infra	General formalization of fibred categories; category theory library.
+sinhp/Poly	N-infra	Polynomial functors formalization; general theory library with no specific research theorem.
+sjxer723/fair-division-lean	N-edu	Machine-checked proofs of two classic fair division algorithms
+sky1619/31415	N-unverified	README is only Lean 4 Project Template; goal undetermined
+slashbade/pointless_scheme	N-unverified	README only title/blueprint link; mathematical goal unclear.
+smmercuri/adele-ring_locally-compact	N-edu	Formalizes local compactness of adele rings; standard number theory.
+sneed-and-feed/lean-theorems-1	?Y	Suite of open combinatorial and geometric theorems.
+sneed-and-feed/lean-theorems-3	N-edu	Suite of classical landmark mathematical theorems.
+sneed-and-feed/original-research-1	?N-crank	Unaccepted monograph on modular triangle groups and Thurston octet.
+sness23/zpnenp	N-crank	Zero-sum approach to P vs NP; unaccepted framework
+solanaqubits/leanbook	N-other	misc verified math components collection
+sorrachai/FAA2025	N-edu	Course: Formalizing Analysis of Algorithms, Autumn 2025.
+sparckix/nonmathlib4	N-cs	Verified CS/crypto proofs: market makers, quorum faults, secrecy.
+spicylemonade/frontier_1	N-unverified	No README; goal undetermined
+spitters/CatCrypt-core	N-cs	Machine-checked foundations for cryptographic security proofs
+sragavan99/lean-ePrint-2026-1591-refutation	N-cs	Refutes claimed quantum algorithm for DCP; cryptography
+stagiralabs/eval_Carleson	Y	Formalized proof of generalized Carleson's theorem
+stagiralabs/eval_ConNF	Y	Formalizes consistency of Quine's New Foundations (Holmes)
+stagiralabs/eval_PFR	N-dup	Evaluation copy of PFR conjecture formalization project
+starkware-libs/formal-proofs	N-cs	Formal verification of Cairo and AIR soundness.
+staroperator/mathematical-logic-in-lean	N-edu	Formalized standard logic results including Gödel completeness.
+stat-lib/statlib	N-infra	Community library for verifying statistics research; no single theorem
+statchan1106/exchangeable-hoeffding-lean	Y	Sharper Hoeffding bound paper formalization
+statopia/statlean4	N-infra	Mathematical statistics library: estimation, limit theorems, concentration.
+stefanosoffia/lean4-sandbox	N-other	Personal Lean 4 sandbox; setup instructions and blueprint link.
+stemma-math/stemma-exedra	N-ai	Agent-based research collaboration platform with Lean library
+stepchowfun/proofs	N-other	Personal misc verified mathematics, some original research
+sterraf/ChainBounding	Y	Chain Bounding proof of Zorn's Lemma, arXiv:2404.11638
+stormj-UH/spivak-lean	N-edu	Formalizes Spivak's Calculus textbook chapters and appendices.
+strata-org/Strata-Boole	N-cs	Boole dialect for imperative program verification.
+subfish-zhou/goldbach-lean	Y	Chen's 1+2 and Li–Liu 1+1.9 theorems toward Goldbach.
+succinctlabs/sp1-lean	N-cs	Formal verification of SP1 zkVM RISC-V chips/arithmetization.
+sun123zxy/lean4-formal-math-intro	N-edu	Lecture notes for an introductory formal-mathematics course.
+sun123zxy/rucai4m2025-finite-field-final	N-edu	Lidl–Niederreiter finite field exercises
+sunblaze-ucb/verina	N-comp	Benchmark for verifiable code generation.
+suomela/2-coloring-1-round	Y	Formalizes arXiv paper on 2-coloring cycles in one round
+surenny/KIP	N-unverified	No README or description; goal undetermined.
+sven-manthe/A-formalization-of-Borel-determinacy-in-Lean	Y	Martin's Borel determinacy theorem, following his paper.
+sweeneyde/1mfld	N-edu	Classical classification of compact connected 1-manifolds with boundary.
+symbolicsoft/soundcalc-lean	N-cs	Lean restatement of Ethereum zkVM soundness calculator.
+sysghent/learn-lean-riddles	N-edu	Workshop riddles and computational problems for learning Lean.
+szaranczuk/hatcher_algtop_lean	N-edu	Formalizes Hatcher's Algebraic Topology textbook
+t4v1/damian_formalizare	?Y	Formalizes Audin–Damian book on Morse theory and Floer homology
+tadamcz/crouzeix	Y	Formalizes Crouzeix's conjecture/sharp inequality; research matrix analysis
+tadamcz/erdos548	Y	Machine-checked proof of Erdős problem #548 (Erdős–Sós conjecture)
+tadamcz/koethe	Y	Machine-checked disproof of Köthe conjecture, Krempa matrix form
+taeyool/lean-flag-algebras	Y	formalizes Razborov's Flag Algebras paper
+taeyool/lean-flag-algebras-release	N-dup	release copy of lean-flag-algebras
+tamnd/math2-agent	N-ai	Toolchain and research agents for Math 2.0 knowledge graph
+tangentproofs/JacobianChallenge	Y	Buzzard's Jacobian challenge, Riemann surface Jacobian
+tangentproofs/conway-knots	Y	Conway's classification of rational tangles, 1970 paper
+tangentproofs/fourcolor-lean	Y	Informalization of Emery's Lean proof of the Four Colour Theorem
+tangentproofs/laptop	N-edu	Formalization of Hehner's programming theory textbook
+tani/mathling	N-cs	Lambek calculus formalization, substructural logic for mathematical linguistics.
+tannerduve/computability	N-infra	Builds a Lean framework for oracle computability and Turing degrees.
+tannerduve/mock_a_mockingbird	N-edu	Smullyan's To Mock a Mockingbird; combinatory logic puzzles
+tannerduve/zxLean	?Y	In-progress ZX-calculus formalization, research-level quantum graphical language.
+tchaumeny/KleeneTree	?Y	Kleene tree construction following Andrej Bauer paper; borderline classic computability
+tdhadfield/THLeanExercises	N-unverified	README is only Lean 4 Project Template; goal undetermined
+tdzl2003/LeanEuclid	N-edu	Attempt to formalize pure Euclidean geometry
+teng10/DetectabilityLemma-lean	N-unverified	template README only; goal undetermined
+teng10/lean-haar	N-infra	Weingarten calculus theory library; README mostly blueprint template.
+teorth/IEANTN	N-infra	explicit analytic number theory claims network/infrastructure
+teorth/analysis	N-edu	Formalizes Tao's Analysis I textbook
+teorth/equational_theories	Y	Equational theories of magmas research project
+teorth/estimate_tools	N-infra	Asymptotic estimates theory and tactics; no single research theorem
+teorth/expdb	N-infra	Analytic number theory exponent database; research infrastructure, not one theorem.
+teorth/newton	N-unverified	No README or description; goal cannot be determined
+teorth/pfr	Y	Formalizes PFR conjecture proof (Marton, arXiv:2311.05762).
+teorth/sendov	Y	Formalizes Sendov and Phelps–Rodriguez conjectures
+the-omega-institute/trureturing	N-ai	AI scientific-method/truth-discovery project; not mathematics.
+thefundamentaltheor3m/EPFLDemo2	N-unverified	Default Lean 4 project template; demo name only
+thefundamentaltheor3m/SetLean	N-edu	CMU graduate set theory course formalization
+thefundamentaltheor3m/Sphere-Packing-Lean	?N-infra	Vague sphere-packing notions; no specific research theorem named
+thefundamentaltheor3m/SphereCeti	Y	Roadmap/target for sphere packing dimensions 8 and 24 (Viazovska)
+themathqueen/monlib4	N-infra	Non-commutative graph theory library, no single main theorem.
+thinkthoughts/lean-gioia	Y	Formalizes W-state locality obstruction from Gioia's research source result.
+thinkthoughts/lean-perovskite	N-nonmath	Perovskite quantum light emission specifications; physics/materials
+thomasahle/fast-polynomials	Y	fast polynomial evaluation paper formalization
+todbeibrot/Lean-Oscar	N-cs	Lean–Oscar interface tooling, with master's thesis write-up
+tom111/BEI-lean	Y	Herzog–Hibi et al. binomial edge ideals paper
+tomdif/eml-lean	Y	Odrzywołek arXiv paper: all elementary functions from one binary operator.
+trailofbits/scroll-fv	N-cs	Formal verification of Scroll zkVM circuits
+trevor-chan/EnsembleTrust	N-ai	autonomous Claude Code conjecture-proving setup; AI agent
+trzstony/RigidityTheorem	Y	CHSH rigidity theorem and quantum-information lemmas; research quantum result.
+tsurumi-yizhou/SPG	N-infra	Magnetic point group library for condensed matter physics.
+tukamilano/automated-theory-construction-lean	N-ai	Automated theory-construction workflow; generates and verifies candidate statements.
+tvdlinde/snake-lean	Y	Two-categorical Snake Lemma arXiv paper
+txa/LACpub	N-edu	Lecture/exercise material for COMP2012 Languages and Computation
+tyler-justice/Euclid-Euler	N-unverified	README is only Lean 4 Project Template; goal undetermined
+tyler-justice/Lean_and_Algebra	N-unverified	README is only Lean 4 Project Template; goal undetermined
+tyler-justice/leanblueprint_test	N-unverified	Generic Lean 4 blueprint project template; goal undetermined.
+ucsd-formal/constrained-decoding-formalization	N-cs	Formalizes grammar-constrained decoding from an arXiv CS paper
+uda-lab/leray-hopf	?Y	Leray–Hopf weak existence for Navier–Stokes in Lean.
+uedakazushi/serre-markov-lean	Y	Formalizes manuscript's Serre–Markov classification under mutation and sign words
+ufmg-smite/lean-smt	N-cs	SMT-discharge tactics/tooling for Lean.
+ukiyois/hs-virial-nbc-identity	Y	Kernel-checked hard-sphere Mayer NBC identity and fork-packing volume bound, research mathematical physics.
+ulfjack/ryu	N-cs	IEEE-754 floating-point to decimal conversion routines; software.
+ultronozm/GGPTransversalityBounds	Y	Formalizes Sections 5–7 of Hu–Nelson subconvex bounds paper.
+umpolungfish/Imscribing_Grammar	N-crank	"Private ""measurement apparatus"" framework, no accepted mathematical result."
+unaoya/lean_Galois	N-edu	Formalizes magazine article on Galois-theory duality; educational Galois development.
+unbalancedparentheses/lean-extremevaluetheory	N-infra	Extreme value theory probability library; no single paper target.
+urikol/QuantumOptimization	N-infra	Library of quantum optimization results, no named main theorem.
+urkud/DeRhamCohomology	N-unverified	README only a title; goal undetermined
+urkud/SardMoreira	Y	Moreira's version of Sard's theorem.
+utensil/fcap	N-infra	Formalized Clifford Algebra Programme foundations; no single research theorem.
+utensil/fgap	N-infra	Early-stage physics foundations project; no specific research theorem named.
+uw-math-ai/FormalizingGMT	Y	Marstrand's theorem from geometric measure theory.
+uw-math-ai/OpenMath	N-edu	undergraduate numerical analysis formalization
+uw-math-ai/monogenic-extensions	Y	Formalizes Lemmas 3.1–3.2 from arXiv:2503.07846 on monogenic extensions.
+vaca22/grothendieck-riemann-roch	Y	Formalizes Grothendieck–Riemann–Roch theorem for projective morphisms.
+vasnesterov/HadwigerNelson	Y	Plane needs ≥5 colors; de Grey's Hadwiger–Nelson lower bound
+vbeffara/RMT4	N-edu	Riemann mapping theorem in Lean 4; classical complex analysis.
+verified-optimization/CvxLean	N-cs	Convex optimization modeling and verification framework
+verse-lab/loom	N-cs	Framework for automated foundational multi-modal verifier generation
+verse-lab/splean	N-cs	Separation logic framework for verifying heap-manipulating programs
+viazovska/PentagonalNumberTheorem	?Y	Formalizes Euler's Pentagonal Number Theorem with two proofs.
+vidick/MIPRE-formalization	Y	Lean formalization project for the MIP* = RE theorem.
+vihdzp/combinatorial-games	N-infra	General Lean library on combinatorial game theory topics
+vihdzp/rubik-lean4	N-other	Rubik's cube solvability formalization; non-research mathematical result
+vikraman/event-structures	N-cs	Event structures and causal-consistent reversibility, concurrency theory.
+vlad902/misc-lean-proofs	N-other	Collection of miscellaneous Lean proofs
+vltanh/lean4-ambidextrous-sofa	Y	optimality and uniqueness of Romik's ambidextrous sofa
+vltanh/lean4-analysis-tao	N-edu	Formalization of Tao's Analysis I textbook and exercises.
+walidelkersh/Ringel	Y	Formalizes Montgomery–Pokrovskiy–Sudakov proof of Ringel's conjecture.
+wcook04/plectis-erdos	Y	Research on eight Erdős problems with Lean proofs.
+weiran-sun/pde	N-infra	General Lean toolbox for selected PDE topics, no single research theorem.
+wellecks/lean4_information_theory	N-edu	Formalizes Cover and Thomas information theory textbook material
+what-social-construct/jacobian-collision-geometry	N-crank	Claims collision-geometry approach to Jacobian Conjecture; unaccepted open-problem proof
+willmfeldman/one-phase-critical-dim	Y	flatness of one-phase Bernoulli minimizers in dims ≤6
+willmfeldman/parabolic-basic-theory	N-infra	Library for basic heat operator and semilinear heat equation theory.
+willvieira/forestIPM	N-nonmath	R package for Bayesian tree population IPM, ecology not formal math
+wupr/order-p-q	N-edu	Classification of groups of order p*q, standard group theory
+wurtylex/LeanECC	N-infra	Broad error-correcting-codes library; no specific research theorem
+wvhulle/ennreal-arith	N-cs	Tactic for simplifying arithmetic in ENNReal
+wwylele/Compass	N-edu	Basic straightedge-and-compass construction theory and classical theorem.
+wwylele/PentagonalNumberTheorem	N-edu	Euler's classical pentagonal number theorem
+wxkj99/calabi-yau	Y	Yau's solution of the Calabi conjecture.
+wyattfales/Symp_Bilip_Lean	Y	Formalizes Cristofaro-Gardiner–Zhang paper on topological symplectic manifolds.
+xaviercallens/SocrateAI-Lean-Lib	N-crank	Private non-anthropocentric mathematics framework; no accepted research theorem
+xaviercallens/SocrateAI-Scientific-Agora-LeanMaster	?N-crank	Speculative double field theory/string cosmology proposal; private framework.
+xavimaass/lean4ml	N-unverified	Only Lean 4 project template README.
+xhalo32/LHCP	N-edu	Aalto Logic and Hard Computation Problems course formalizations
+xidbad/Euclid-Euler	N-unverified	Only Lean 4 project template; goal undetermined
+xiyin137/OSreconstruction	Y	Osterwalder-Schrader reconstruction theorem formalization (QFT)
+xiyin137/stochasticpde-itocalculus	N-edu	Classical Itô formula formalization, extracted from monorepo.
+xrchz/CollatzLean	N-crank	Collatz map/global behavior; famous open problem claim
+xroblot/BANT	N-edu	online textbook Basic Algebraic Number Theory
+xroblot/SKW	?N-edu	Classical Stickelberger and Kronecker-Weber theorems.
+xuhongxu96/lean-nano-llvm	N-cs	Formalizes small LLVM-like IR semantics and refinement proofs.
+xyzw12345/CohenMacaulay	N-infra	Formalizing Cohen–Macaulay rings, general algebra library
+yangky11/KakeyaFiniteFields	Y	Formalizes Dvir's finite-field Kakeya set lower bound.
+yangky11/miniF2F-lean4	N-comp	miniF2F benchmark port/evaluation set for Lean 4.
+yannickseurin/CryptoSecProofs	N-cs	Lean library for cryptographic security proofs.
+yawara/odd-order	Y	Feit–Thompson odd order theorem.
+ybenmeur/schlessinger	N-unverified	README only Lean project template; goal undetermined.
+yezhuoyang/LogicQ	N-cs	Verified quantum compiler (CompCert-style), CS/quantum-error-correction engineering.
+yidiq7/ProbMethodCombinatorics	N-edu	Formalizes Yufei Zhao's probabilistic-methods lecture notes (MIT 18.226).
+yihuang/lean-tla	N-cs	deep embedding of TLA+ in Lean
+ylsong1024/BC4lean	Y	Baum–Connes conjecture foundations formalization
+yuanchenyang/lean_low_rank_univariate_sos	Y	Legat–Yuan–Parrilo rank-2 univariate SOS landscape result
+yuanchenyang/nonconvex_sos_landscape	Y	Benign nonconvex landscape theorem for rank-4 Burer–Monteiro SOS
+yuiseki/LeanGeodesy	N-nonmath	Applied geodesy and GIS mathematics from first principles.
+yuma-mizuno/lean-math-workshop	N-edu	Japanese Lean study-workshop materials.
+yuma-mizuno/markoff-modp	Y	Strong approximation for Markoff surface mod primes (BGS)
+yuma-mizuno/measure-theory	N-edu	Measure theory and integration textbook formalization.
+z-tech/z-lean	N-cs	Sumcheck protocol and BCGM25 MCA framework formalization.
+zblore/csd-lean4	N-crank	Private Constraint-Surface Dynamics speculative framework; unaccepted theory.
+zcash/ironwood	N-cs	Formal verification of Zcash shielded pool protocol
+zengjiajun0623/elytro-core	N-cs	Agent-native Ethereum smart account implementation
+zengxiaopeng-code/my_proofs	N-nonmath	Lean formalization of math part of an economics paper.
+zer0-star/lean-ac-library	N-cs	Lean port of AtCoder competitive programming algorithm library
+zhouxiangxin1998/GapEntropy	Y	Formalizes main results of Gap Entropy best-arm identification paper.
+zilberstein/convex-powerset	N-cs	Formalizes convex powerdomain semantics for probabilistic nondeterminism.
+zilberstein/domain-theory	N-cs	Domain theory for denotational semantics of programming languages
+zilberstein/pomsets-with-formulae	N-cs	Formalization of CONCUR 2025 pomsets-with-formulae paper.
+zio3do/project_orion	N-ai	AI-assisted mathematical formalization engine for Lean
+zkcrypto/cryptolib	N-cs	Cryptography library for Lean.
+zkpstandard/wg-plonkish	N-cs	Plonkish constraint-system standardization and reference implementation; cryptography, not math formalization
+zksecurity/bulletproofs-formal-verification	N-cs	Formal verification of Generalized Bulletproofs cryptography.
+zksecurity/eagen-divisor-formalization	Y	Formalizes divisor techniques from Eagen's ECIP research paper
+zksecurity/simple-rbr-fri	N-cs	Formalization of FRI round-by-round soundness paper
+zksecurity/sumcheck-formalization	N-cs	Sum-check protocol formalization; cryptography/CS
+znssong/Frucht	N-unverified	Empty README; goal not determinable.
+znssong/SetTheory	N-unverified	No README; goal undeterminable
+zouzias/Lean-Scan-Kronecker	N-unverified	Only Lean 4 project template; goal undetermined

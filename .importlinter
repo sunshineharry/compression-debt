@@ -11,46 +11,20 @@ forbidden_modules =
     ctd.measure
     ctd.fetch
 
-[importlinter:contract:branches]
-name = the shape and use branches of the analysis do not import each other
+[importlinter:contract:parts]
+name = the parts on what is called and on what is written do not import each other
 type = independence
 modules =
-    ctd.analysis.shape
-    ctd.analysis.use
+    ctd.analysis.called
+    ctd.analysis.written
 
 [importlinter:contract:analysis_layers]
-name = results -> branches -> comparison -> the paper's definitions -> tables
+name = entry -> called, written -> samples -> coordinates -> statistics and tables
 type = layers
 layers =
     ctd.analysis.__main__
     ctd.analysis.results
-    ctd.analysis.shape | ctd.analysis.use
-    ctd.analysis.comparison
-    ctd.analysis.library
-    ctd.analysis.bootstrap | ctd.analysis.summary | ctd.analysis.coordinates | ctd.analysis.development
-    ctd.tables | ctd.workdir | ctd.fields
-
-[importlinter:contract:pytorch_stages]
-name = measuring PyTorch code never imports the download
-type = forbidden
-source_modules =
-    ctd.measure.pytorch
-forbidden_modules =
-    ctd.fetch
-    ctd.analysis
-
-[importlinter:contract:pytorch_measure_layers]
-name = assemble -> lengths -> libraries -> declarations
-type = layers
-layers =
-    ctd.measure.pytorch.assemble
-    ctd.measure.pytorch.lengths
-    ctd.measure.pytorch.libraries
-    ctd.measure.pytorch.declarations
-
-[importlinter:contract:pytorch_fetch_layers]
-name = papers, libraries -> net
-type = layers
-layers =
-    ctd.fetch.pytorch.papers | ctd.fetch.pytorch.libraries
-    ctd.fetch.pytorch.net
+    ctd.analysis.called | ctd.analysis.written
+    ctd.analysis.samples
+    ctd.analysis.coordinates
+    ctd.statistics | ctd.tables | ctd.workdir | ctd.fields

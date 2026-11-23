@@ -1,10 +1,10 @@
 """Export of every constant of a compiled Lean environment.
 
-Paper: Methods, "Lengths". The exporter (ShapeExport.lean) loads the modules, then writes one JSON line per constant:
-name, module, kernel kind, whether the elaborator generated it, the constants used in its type and value, and the
-size of both expressions. It is compiled once per Lean toolchain into a native program (interpreting it is far
-too slow for hundreds of thousands of constants) and run with the library path of the project.
-``importModules`` takes a list in toolchains before 2024; ``ShapeExportList.lean`` is the variant for them.
+Paper: Methods, "Written and unfolded lengths". The exporter (ShapeExport.lean) loads the modules, then writes one JSON
+line per constant: name, module, kernel kind, whether the elaborator generated it, the constants used in its type and
+value, and the size of both expressions. It is compiled once per Lean toolchain into a native program (interpreting it
+is far too slow for hundreds of thousands of constants) and run with the library path of the project. ``importModules``
+takes a list in toolchains before 2024; ``ShapeExportList.lean`` is the variant for them.
 """
 
 from __future__ import annotations

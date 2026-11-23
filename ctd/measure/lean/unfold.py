@@ -1,7 +1,7 @@
 """Unfolded lengths: sums over dependency cones.
 
-Paper: Methods, "Lengths". The unfolded length of a statement or proof is its token count plus the token count of
-every declaration in its dependency cone, each counted once, down to Lean's core library.
+Paper: Methods, "Written and unfolded lengths". The unfolded length of a statement or proof is its token count plus the
+token count of every declaration in its dependency cone, each counted once, down to Lean's core library.
 """
 
 import numpy as np

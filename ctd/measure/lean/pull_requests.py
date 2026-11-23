@@ -1,7 +1,7 @@
 """Mathlib pull requests, and the Mathlib declarations with their introducing commits.
 
-Paper: Methods, "Data" (AI-assisted theorems carry the label LLM-generated on their pull request), "Callers" and
-Supplementary Section "Review capacity".
+Paper: Methods, "Samples of AI and human main theorems" (AI-assisted theorems carry the label LLM-generated on their
+pull request), "Callers" and Supplementary Appendix I (review capacity).
 """
 
 from __future__ import annotations
@@ -9,8 +9,6 @@ from __future__ import annotations
 import json
 import logging
 import re
-import tomllib
-from pathlib import Path
 
 import pandas as pd
 
@@ -20,7 +18,6 @@ from ctd.workdir import Workdir
 
 logger = logging.getLogger(__name__)
 
-AI_LABEL = "LLM-generated"
 BOTS = {
     "mathlib-bors",
     "leanprover-community-mathlib4-bot",
@@ -31,53 +28,31 @@ BOTS = {
 }
 
 
-def read_records(downloads: Path) -> pd.DataFrame:
-    """Pull request records as downloaded (GitHub GraphQL nodes)."""
-    nodes = json.loads((downloads / "lean" / "mathlib" / "pull_requests.json").read_text())
-    return pd.DataFrame(nodes)
+def pull_requests(work: Workdir) -> pd.DataFrame:
+    """One row per pull request as it stood at the retrieval, read from the frozen record (mathlib_pull_requests.tsv).
 
-
-def pull_requests(records: pd.DataFrame) -> pd.DataFrame:
-    labels = records.labels.map(lambda x: {n["name"] for n in x["nodes"]})
-    author = records.author.map(lambda a: (a or {}).get("login", "ghost"))
-    merged = records.title.str.startswith("[Merged by Bors]") | records.mergedAt.notna()
-
-    def first_review(row) -> str | None:
-        times = [
-            r["submittedAt"]
-            for r in row.reviews["nodes"]
-            if r["author"] and r["author"]["login"] != row.author_login and r["submittedAt"]
-        ]
-        return min(times) if times else None
-
-    frame = records.assign(author_login=author)
-    reviewed = frame.apply(first_review, axis=1)
-    time = lambda s: pd.to_datetime(s, utc=True, errors="coerce")  # noqa: E731
-    closed = time(records.closedAt)
-    merged_at = time(records.mergedAt).fillna(closed.where(merged))
+    A pull request that bors merged is closed with the title "[Merged by Bors] ..." and merged at its closing time.
+    """
+    r = pd.read_csv(work.sources / "mathlib_pull_requests.tsv", sep="\t", dtype=str, keep_default_na=False)
+    time = lambda s: pd.to_datetime(s.replace("", None), utc=True)  # noqa: E731
+    closed = time(r.closed)
     return pd.DataFrame(
         {
-            "number": records.number,
-            "created": time(records.createdAt),
-            "merged": merged_at,
+            "number": r.number.astype("int64"),
+            "created": time(r.created),
+            "merged": time(r.merged).fillna(closed.where(r.bors_merged == "true")),
             "closed": closed,
-            "ai_label": labels.map(lambda s: AI_LABEL in s),
-            "bot": author.isin(BOTS) | author.str.endswith("[bot]"),
-            "first_review": time(reviewed),
+            "ai_label": r.ai_label == "true",
+            "bot": r.author.isin(BOTS) | r.author.str.endswith("[bot]"),
         }
     )
 
 
-def entries(work: Workdir, declarations: pd.DataFrame, prs: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """``mathlib_entries`` for the given Mathlib declarations and ``pull_request_results``."""
+def entries(work: Workdir, declarations: pd.DataFrame, prs: pd.DataFrame) -> pd.DataFrame:
+    """``mathlib_entries`` for the given Mathlib declarations."""
     repo = work.downloads / "lean" / "mathlib" / "mathlib4"
-    with open(work.records / "sources.toml", "rb") as handle:
-        sources = tomllib.load(handle)["mathlib"]
-    rev, measured = sources["history_commit"], sources["commit"]
-    moved = pd.read_csv(work.records / "moved_declarations.tsv", sep="\t", dtype=str, keep_default_na=False)
-    first = history.introductions(
-        repo, rev, moves=dict(zip(zip(moved.path, moved.name, strict=True), moved.moved_from, strict=True))
-    )
+    rev = measured = work.recorded()["mathlib"]["commit"]  # the history is read from the measured commit itself
+    first = history.introductions(repo, rev)
     log = history.commits(repo, rev)
     names = {}
     ids: dict[str, int] = {}
@@ -104,17 +79,13 @@ def entries(work: Workdir, declarations: pd.DataFrame, prs: pd.DataFrame) -> tup
             "ai_assisted": [r[1] in ai_prs for r in rec],
         }
     )
-    # Results per pull request come from the declarations present in Mathlib's monthly snapshots, which a single commit does
-    # not show (later-deleted declarations count); the counts are recorded as read there.
-    counted = pd.read_csv(work.records / "pull_request_results.tsv", sep="\t")
-    return out, counted
+    return out
 
 
 def write(work: Workdir) -> None:
-    prs = pull_requests(read_records(work.downloads))
+    prs = pull_requests(work)
     tables.write(tables.MATHLIB_PRS, prs, work.tables)
     declarations = tables.read(tables.DECLARATIONS, work.tables, filters=[("library", "==", "mathlib")])
-    e, per_pr = entries(work, declarations, prs)
+    e = entries(work, declarations, prs)
     tables.write(tables.MATHLIB_ENTRIES, e, work.tables)
-    tables.write(tables.PULL_REQUEST_RESULTS, per_pr, work.tables)
     logger.info("%d pull requests, %d entries", len(prs), len(e))

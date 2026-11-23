@@ -1,6 +1,6 @@
 """Field groups.
 
-Paper: Methods, "Shape displacement" (strata by field group) and "Callers"
+Paper: Methods, "Displacement between AI and human main theorems" (bins by field group) and "Calls by each group of authors"
 (strata by field group and quarter of entry).
 
 Results are compared within four field groups. Each sample reaches a group from
@@ -17,7 +17,6 @@ ALGEBRA = "Algebra and number theory"
 COMBINATORICS = "Combinatorics and geometry"
 LOGIC = "Logic and computability"
 OTHER = "Other"
-GROUPS = (ANALYSIS, ALGEBRA, COMBINATORICS, LOGIC)
 # Fixed numbering of the fields (Algebra, Other, Analysis, Combinatorics, Logic). The random streams of the null models
 # visit fields and blocks in this order, so the numbers of a null model depend on it.
 FIELD_ORDER = (ALGEBRA, OTHER, ANALYSIS, COMBINATORICS, LOGIC)

@@ -1,7 +1,8 @@
 # Field of each human-led project
 
 **What it decides.** The MSC 2020 top-level class of each human-led project's main result. The class is mapped to one
-of four field groups; the field groups define the strata of the shape comparison (Methods, Shape displacement).
+of four field groups; the field groups define the bins of the comparison of main theorems (Methods, "Displacement between AI and human
+main theorems").
 The final class and field group of every project, after hand checking, are in `result.tsv` next to this file.
 
 **Model.** DeepSeek V4.1 Flash (API model id `deepseek-flash`, `https://api.deepseek.com`), thinking level `high`.

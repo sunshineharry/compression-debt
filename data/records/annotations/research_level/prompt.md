@@ -1,10 +1,16 @@
 # Research-level screening of Lean repositories
 
 **What it decides.** Whether a GitHub repository that is a Lean 4 project built on Mathlib aims to formalize a result
-from the mathematical research literature (Methods, Data; Table 1, row "Research level, first pass by language model").
-The final label of every repository that is a Lean 4 project built on Mathlib, after hand checking, is in `result.tsv`
-next to this file (an empty label: the model returned none); the step at which each repository leaves the census is in
-`data/records/census.tsv`.
+from the mathematical research literature (Methods, "Samples of AI and human main theorems"; Supplementary Table S6, row
+"Research level, first pass by language model"). The final label of every repository of the second round that is a Lean 4
+project built on Mathlib, after hand checking, is in `result.tsv` next to this file (an empty label: the model returned
+none); the step at which each repository leaves the census is in `data/records/census.tsv`.
+
+`first_round.tsv` holds the model's own labels, as returned, on the 1,524 repositories that were read by hand in the
+first round (their hand labels are the `first_round_label` column of `census.tsv`). A repository goes on to be read by hand
+when the model labels it research level or uncertain (`Y`, `?Y`, `?N`), a library aimed at a research goal (`N-infra`) or a
+repository whose README is only a template (`N-unverified`); the share of the first round's research-level repositories that
+this rule sends on is the recall reported in Methods.
 
 **Model.** DeepSeek V4.1 Flash (API model id `deepseek-flash`, `https://api.deepseek.com`), thinking level `high`.
 

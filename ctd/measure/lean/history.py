@@ -1,6 +1,6 @@
 """Mathlib's git history: the commit that introduced each declaration, its time, pull request and authors.
 
-Paper: Methods, "Callers" (calls by other Mathlib authors, AI-assisted commits) and "Shape and use" (entry date).
+Paper: Methods, "Calls by each group of authors" (calls by other Mathlib contributors, AI-assisted commits, entry dates).
 Declarations are matched to commits by file path and short name. A declaration that one commit removes and adds again
 under the same short name was moved and keeps its original date; a file rename carries its declarations along.
 """
@@ -28,18 +28,12 @@ COMMIT_TYPE = re.compile(r"^(?:\[Merged by Bors\] - )?(\w+)")
 CO_AUTHOR = re.compile(r"^Co-authored-by:\s*(.+?)\s*<([^>]*)>", re.I | re.M)
 
 
-def introductions(
-    repo: Path,
-    rev: str,
-    moves: dict[tuple[str, str], str] | None = None,
-    oracle: dict | None = None,
-    chosen: dict | None = None,
-) -> dict[tuple[str, str], tuple[int, int | None, str, str]]:
+def introductions(repo: Path, rev: str) -> dict[tuple[str, str], tuple[int, int | None, str, str]]:
     """(file path, short name) -> (commit time, pull request, 10-character hash, commit type) of the first commit.
 
-    When a commit removes and adds a short name that exists in several files, the declaration inherits the date of one
-    of them. ``moves`` records which one the paper's reading chose where it is not the file with the smallest path;
-    ``oracle`` (a previous reading) is used only to produce that record, which ``chosen`` collects.
+    A declaration that a commit adds to one file under a short name that the same commit removes from another file was
+    moved: it keeps the introduction it had in the file it was removed from. When the commit removes that short name from
+    several files, it keeps the earliest of their introductions (then the smallest path).
     """
     git = ["git", "-c", "safe.directory=*", "-C", str(repo)]
     log = subprocess.Popen(
@@ -62,10 +56,10 @@ def introductions(
         bufsize=1 << 20,
     )
     first: dict = {}
-    paths_of = collections.defaultdict(set)
-    current = path = renamed_from = None
+    current = path = old_path = renamed_from = None
+    header = False  # inside a file's diff header, where the "--- a/" and "+++ b/" lines name its old and new path
     added: list = []
-    removed: set = set()
+    removed: dict[str, set[str]] = collections.defaultdict(set)  # short name -> files of this commit that remove it
     count = moved = 0
 
     def flush() -> None:
@@ -73,22 +67,13 @@ def introductions(
         for p, s in added:
             if (p, s) in first:
                 continue
-            if s in removed:
-                source = [q for q in paths_of[s] if (q, s) in first]
-                if source:
-                    default = min(source)
-                    if oracle is not None:
-                        pick = next((q for q in sorted(source) if first[(q, s)] == oracle.get((p, s))), default)
-                    else:
-                        pick = (moves or {}).get((p, s), default)
-                    if chosen is not None and pick != default:
-                        chosen[(p, s)] = pick
-                    first[(p, s)] = first[(pick, s)]
-                    paths_of[s].add(p)
-                    moved += 1
-                    continue
+            source = [q for q in removed.get(s, ()) if (q, s) in first]
+            if source:
+                pick = min(source, key=lambda q: (first[(q, s)][0], q))
+                first[(p, s)] = first[(pick, s)]
+                moved += 1
+                continue
             first[(p, s)] = current
-            paths_of[s].add(p)
 
     assert log.stdout is not None
     for line in log.stdout:
@@ -99,7 +84,7 @@ def introductions(
             subject = subject[0] if subject else ""
             pr, kind = PULL_REQUEST.search(subject), COMMIT_TYPE.match(subject)
             current = (int(ts), int(pr.group(1)) if pr else None, sha[:10], kind.group(1).lower() if kind else "")
-            added, removed = [], set()
+            added, removed = [], collections.defaultdict(set)
             count += 1
             if count % 5000 == 0:
                 logger.info("%d commits, %d declarations, %d moved", count, len(first), moved)
@@ -110,20 +95,22 @@ def introductions(
                 to = line[10:].strip()
                 for p, s in [k for k in list(first) if k[0] == renamed_from]:
                     first.setdefault((to, s), first[(p, s)])
-                    paths_of[s].add(to)
             renamed_from = None
-        elif line.startswith("+++ "):
+        elif line.startswith("diff --git "):
+            header = True
+        elif header and line.startswith("--- "):
+            old_path = line[6:].strip() if line.startswith("--- a/") else None
+        elif header and line.startswith("+++ "):
             path = line[6:].strip() if line.startswith("+++ b/") else None
-        elif line.startswith("--- "):
-            continue
+            header = False
         elif path and line.startswith("+"):
             m = ADDED.match(line)
             if m:
                 added.append((path, m.group(2).split(".")[-1]))
-        elif line.startswith("-"):
+        elif old_path and line.startswith("-"):
             m = REMOVED.match(line)
             if m:
-                removed.add(m.group(2).split(".")[-1])
+                removed[m.group(2).split(".")[-1]].add(old_path)
     if current:
         flush()
     logger.info("history: %d commits, %d declarations, %d moved", count, len(first), moved)
@@ -142,7 +129,7 @@ def _log(repo: Path, arguments: list[str], paths: tuple[str, ...] = ()) -> pd.Da
     ).stdout
     rows = []
     for block in out.split("@@@COMMIT\n")[1:]:
-        head, _, body = block.partition("\n@@@BODYEND")
+        head = block.partition("\n@@@BODYEND")[0]
         sha, ts, author, *message = head.split("\n")
         text = "\n".join(message)
         co = [f"{n} <{e}>" for n, e in CO_AUTHOR.findall(text)]

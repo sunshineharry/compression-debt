@@ -1,39 +1,28 @@
-"""Download the Lean originals named in data/records/sources.toml and census.tsv.
+"""Download the Lean originals named in data/records/sources/sources.toml and census.tsv.
 
-Paper: Methods, "Data". Mathlib is cloned with its whole history (the introducing commit and the authors of every
-declaration are read from it) and its official build cache is fetched; the OpenAI release and each census project are
-checked out at the recorded commit; Mathlib's pull requests are those numbered in mathlib_pull_requests.tsv, read from the GitHub
-API (token in ``GITHUB_TOKEN``).
-A download that fails is logged and skipped.
+Paper: Methods, "Samples of AI and human main theorems". Mathlib is cloned with its whole history (the introducing
+commit and the authors of every declaration are read from it) and its official build cache is fetched; the OpenAI
+release is cloned with its history up to its latest recorded commit; each measured census project is checked out at the
+recorded commit. Mathlib's pull requests are not downloaded: the record mathlib_pull_requests.tsv holds them as they
+stood on the day of retrieval. A download that fails is logged and skipped.
 """
 
 from __future__ import annotations
 
-import json
 import logging
 import os
 import shutil
 import subprocess
-import tomllib
 import urllib.request
 from pathlib import Path
 
 import pandas as pd
-import requests
 
 from ctd.workdir import Workdir
 
 logger = logging.getLogger(__name__)
 
 GIT = ["git", "-c", "safe.directory=*"]
-GRAPHQL = "https://api.github.com/graphql"
-BATCH = 40  # pull requests asked for in one request
-FIELDS = """number title createdAt closedAt mergedAt state isDraft additions deletions changedFiles author{login}
- labels(first:20){nodes{name}} reviews(first:30){nodes{author{login} state submittedAt}}"""
-
-
-def sources(work: Workdir) -> dict:
-    return tomllib.loads((work.records / "sources.toml").read_text())
 
 
 def checkout(url: str, commit: str, target: Path, work_tree: bool = True) -> bool:
@@ -59,16 +48,41 @@ def checkout(url: str, commit: str, target: Path, work_tree: bool = True) -> boo
 RELEASE = "https://github.com/leanprover/{repository}/releases/download/{tag}/lean-{version}-linux.tar.zst"
 
 
-def toolchains(work: Workdir, only: list[str] | None = None) -> None:
-    """Every toolchain of lean_toolchains.tsv (with ``only``, those the given census projects pin), downloaded from its release
-    and checked against the recorded lean4 commit."""
-    rows = pd.read_csv(work.records / "lean_toolchains.tsv", sep="\t", dtype=str)
+def project_toolchains(work: Workdir, only: list[str]) -> set[str]:
+    """The toolchains the given census projects pin at their measured commits (read from their downloaded checkouts)."""
+    census = work.measured_projects()
+    census = census[census.repo.isin(only)]
+    pinned = set()
+    for repo, commit, directory in zip(census.repo, census["commit"], census.project_directory, strict=True):
+        file = (Path(directory) / "lean-toolchain").as_posix().removeprefix("./")
+        done = subprocess.run(
+            [*GIT, "-C", str(work.downloads / "lean" / "projects" / repo.replace("/", "__")), "show", f"{commit}:{file}"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if done.returncode:
+            logger.error("%s: no lean-toolchain at %s (download the project first)", repo, commit[:12])
+            continue
+        pinned.add(done.stdout.strip())
+    return pinned
+
+
+def toolchains(work: Workdir, only: list[str] | None = None, pinned: list[str] | None = None) -> None:
+    """Every toolchain of lean_toolchains.tsv, downloaded from its release and checked against the recorded lean4 commit.
+
+    With ``only``, the toolchains the given census projects pin; with ``pinned``, the given toolchains.
+    """
+    rows = pd.read_csv(work.sources / "lean_toolchains.tsv", sep="\t", dtype=str)
+    if pinned:
+        rows = rows[rows.toolchain.isin(pinned)]
     if only:
-        census = pd.read_csv(work.records / "census.tsv", sep="\t", dtype=str, keep_default_na=False)
-        rows = rows[rows.toolchain.isin(set(census.lean_toolchain[census.repo.isin(only)]))]
+        rows = rows[rows.toolchain.isin(project_toolchains(work, only))]
     base = work.downloads / "lean" / "toolchains"
     base.mkdir(parents=True, exist_ok=True)
-    for repository, tag, commit in zip(rows.repository, rows.tag, rows.commit, strict=True):
+    for toolchain, commit in zip(rows.toolchain, rows.commit, strict=True):
+        tag = toolchain.split(":", 1)[1]  # leanprover/lean4:<tag>; nightlies are released from lean4-nightly
+        repository = "lean4-nightly" if tag.startswith("nightly-") else "lean4"
         target = base / tag
         if (target / "bin" / "lean").exists():
             continue
@@ -78,7 +92,7 @@ def toolchains(work: Workdir, only: list[str] | None = None) -> None:
         partial.mkdir()
         try:
             archive = partial / "lean.tar.zst"
-            urllib.request.urlretrieve(RELEASE.format(repository=repository.rsplit("/", 1)[1], tag=tag, version=version), archive)
+            urllib.request.urlretrieve(RELEASE.format(repository=repository, tag=tag, version=version), archive)
             subprocess.run(["tar", "--zstd", "-xf", str(archive), "-C", str(partial)], check=True)
             archive.unlink()
             (partial / f"lean-{version}-linux").rename(target)
@@ -96,7 +110,7 @@ def toolchains(work: Workdir, only: list[str] | None = None) -> None:
 
 
 def mathlib(work: Workdir) -> None:
-    s = sources(work)["mathlib"]
+    s = work.recorded()["mathlib"]
     base = work.downloads / "lean" / "mathlib"
     base.mkdir(parents=True, exist_ok=True)
     target = base / "mathlib4"
@@ -116,47 +130,21 @@ def mathlib(work: Workdir) -> None:
 
 
 def openai(work: Workdir) -> None:
-    s = sources(work)["openai"]
+    s = work.recorded()["openai"]
     base = work.downloads / "lean" / "openai"
     base.mkdir(parents=True, exist_ok=True)
-    checkout(s["repository"] + ".git", s["commit"], base / "math", work_tree=False)
+    if checkout(s["repository"] + ".git", s["commit"], base / "math", work_tree=False):
+        have = subprocess.run([*GIT, "-C", str(base / "math"), "cat-file", "-e", s["latest"] + "^{commit}"], check=False)
+        if have.returncode:
+            subprocess.run([*GIT, "-C", str(base / "math"), "fetch", "-q", "origin", s["latest"]], check=True)
 
 
 def projects(work: Workdir, only: list[str] | None = None) -> None:
-    census = pd.read_csv(work.records / "census.tsv", sep="\t", dtype=str, keep_default_na=False)
-    census = census[census["commit"] != ""]
+    """The measured census projects (those with a proved main theorem), each at its recorded commit."""
+    census = work.measured_projects()
     if only:
         census = census[census.repo.isin(only)]
     base = work.downloads / "lean" / "projects"
     base.mkdir(parents=True, exist_ok=True)
     for repo, commit in zip(census.repo, census["commit"], strict=True):
         checkout(f"https://github.com/{repo}.git", commit, base / repo.replace("/", "__"))
-
-
-def pull_requests(work: Workdir) -> None:
-    """The pull requests listed in data/records/mathlib_pull_requests.tsv, read from the GitHub API by number."""
-    token = os.environ.get("GITHUB_TOKEN")
-    if not token:
-        logger.error("GITHUB_TOKEN is not set; pull requests not downloaded")
-        return
-    repository = sources(work)["mathlib_pull_requests"]["repository"]
-    owner, name = repository.split("/")
-    numbers = pd.read_csv(work.records / "mathlib_pull_requests.tsv", sep="\t").number.tolist()
-    found: list[dict] = []
-    for start in range(0, len(numbers), BATCH):
-        chunk = numbers[start : start + BATCH]
-        body = "".join(f"p{n}:pullRequest(number:{n}){{...F}}" for n in chunk)
-        query = f'fragment F on PullRequest{{{FIELDS}}} query{{repository(owner:"{owner}",name:"{name}"){{{body}}}}}'
-        try:
-            reply = requests.post(
-                GRAPHQL, json={"query": query}, headers={"Authorization": f"Bearer {token}"}, timeout=180
-            ).json()
-            if "errors" in reply and "data" not in reply:
-                raise RuntimeError(reply["errors"])
-            found += [node for node in reply["data"]["repository"].values() if node]
-        except (requests.RequestException, RuntimeError, KeyError, ValueError) as error:
-            logger.error("pull requests %d to %d not downloaded: %s", chunk[0], chunk[-1], error)
-    target = work.downloads / "lean" / "mathlib" / "pull_requests.json"
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(json.dumps(found))
-    logger.info("%d of %d pull requests", len(found), len(numbers))

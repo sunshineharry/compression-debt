@@ -1,0 +1,45 @@
+# Where each downloaded original comes from and the version it is pinned to. Nothing is mirrored in this repository.
+# The Lean toolchains are pinned in lean_toolchains.tsv, the census projects in census.tsv, and the pull requests in
+# mathlib_pull_requests.tsv.
+
+[mathlib]
+repository = "https://github.com/leanprover-community/mathlib4"
+commit = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[openai]
+repository = "https://github.com/openai/math"
+commit = "1581d4cbdd69a0faf34b2089614fe2a814316a6a"
+latest = "4eaee87548250b2682affda7d05d947c05554bae"  # the latest commit at the time of analysis (29 October 2026)
+
+[mathlib_pull_requests]  # of the Mathlib repository above
+retrieved = "2026-11-01"  # mathlib_pull_requests.tsv freezes each pull request as GitHub reported it then
+ai_label = "LLM-generated"  # the label that the column ai_label records
+
+[census]
+date = "2026-10-27"
+# The first six of the seven public lists of the first round; the seventh is the GitHub search below.
+public_lists = [
+  "https://github.com/leanprover/reservoir-index",
+  "https://github.com/PatrickMassot/leanblueprint",
+  "https://github.com/leanprover-community/mathlib4/blob/master/scripts/downstream_repos.yml",
+  "https://github.com/leanprover-community/leanprover-community.github.io/blob/lean4/data/formalizations.yaml",
+  "https://github.com/leanprover-community/mathlib4/blob/master/docs/100.yaml and docs/1000.yaml (entries that point to external repositories)",
+  "https://lean-lang.org/use-cases/",
+]
+# Seventh public list: GitHub repository search (unauthenticated REST API, forks excluded by default).
+public_list_searches = [
+  "blueprint in:readme language:Lean",
+  "topic:lean-blueprint",
+  "leanblueprint",
+  "blueprint in:name,description language:Lean",
+  "blueprint in:readme mathlib",
+  "language:Lean stars:>=10",
+  "formalization in:readme language:Lean stars:>=3",
+  "formalisation in:readme language:Lean stars:>=3",
+]
+# Second round, over all of GitHub: every query is split by creation date until each part returns in full.
+searches_over_github = [
+  "language:Lean",
+  "blueprint mathlib in:readme -language:Lean",
+  "mathlib in:readme,description,name,topics -language:Lean",
+]

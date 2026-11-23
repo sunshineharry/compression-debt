@@ -1,8 +1,8 @@
 """Lean source text: comments, tokens, and the split of a declaration into statement and proof.
 
-Paper: Methods, "Lengths". Source is cut into tokens by Lean's lexical rules and every name counts as one token;
-comments do not count. The statement of a declaration is the text after its name up to the first top-level ``:=``,
-``where`` or pattern-matching ``|``; the proof is the rest of the declaration.
+Paper: Methods, "Written and unfolded lengths". Source is cut into tokens by Lean's lexical rules and every name counts
+as one token; comments do not count. The statement of a declaration is the text after its name up to the first top-level
+``:=``, ``where`` or pattern-matching ``|``; the proof is the rest of the declaration.
 """
 
 import re

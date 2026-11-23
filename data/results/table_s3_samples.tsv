@@ -1,0 +1,6 @@
+sample	projects	results	fields	S_w	P_w	D	T	delta	delta_q1	delta_q3
+OpenAI release		192	4	31	144708	8.60	2.06	6.59	4.46	8.82
+Human, primary sample	51	112	4	30	8748	5.24	2.80	2.95	0.01	4.56
+Human, extended sample	55	132	4	30	8748	5.24	2.80	2.74	0.01	4.56
+Human, full sample	110	321	4	38	8870	5.24	3.41	2.07	-0.76	4.46
+Mathlib theorems		156126	5	25	46	0.61	4.91	-4.73	-6.34	-2.34

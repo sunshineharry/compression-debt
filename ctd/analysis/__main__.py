@@ -4,8 +4,8 @@ import argparse
 import logging
 from pathlib import Path
 
+from ctd import statistics
 from ctd.analysis import results
-from ctd.analysis.use import null_order
 from ctd.workdir import REPOSITORY_DATA, Workdir
 
 if __name__ == "__main__":
@@ -14,7 +14,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--graphs",
         type=int,
-        default=null_order.GRAPHS,
+        default=statistics.GRAPHS,
         help="random graphs per null model (default: the paper's 1,000; 0 skips the null models)",
     )
     args = parser.parse_args()

@@ -4,11 +4,9 @@ __pycache__/
 *.pyc
 .lake/
 
-# data/downloads, data/tables and data/results are rebuilt by the code; only the folders are tracked
+# data/downloads and data/tables are rebuilt by the code; only the folders are tracked (data/results is our run, tracked)
 data/downloads/**
 !data/downloads/**/
 !data/downloads/**/.gitkeep
 data/tables/**
 !data/tables/.gitkeep
-data/results/**
-!data/results/.gitkeep

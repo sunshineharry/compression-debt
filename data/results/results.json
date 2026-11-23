@@ -1,0 +1,1232 @@
+{
+ "samples": {
+  "census": {
+   "first_round_projects": 79,
+   "first_pass_recall_percent": 95.6,
+   "repositories_with_ai_commit": 1659,
+   "earliest_ai_commit_month": "2025-07",
+   "earliest_ai_commit_false_positives": 1,
+   "created_before_cutoff": 130,
+   "later_with_professional_lead": 21
+  }
+ },
+ "coordinates": {
+  "circulant_hadamard": {
+   "S_w": 23,
+   "P_w": 61087,
+   "delta": 5.28,
+   "P_w_times_mean_value_theorem": 231
+  },
+  "fermat_last_theorem": {
+   "S_w": 3,
+   "P_w_exponent_3": 1506,
+   "P_w_exponent_0": 11,
+   "D_exponent_3": 6.2,
+   "D_exponent_0": 1.3,
+   "D_difference": 4.9
+  },
+  "correlations": {
+   "all": {
+    "CT": 0.55,
+    "CD": 0.19,
+    "TD": 0.08
+   },
+   "within_bins": {
+    "CT": 0.43,
+    "CD": 0.17,
+    "TD": 0.06
+   }
+  }
+ },
+ "called": {
+  "entered_by": "2024-08-25",
+  "odds_lower_per_doubling_percent": {
+   "other": 7,
+   "openai": 6,
+   "projects": 12
+  },
+  "ratio_of_odds_ratios": {
+   "openai/other": {
+    "value": 1.01,
+    "ci": [
+     0.97,
+     1.04
+    ]
+   },
+   "projects/other": {
+    "value": 0.94,
+    "ci": [
+     0.89,
+     0.98
+    ]
+   },
+   "projects/openai": {
+    "value": 0.93,
+    "ci": [
+     0.89,
+     0.98
+    ]
+   }
+  },
+  "percentile_of_debt": {
+   "other": {
+    "called": {
+     "value": 45.5,
+     "ci": [
+      43.1,
+      47.8
+     ]
+    },
+    "not_called": {
+     "value": 51.7,
+     "ci": [
+      49.9,
+      53.5
+     ]
+    }
+   },
+   "openai": {
+    "called": {
+     "value": 44.6,
+     "ci": [
+      40.9,
+      48.2
+     ]
+    },
+    "not_called": {
+     "value": 50.7,
+     "ci": [
+      49.0,
+      52.4
+     ]
+    }
+   },
+   "projects": {
+    "called": {
+     "value": 39.1,
+     "ci": [
+      34.8,
+      43.9
+     ]
+    },
+    "not_called": {
+     "value": 50.5,
+     "ci": [
+      48.9,
+      52.2
+     ]
+    }
+   }
+  },
+  "share_called_by_debt_bin": {
+   "other": [
+    {
+     "value": 1.21,
+     "ci": [
+      1.15,
+      1.27
+     ]
+    },
+    {
+     "value": 1.0,
+     "ci": [
+      0.94,
+      1.05
+     ]
+    },
+    {
+     "value": 0.94,
+     "ci": [
+      0.9,
+      1.0
+     ]
+    },
+    {
+     "value": 0.96,
+     "ci": [
+      0.9,
+      1.02
+     ]
+    },
+    {
+     "value": 0.8,
+     "ci": [
+      0.73,
+      0.89
+     ]
+    }
+   ],
+   "openai": [
+    {
+     "value": 1.27,
+     "ci": [
+      1.16,
+      1.36
+     ]
+    },
+    {
+     "value": 0.98,
+     "ci": [
+      0.9,
+      1.06
+     ]
+    },
+    {
+     "value": 0.92,
+     "ci": [
+      0.85,
+      1.01
+     ]
+    },
+    {
+     "value": 0.93,
+     "ci": [
+      0.82,
+      1.02
+     ]
+    },
+    {
+     "value": 0.69,
+     "ci": [
+      0.59,
+      0.82
+     ]
+    }
+   ],
+   "projects": [
+    {
+     "value": 1.5,
+     "ci": [
+      1.27,
+      1.68
+     ]
+    },
+    {
+     "value": 1.07,
+     "ci": [
+      0.93,
+      1.2
+     ]
+    },
+    {
+     "value": 0.89,
+     "ci": [
+      0.76,
+      1.03
+     ]
+    },
+    {
+     "value": 0.75,
+     "ci": [
+      0.62,
+      0.9
+     ]
+    },
+    {
+     "value": 0.69,
+     "ci": [
+      0.54,
+      0.89
+     ]
+    }
+   ]
+  },
+  "slope_by_unfolded_proof_bin": {
+   "other": [
+    {
+     "value": 0.086,
+     "ci": [
+      0.035,
+      0.128
+     ]
+    },
+    {
+     "value": -0.105,
+     "ci": [
+      -0.138,
+      -0.074
+     ]
+    },
+    {
+     "value": -0.068,
+     "ci": [
+      -0.103,
+      -0.038
+     ]
+    },
+    {
+     "value": -0.049,
+     "ci": [
+      -0.082,
+      -0.02
+     ]
+    },
+    {
+     "value": -0.07,
+     "ci": [
+      -0.113,
+      -0.028
+     ]
+    }
+   ],
+   "openai": [
+    {
+     "value": 0.01,
+     "ci": [
+      -0.059,
+      0.073
+     ]
+    },
+    {
+     "value": -0.087,
+     "ci": [
+      -0.146,
+      -0.04
+     ]
+    },
+    {
+     "value": -0.049,
+     "ci": [
+      -0.093,
+      -0.008
+     ]
+    },
+    {
+     "value": -0.042,
+     "ci": [
+      -0.093,
+      0.006
+     ]
+    },
+    {
+     "value": -0.053,
+     "ci": [
+      -0.1,
+      -0.008
+     ]
+    }
+   ],
+   "projects": [
+    {
+     "value": 0.023,
+     "ci": [
+      -0.07,
+      0.113
+     ]
+    },
+    {
+     "value": -0.145,
+     "ci": [
+      -0.249,
+      -0.069
+     ]
+    },
+    {
+     "value": -0.168,
+     "ci": [
+      -0.238,
+      -0.103
+     ]
+    },
+    {
+     "value": -0.075,
+     "ci": [
+      -0.142,
+      -0.016
+     ]
+    },
+    {
+     "value": -0.083,
+     "ci": [
+      -0.143,
+      -0.025
+     ]
+    }
+   ]
+  },
+  "slopes_above_shortest_fifth": {
+   "slopes": 12,
+   "negative": 12,
+   "interval_below_zero": 11
+  },
+  "role_shares_percent": {
+   "simp": 27,
+   "lemma": 50,
+   "instance": 5,
+   "identity_name": 21,
+   "unchanged": 35
+  },
+  "strongly_connected_components": {
+   "components": 190,
+   "declarations": 634,
+   "share_percent": 0.18
+  },
+  "debt_of_theorems_called": {
+   "openai": {
+    "value": -4.51,
+    "ci": [
+     -4.55,
+     -4.45
+    ]
+   },
+   "human": {
+    "value": -4.06,
+    "ci": [
+     -4.48,
+     -3.95
+    ]
+   },
+   "difference": {
+    "value": -0.45,
+    "ci": [
+     -0.58,
+     -0.07
+    ]
+   },
+   "mathlib_median": -4.73,
+   "openai_at_equal_size": {
+    "value": -4.51,
+    "range": [
+     -4.67,
+     -4.36
+    ]
+   },
+   "residual": {
+    "openai": {
+     "value": -0.08,
+     "ci": [
+      -0.14,
+      -0.05
+     ]
+    },
+    "human": {
+     "value": -0.27,
+     "ci": [
+      -0.55,
+      -0.04
+     ]
+    },
+    "difference": {
+     "value": 0.19,
+     "ci": [
+      -0.06,
+      0.45
+     ]
+    }
+   },
+   "units": {
+    "openai": 192,
+    "human": 50
+   }
+  },
+  "overlap_percent": {
+   "observed": {
+    "value": 36.0,
+    "range": [
+     34.2,
+     38.4
+    ]
+   },
+   "independent": 8.3,
+   "one_project_share_by_calling_files": [
+    {
+     "files": [
+      2,
+      3
+     ],
+     "share": 76
+    },
+    {
+     "files": [
+      4,
+      8
+     ],
+     "share": 65
+    },
+    {
+     "files": [
+      9,
+      null
+     ],
+     "share": 40
+    }
+   ],
+   "curveball": {
+    "value": 71.5,
+    "range": [
+     67.5,
+     74.7
+    ]
+   },
+   "erdos_renyi": {
+    "value": 50.0,
+    "range": [
+     41.0,
+     58.2
+    ]
+   }
+  },
+  "calls_to_top_one_percent_percent": {
+   "openai": {
+    "value": 78.9,
+    "range": [
+     74.9,
+     82.0
+    ]
+   },
+   "human": 60.9,
+   "mathlib_contributors": 41.7
+  },
+  "null_model_of_calls": {
+   "graphs": 1000,
+   "odds_ratio_mean": {
+    "other": 1.03,
+    "openai": 1.0,
+    "projects": 1.0
+   },
+   "odds_ratio_range": {
+    "other": [
+     1.01,
+     1.04
+    ],
+    "openai": [
+     0.97,
+     1.03
+    ],
+    "projects": [
+     0.98,
+     1.02
+    ]
+   },
+   "p": {
+    "order/adjusted": {
+     "other": 0.001,
+     "openai": 0.001,
+     "projects": 0.001
+    },
+    "order/unadjusted": {
+     "other": 0.001,
+     "openai": 0.001,
+     "projects": 0.001
+    },
+    "date/adjusted": {
+     "other": 0.001,
+     "openai": 0.001,
+     "projects": 0.001
+    },
+    "date/unadjusted": {
+     "other": 0.001,
+     "openai": 0.001,
+     "projects": 0.001
+    }
+   }
+  }
+ },
+ "written": {
+  "displacement": {
+   "D": {
+    "value": 3.11,
+    "ci": [
+     2.15,
+     3.99
+    ]
+   },
+   "T": {
+    "value": -1.11,
+    "ci": [
+     -1.8,
+     -0.5
+    ]
+   }
+  },
+  "written_proof_ratio": {
+   "same_field_and_third": {
+    "value": 22.5,
+    "ci": [
+     8.6,
+     54.1
+    ]
+   },
+   "short_statements_removed": {
+    "value": 11.3,
+    "ci": [
+     5.4,
+     27.6
+    ]
+   }
+  },
+  "displacement_D_short_statements_removed": {
+   "value": 2.43,
+   "ci": [
+    1.68,
+    3.32
+   ]
+  },
+  "statements_of_five_tokens_or_fewer_percent": {
+   "A": 33,
+   "B": 11
+  },
+  "matching_ratio": {
+   "value": 4.8,
+   "ci": [
+    2.4,
+    11.5
+   ],
+   "matched": 191
+  },
+  "bare_proof_median": {
+   "openai": 35,
+   "human": 86
+  },
+  "supporting_lemmas_median": {
+   "openai": 144690,
+   "human": 7558
+  },
+  "supporting_lemmas_ratio": 19,
+  "supporting_declarations_median": 965,
+  "single_main_theorem_longer_than_median_project_percent": 93,
+  "theorem_proof_median": {
+   "openai": 33,
+   "human": 25,
+   "mathlib": 9
+  },
+  "helper_share_percent": {
+   "openai": 42,
+   "human": 36,
+   "mathlib": 19
+  },
+  "mathlib_theorems_reaching_median_debt": {
+   "A": 0,
+   "B": 182
+  },
+  "written_proof_median_by_third": {
+   "cuts": [
+    16.0,
+    58.0
+   ],
+   "mathlib": [
+    23,
+    49,
+    162
+   ],
+   "B": [
+    2649,
+    7134,
+    12687
+   ],
+   "A": [
+    148955,
+    185260,
+    96683
+   ]
+  },
+  "crouzeix": {
+   "OAI.CompleteCrouzeix.main": 134940,
+   "OAI.DirectCrouzeix.complete_crouzeix": 66716,
+   "OAI.StructuralCrouzeixReference.challenge": 120716
+  },
+  "supporting_declarations": {
+   "declarations": 366552,
+   "support_one_main_theorem_percent": 93,
+   "support_one_paper_percent": 96,
+   "statement_uses_definitions_percent": 97,
+   "definitions_median": 11,
+   "statement_with_definitions_median": 471,
+   "D_with_definitions_median": 5.62
+  },
+  "review": {
+   "theorems": 195,
+   "projects": 12,
+   "same": 64,
+   "shorter": 98,
+   "longer": 33,
+   "shorter_share_of_changed_percent": {
+    "value": 75,
+    "ci": [
+     64,
+     82
+    ]
+   },
+   "median_ratio_of_changed": {
+    "value": 0.8,
+    "ci": [
+     0.67,
+     0.89
+    ]
+   },
+   "debt_lowered": {
+    "value": 0.68,
+    "ci": [
+     0.54,
+     1.02
+    ]
+   },
+   "shortening_factor": 1.25
+  },
+  "maintenance": {
+   "theorems": 21015,
+   "found_percent": {
+    "entry": 96,
+    "23": 95,
+    "182": 94,
+    "365": 94,
+    "730": 97,
+    "measured": 98
+   },
+   "median_years_to_measured": 2.6,
+   "by_moment": {
+    "23": {
+     "shorter_percent": {
+      "value": 1,
+      "ci": [
+       1,
+       2
+      ]
+     },
+     "longer_percent": {
+      "value": 1,
+      "ci": [
+       1,
+       1
+      ]
+     },
+     "total_ratio": {
+      "value": 0.99,
+      "ci": [
+       0.99,
+       1.0
+      ]
+     }
+    },
+    "182": {
+     "shorter_percent": {
+      "value": 6,
+      "ci": [
+       5,
+       6
+      ]
+     },
+     "longer_percent": {
+      "value": 4,
+      "ci": [
+       4,
+       5
+      ]
+     },
+     "total_ratio": {
+      "value": 0.98,
+      "ci": [
+       0.97,
+       0.98
+      ]
+     }
+    },
+    "365": {
+     "shorter_percent": {
+      "value": 10,
+      "ci": [
+       9,
+       10
+      ]
+     },
+     "longer_percent": {
+      "value": 6,
+      "ci": [
+       6,
+       7
+      ]
+     },
+     "total_ratio": {
+      "value": 0.96,
+      "ci": [
+       0.96,
+       0.97
+      ]
+     }
+    },
+    "730": {
+     "shorter_percent": {
+      "value": 14,
+      "ci": [
+       14,
+       15
+      ]
+     },
+     "longer_percent": {
+      "value": 8,
+      "ci": [
+       7,
+       8
+      ]
+     },
+     "total_ratio": {
+      "value": 0.94,
+      "ci": [
+       0.93,
+       0.95
+      ]
+     }
+    },
+    "measured": {
+     "shorter_percent": {
+      "value": 16,
+      "ci": [
+       15,
+       17
+      ]
+     },
+     "longer_percent": {
+      "value": 8,
+      "ci": [
+       8,
+       9
+      ]
+     },
+     "total_ratio": {
+      "value": 0.92,
+      "ci": [
+       0.91,
+       0.93
+      ]
+     }
+    }
+   },
+   "debt_lowered": {
+    "value": 0.13,
+    "ci": [
+     0.11,
+     0.14
+    ]
+   },
+   "shortening_per_year_percent": 3.0,
+   "years_to_close": {
+    "same_field_and_statement_length": 103,
+    "same_unfolded_lengths": 63
+   },
+   "years_to_close_at_fastest_rate": {
+    "same_field_and_statement_length": 91,
+    "same_unfolded_lengths": 55
+   },
+   "unchanged_lines": {
+    "theorems": 7838,
+    "same_counts": 7751
+   }
+  },
+  "release_revisions": {
+   "theorems": 305755,
+   "changed": 0,
+   "days": 23
+  },
+  "review_capacity": {
+   "month": "2026-10",
+   "report_month": {
+    "without AI": {
+     "arrivals": 865,
+     "merged": 676,
+     "closed_unmerged": 341,
+     "backlog": 2296
+    },
+    "AI-assisted": {
+     "arrivals": 271,
+     "merged": 96,
+     "closed_unmerged": 102,
+     "backlog": 407
+    }
+   },
+   "backlog": 2703,
+   "release_declarations": 318798,
+   "declarations_per_human_pull_request": 11.3,
+   "pull_requests_equivalent": 28000,
+   "times_backlog": 10,
+   "monthly": {
+    "without AI": {
+     "2025-01": {
+      "arrivals": 936,
+      "merged": 607,
+      "closed_unmerged": 59,
+      "backlog": 271
+     },
+     "2025-02": {
+      "arrivals": 1094,
+      "merged": 817,
+      "closed_unmerged": 85,
+      "backlog": 463
+     },
+     "2025-03": {
+      "arrivals": 1089,
+      "merged": 846,
+      "closed_unmerged": 75,
+      "backlog": 631
+     },
+     "2025-04": {
+      "arrivals": 963,
+      "merged": 753,
+      "closed_unmerged": 73,
+      "backlog": 768
+     },
+     "2025-05": {
+      "arrivals": 827,
+      "merged": 695,
+      "closed_unmerged": 46,
+      "backlog": 854
+     },
+     "2025-06": {
+      "arrivals": 1201,
+      "merged": 653,
+      "closed_unmerged": 374,
+      "backlog": 1028
+     },
+     "2025-07": {
+      "arrivals": 1218,
+      "merged": 786,
+      "closed_unmerged": 167,
+      "backlog": 1293
+     },
+     "2025-08": {
+      "arrivals": 1381,
+      "merged": 1116,
+      "closed_unmerged": 141,
+      "backlog": 1417
+     },
+     "2025-09": {
+      "arrivals": 907,
+      "merged": 790,
+      "closed_unmerged": 137,
+      "backlog": 1397
+     },
+     "2025-10": {
+      "arrivals": 1029,
+      "merged": 805,
+      "closed_unmerged": 95,
+      "backlog": 1526
+     },
+     "2025-11": {
+      "arrivals": 1135,
+      "merged": 1098,
+      "closed_unmerged": 151,
+      "backlog": 1412
+     },
+     "2025-12": {
+      "arrivals": 1130,
+      "merged": 990,
+      "closed_unmerged": 141,
+      "backlog": 1411
+     },
+     "2026-01": {
+      "arrivals": 1202,
+      "merged": 944,
+      "closed_unmerged": 123,
+      "backlog": 1546
+     },
+     "2026-02": {
+      "arrivals": 1170,
+      "merged": 822,
+      "closed_unmerged": 131,
+      "backlog": 1763
+     },
+     "2026-03": {
+      "arrivals": 1467,
+      "merged": 1294,
+      "closed_unmerged": 178,
+      "backlog": 1758
+     },
+     "2026-04": {
+      "arrivals": 1145,
+      "merged": 880,
+      "closed_unmerged": 152,
+      "backlog": 1871
+     },
+     "2026-05": {
+      "arrivals": 1098,
+      "merged": 772,
+      "closed_unmerged": 130,
+      "backlog": 2067
+     },
+     "2026-06": {
+      "arrivals": 1016,
+      "merged": 814,
+      "closed_unmerged": 126,
+      "backlog": 2143
+     },
+     "2026-07": {
+      "arrivals": 890,
+      "merged": 542,
+      "closed_unmerged": 121,
+      "backlog": 2370
+     },
+     "2026-08": {
+      "arrivals": 826,
+      "merged": 675,
+      "closed_unmerged": 104,
+      "backlog": 2417
+     },
+     "2026-09": {
+      "arrivals": 890,
+      "merged": 688,
+      "closed_unmerged": 171,
+      "backlog": 2448
+     },
+     "2026-10": {
+      "arrivals": 865,
+      "merged": 676,
+      "closed_unmerged": 341,
+      "backlog": 2296
+     },
+     "2026-11": {
+      "arrivals": 6,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 2302
+     }
+    },
+    "AI-assisted": {
+     "2025-01": {
+      "arrivals": 0,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 0
+     },
+     "2025-02": {
+      "arrivals": 0,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 0
+     },
+     "2025-03": {
+      "arrivals": 0,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 0
+     },
+     "2025-04": {
+      "arrivals": 0,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 0
+     },
+     "2025-05": {
+      "arrivals": 0,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 0
+     },
+     "2025-06": {
+      "arrivals": 1,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 1
+     },
+     "2025-07": {
+      "arrivals": 1,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 2
+     },
+     "2025-08": {
+      "arrivals": 0,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 2
+     },
+     "2025-09": {
+      "arrivals": 0,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 2
+     },
+     "2025-10": {
+      "arrivals": 0,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 2
+     },
+     "2025-11": {
+      "arrivals": 3,
+      "merged": 0,
+      "closed_unmerged": 1,
+      "backlog": 4
+     },
+     "2025-12": {
+      "arrivals": 7,
+      "merged": 1,
+      "closed_unmerged": 0,
+      "backlog": 10
+     },
+     "2026-01": {
+      "arrivals": 9,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 19
+     },
+     "2026-02": {
+      "arrivals": 39,
+      "merged": 1,
+      "closed_unmerged": 2,
+      "backlog": 55
+     },
+     "2026-03": {
+      "arrivals": 80,
+      "merged": 12,
+      "closed_unmerged": 37,
+      "backlog": 86
+     },
+     "2026-04": {
+      "arrivals": 157,
+      "merged": 71,
+      "closed_unmerged": 56,
+      "backlog": 116
+     },
+     "2026-05": {
+      "arrivals": 170,
+      "merged": 87,
+      "closed_unmerged": 44,
+      "backlog": 155
+     },
+     "2026-06": {
+      "arrivals": 85,
+      "merged": 54,
+      "closed_unmerged": 27,
+      "backlog": 159
+     },
+     "2026-07": {
+      "arrivals": 176,
+      "merged": 54,
+      "closed_unmerged": 28,
+      "backlog": 253
+     },
+     "2026-08": {
+      "arrivals": 110,
+      "merged": 56,
+      "closed_unmerged": 36,
+      "backlog": 271
+     },
+     "2026-09": {
+      "arrivals": 177,
+      "merged": 74,
+      "closed_unmerged": 40,
+      "backlog": 334
+     },
+     "2026-10": {
+      "arrivals": 271,
+      "merged": 96,
+      "closed_unmerged": 102,
+      "backlog": 407
+     },
+     "2026-11": {
+      "arrivals": 1,
+      "merged": 0,
+      "closed_unmerged": 0,
+      "backlog": 408
+     }
+    }
+   },
+   "days_to_merge_by_quarter": [
+    {
+     "group": "without AI",
+     "quarter": "2025Q1",
+     "submitted": 3119,
+     "merged": 2551,
+     "median_days_to_merge": 2.7
+    },
+    {
+     "group": "without AI",
+     "quarter": "2025Q2",
+     "submitted": 2991,
+     "merged": 2248,
+     "median_days_to_merge": 6.1
+    },
+    {
+     "group": "without AI",
+     "quarter": "2025Q3",
+     "submitted": 3506,
+     "merged": 2840,
+     "median_days_to_merge": 8.6
+    },
+    {
+     "group": "without AI",
+     "quarter": "2025Q4",
+     "submitted": 3294,
+     "merged": 2784,
+     "median_days_to_merge": 6.7
+    },
+    {
+     "group": "without AI",
+     "quarter": "2026Q1",
+     "submitted": 3839,
+     "merged": 3131,
+     "median_days_to_merge": 7.3
+    },
+    {
+     "group": "without AI",
+     "quarter": "2026Q2",
+     "submitted": 3259,
+     "merged": 2440,
+     "median_days_to_merge": 14.0
+    },
+    {
+     "group": "without AI",
+     "quarter": "2026Q3",
+     "submitted": 2606,
+     "merged": 1656,
+     "median_days_to_merge": 27.9
+    },
+    {
+     "group": "without AI",
+     "quarter": "2026Q4",
+     "submitted": 872,
+     "merged": 413,
+     "median_days_to_merge": null
+    },
+    {
+     "group": "AI-assisted",
+     "quarter": "2025Q2",
+     "submitted": 1,
+     "merged": 0,
+     "median_days_to_merge": null
+    },
+    {
+     "group": "AI-assisted",
+     "quarter": "2025Q3",
+     "submitted": 1,
+     "merged": 0,
+     "median_days_to_merge": null
+    },
+    {
+     "group": "AI-assisted",
+     "quarter": "2025Q4",
+     "submitted": 10,
+     "merged": 2,
+     "median_days_to_merge": null
+    },
+    {
+     "group": "AI-assisted",
+     "quarter": "2026Q1",
+     "submitted": 128,
+     "merged": 31,
+     "median_days_to_merge": null
+    },
+    {
+     "group": "AI-assisted",
+     "quarter": "2026Q2",
+     "submitted": 412,
+     "merged": 223,
+     "median_days_to_merge": 41.6
+    },
+    {
+     "group": "AI-assisted",
+     "quarter": "2026Q3",
+     "submitted": 463,
+     "merged": 185,
+     "median_days_to_merge": null
+    },
+    {
+     "group": "AI-assisted",
+     "quarter": "2026Q4",
+     "submitted": 272,
+     "merged": 65,
+     "median_days_to_merge": null
+    }
+   ]
+  }
+ }
+}

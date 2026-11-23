@@ -1,8 +1,9 @@
 # Main results of each human-led project
 
-**What it decides.** The goals that a project's authors state, and the declarations that formalize them (Methods, Data:
-"The main results of a project are the goals that its authors state ..."). The model sees the authors' documents and
-the list of declaration names only, never a shape measurement. The final main results of every project are in
+**What it decides.** The goals that a project's authors state, and the declarations that formalize them (Methods, "Samples
+of AI and human main theorems": the main theorems of a project are the goals that the authors state in the README, blueprint
+or project description). The model sees the authors' documents and the list of declaration names only, never a measurement
+of compression. The final main results of every project are in
 `result.tsv` next to this file, after hand checking.
 
 **Model.** DeepSeek V4.1 Flash (API model id `deepseek-flash`, `https://api.deepseek.com`), thinking level `high`.

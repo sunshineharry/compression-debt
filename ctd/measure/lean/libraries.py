@@ -1,11 +1,10 @@
 """The Lean libraries of the paper and how each is measured.
 
-Paper: Methods, "Data". Mathlib is measured whole at the commit of the paper.
+Paper: Methods, "Samples of AI and human main theorems". Mathlib is measured whole at the commit of the paper.
 """
 
 from __future__ import annotations
 
-import json
 import logging
 import re
 import shutil
@@ -70,13 +69,12 @@ def write(work: Workdir, result: dict) -> None:
     tables.replace_library(tables.MODULE_IMPORTS, result["module_imports"], work.tables)
 
 
-def mathlib(work: Workdir, reuse_export: bool = False) -> None:
+def mathlib(work: Workdir) -> None:
     """Mathlib at the commit named in sources.toml: export, read, measure."""
     checkout = work.downloads / "lean" / "mathlib" / "mathlib4"
     binary = export.build(work.downloads / "lean" / "exporters", export.toolchain_of(checkout))
     dump = work.tables / "export" / "mathlib.jsonl"
-    if not (reuse_export and dump.exists()):
-        export.run(binary, checkout, dump, ["Mathlib"])
+    export.run(binary, checkout, dump, ["Mathlib"])
     roots = toolchain_roots() + package_roots(checkout)
     # "mathlib" stands for Mathlib and the packages it is built on: declarations of all of them go to the tables
     lib = Library("mathlib", roots, ("Mathlib",), ("",), field_of=lambda m: fields.mathlib_group(m))
@@ -84,19 +82,25 @@ def mathlib(work: Workdir, reuse_export: bool = False) -> None:
     write(work, shape.measure(constants, *shape.read_declarations(constants, roots), lib))
 
 
+def _extract_release(work: Workdir, target: Path) -> None:
+    """``lean/`` of the release at its pinned commit, from the git objects of the download, into ``target``."""
+    repo = work.downloads / "lean" / "openai" / "math"
+    commit = work.recorded()["openai"]["commit"]
+    archive = subprocess.Popen(
+        ["git", "-c", "safe.directory=*", "-C", str(repo), "archive", commit, "lean"], stdout=subprocess.PIPE
+    )
+    subprocess.run(["tar", "-x", "-C", str(target)], stdin=archive.stdout, check=True)
+    if archive.wait():
+        raise RuntimeError(f"git archive of {commit} failed in {repo}")
+
+
 def openai_sources(work: Workdir) -> Path:
-    """The release's Lean sources, extracted from the git objects into a temporary local directory.
+    """The release's Lean sources, extracted into a temporary local directory.
 
     The release has more than 100,000 files; a work tree on a shared disk is far too slow to read file by file.
     """
     target = Path(tempfile.mkdtemp(prefix="openai-"))
-    repo = work.downloads / "lean" / "openai" / "math"
-    archive = subprocess.Popen(
-        ["git", "-c", "safe.directory=*", "-C", str(repo), "archive", "HEAD", "lean"], stdout=subprocess.PIPE
-    )
-    subprocess.run(["tar", "-x", "-C", str(target)], stdin=archive.stdout, check=True)
-    if archive.wait():
-        raise RuntimeError(f"git archive failed in {repo}")
+    _extract_release(work, target)
     return target
 
 
@@ -168,16 +172,50 @@ def openai_batches(sources: Path, modules: set[str]) -> list[list[str]]:
     return batches
 
 
-def openai(work: Workdir, build: Path, reuse_export: bool = False) -> None:
+def openai_project(work: Workdir) -> Path:
+    """The release's Lean project (``lean/`` of the release at the pinned commit), extracted to a persistent directory."""
+    root = work.downloads / "lean" / "openai" / "release"
+    if not (root / "lean" / "lakefile.lean").exists():
+        root.mkdir(parents=True, exist_ok=True)
+        _extract_release(work, root)
+    return root / "lean"
+
+
+OPENAI_THREADS = (5, 2, 1, 1)  # Lean threads of each pass; a file that needs much memory is stopped, later passes redo only those
+
+
+def build_openai(work: Workdir, batches: list[int] | None = None) -> Path:
+    """Compile the import closures of the main results that depend on Mathlib only (with ``batches``, only those of these
+    batches), against the Mathlib of the release's own manifest (the pinned commit); returns the build directory (the folder
+    that holds ``lib/lean``)."""
+    project = openai_project(work)
+    mains = openai_mains(project.parent)
+    modules = {m for m, _ in mains.values()}
+    if batches is not None:
+        modules = {m for i, group in enumerate(openai_batches(project.parent, modules)) if i in batches for m in group}
+    targets = [f"{m}:olean" for m in sorted(modules)]
+    with compile_.toolchain(work.downloads / "lean" / "toolchains", export.toolchain_of(project)):
+        env = compile_.prepare(project, work.downloads / "lean" / "mathlib" / "cache", compile_.manifest_dependencies(project))
+        tail = ""
+        for threads in OPENAI_THREADS:
+            done = compile_.lake(["lake", "build", *targets], project, {**env, "LEAN_NUM_THREADS": str(threads)})
+            logger.info("release build with %d threads: lake exit %d", threads, done.returncode)
+            if done.returncode == 0:
+                return project / ".lake" / "build"
+            tail = (done.stdout + done.stderr)[-800:]
+    raise RuntimeError("the release did not build: " + tail)
+
+
+def openai(work: Workdir, build: Path) -> None:
     """The OpenAI release: export and measure each batch against Mathlib and the compiled release in ``build``."""
     sources = openai_sources(work)
     try:
-        _openai(work, build, sources, reuse_export)
+        _openai(work, build, sources)
     finally:
         shutil.rmtree(sources, ignore_errors=True)
 
 
-def _openai(work: Workdir, build: Path, sources: Path, reuse_export: bool) -> None:
+def _openai(work: Workdir, build: Path, sources: Path) -> None:
     mathlib_dir = work.downloads / "lean" / "mathlib" / "mathlib4"
     mains = openai_mains(sources)
     roots = toolchain_roots() + package_roots(mathlib_dir) + [(build / "lib" / "lean", sources / "lean")]
@@ -191,8 +229,7 @@ def _openai(work: Workdir, build: Path, sources: Path, reuse_export: bool) -> No
     }
     for i, batch in enumerate(openai_batches(sources, {m for m, _ in mains.values()})):
         dump = work.tables / "export" / f"openai_{i:02d}.jsonl"
-        if not (reuse_export and dump.exists()):
-            export.run(binary, build, dump, batch, lean_path=lean_path)
+        export.run(binary, build, dump, batch, lean_path=lean_path)
         constants = shape.read_export(dump)
         lib = Library("openai", roots, ("OAI",), ("OAI",), keep=frozenset(mains), main=frozenset(mains), field_of=lambda m: None)
         result = shape.measure(constants, *shape.read_declarations(constants, roots), lib)
@@ -210,38 +247,29 @@ def _openai(work: Workdir, build: Path, sources: Path, reuse_export: bool) -> No
     merged["written_names"] = pd.concat(
         [merged["written_names"], module_rows("openai", build / "lib" / "lean")], ignore_index=True
     )
+    merged["module_imports"] = openai_imports(sources)
     write(work, merged)
 
 
-def _source_dirs(checkout: Path, modules: list[str]) -> list[Path]:
-    """Directories of a checked-out project under which its modules are found: a module's source is the shortest path
-    below the checkout that ends with the module's path (projects keep their sources in various subdirectories)."""
-    files = [p for p in checkout.rglob("*.lean") if ".lake" not in p.parts and "lake-packages" not in p.parts]
-    dirs: dict[Path, None] = {}
-    for m in modules:
-        suffix = m.replace(".", "/") + ".lean"
-        found = sorted((p for p in files if p.as_posix().endswith("/" + suffix)), key=lambda p: len(p.parts))
-        if found:
-            dirs[Path(found[0].as_posix()[: -len(suffix)].rstrip("/"))] = None
-    return list(dirs) or [checkout]
+def openai_imports(sources: Path) -> pd.DataFrame:
+    """Every import line of the release's modules, read from the source (the import closure of a main theorem is the one
+    that decides what is measured, so it is read from the same graph and not only from the modules that were compiled)."""
+    rows = [("openai", m, i) for m, imported in sorted(_import_graph(sources).items()) for i in dict.fromkeys(imported)]
+    return pd.DataFrame(rows, columns=["library", "module", "imported"])
 
 
-def projects(work: Workdir, index: Path | None = None, only: list[str] | None = None) -> None:
-    """The census projects with a proved main result (the full sample).
-
-    With ``index`` (a compiled project per folder) the own declarations are read from the index's .ilean and the sources
-    at the census commit, and the declarations of dependencies from the index's declaration tables. Without it each
-    project is built with the toolchain and the Mathlib cache it pins, in a temporary directory.
-    """
-    census = pd.read_csv(work.records / "census.tsv", sep="\t", dtype=str, keep_default_na=False)
+def projects(work: Workdir, only: list[str] | None = None) -> None:
+    """The census projects with a proved main result (the full sample), each built with the toolchain and the Mathlib cache
+    it pins, in a temporary directory, and measured."""
     goals = pd.read_csv(work.records / "annotations" / "main_results" / "result.tsv", sep="\t", dtype=str, keep_default_na=False)
-    census = census[(census["commit"] != "") & census.repo.isin(set(goals.repo[goals["class"] == "theorem"]))]
+    census = work.measured_projects()
     if only:
         census = census[census.repo.isin(only)]
-    field = pd.read_csv(work.records / "annotations" / "field" / "result.tsv", sep="\t", dtype=str).set_index("repo").field
-    for repo, commit, directory in zip(census.repo, census["commit"], census["project_directory"], strict=True):
+    msc = pd.read_csv(work.records / "annotations" / "field" / "result.tsv", sep="\t", dtype=str).set_index("repo").msc
+    field = msc.map(lambda x: fields.msc_group(int(x)))  # the field group follows from the MSC class (fields.py)
+    for repo, directory in zip(census.repo, census["project_directory"], strict=True):
         library = _library_factory(repo, goals, field)
-        result = _compiled(work, repo, directory, library) if index is None else _indexed(work, index, repo, commit, library)
+        result = _compiled(work, repo, directory, library)
         if result is None:
             continue
         write(work, result)  # one project at a time: a long run keeps what it has measured
@@ -263,34 +291,6 @@ def _with_module_rows(result: dict, repo: str, directory: Path) -> dict:
     return result
 
 
-def _indexed(work: Workdir, index: Path, repo: str, commit: str, library) -> dict | None:
-    folder = index / repo.replace("/", "__")
-    manifest = folder / "manifest.json"
-    if not manifest.exists() or json.loads(manifest.read_text())["commit"] != commit:
-        logger.error("no compiled index for %s at %s", repo, commit)
-        return None
-    checkout = work.downloads / "lean" / "projects" / repo.replace("/", "__")
-    own = sorted(".".join(f.relative_to(folder / "ilean").with_suffix("").parts) for f in (folder / "ilean").rglob("*.ilean"))
-    decls = pd.read_parquet(folder / "decls.parquet", columns=["name", "module", "s_tok", "p_tok"])
-    edges = pd.read_parquet(folder / "edges.parquet")
-    outside = decls[~decls.module.isin(own)]
-    refs = {part: g.groupby("caller").callee.apply(list).to_dict() for part, g in edges.groupby("part")}
-    dependencies = {
-        n: {"s_tok": int(s), "p_tok": int(p), "sref": refs.get("S", {}).get(n, []), "pref": refs.get("P", {}).get(n, []), "m": m}
-        for n, m, s, p in zip(outside.name, outside.module, outside.s_tok, outside.p_tok, strict=True)
-    }
-    roots = [(folder / "ilean", d) for d in _source_dirs(checkout, own)]
-    constants = shape.read_export(folder / "export.jsonl")
-    result = shape.measure(constants, *shape.read_declarations(constants, roots, dependencies), library(roots, own))
-    return _with_module_rows(result, repo, folder / "ilean")
-
-
-def _recorded_dependencies(work: Workdir, repo: str) -> list[dict[str, str]]:
-    """The Lake dependencies recorded for the project (lake_dependencies.tsv): package, url, rev, type."""
-    rows = pd.read_csv(work.records / "lake_dependencies.tsv", sep="\t", dtype=str, keep_default_na=False)
-    return rows[rows.repo == repo].to_dict("records")
-
-
 def _compiled(work: Workdir, repo: str, directory: str, library) -> dict | None:
     """Build the project at its census commit with its pinned toolchain and Mathlib cache, then measure it."""
     checkout = work.downloads / "lean" / "projects" / repo.replace("/", "__")
@@ -301,7 +301,7 @@ def _compiled(work: Workdir, repo: str, directory: str, library) -> dict | None:
         project = compile_.copy_checkout(checkout, Path(temp) / "src", directory)
         try:
             with compile_.toolchain(work.downloads / "lean" / "toolchains", export.toolchain_of(project)):
-                dependencies = _recorded_dependencies(work, repo)
+                dependencies = compile_.manifest_dependencies(project)
                 status = compile_.build(project, work.downloads / "lean" / "mathlib" / "cache", dependencies)
                 for problem in compile_.check_dependencies(project, {d["package"]: d["rev"] for d in dependencies}):
                     logger.error("%s: dependency %s", repo, problem)
@@ -320,3 +320,18 @@ def _compiled(work: Workdir, repo: str, directory: str, library) -> dict | None:
         except (subprocess.CalledProcessError, RuntimeError, OSError) as error:
             logger.error("cannot measure %s: %s", repo, error)
             return None
+
+
+def project_versions(work: Workdir) -> None:
+    """The ``projects`` table: the toolchain a project pins at its measured commit and that commit's date, read from the
+    downloaded checkout without compiling. The projects are those with a main theorem (the ones that are measured)."""
+    census = work.measured_projects()
+    rows = [
+        {
+            "library": repo,
+            **compile_.pinned_version(work.downloads / "lean" / "projects" / repo.replace("/", "__"), commit, directory),
+        }
+        for repo, commit, directory in zip(census.repo, census["commit"], census.project_directory, strict=True)
+    ]
+    tables.write(tables.PROJECTS, pd.DataFrame(rows), work.tables)
+    logger.info("%d project versions", len(rows))

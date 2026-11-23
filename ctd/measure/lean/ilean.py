@@ -1,7 +1,8 @@
 """Names written in source, read from the compiled reference tables (.ilean) together with the source.
 
-Paper: Methods, "Lengths": names are read from the .ilean files and the source, and only names written in the source
-are counted. Declarations carry the token counts of their statement and proof and the constants written in each.
+Paper: Methods, "Written and unfolded lengths": names are read from the .ilean files and the source, and only names
+written in the source are counted. Declarations carry the token counts of their statement and proof and the constants
+written in each.
 """
 
 import bisect

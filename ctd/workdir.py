@@ -6,10 +6,11 @@
 
 from __future__ import annotations
 
-import argparse
-import logging
+import tomllib
 from dataclasses import dataclass
 from pathlib import Path
+
+import pandas as pd
 
 REPOSITORY_DATA = Path(__file__).resolve().parent.parent / "data"
 
@@ -23,6 +24,15 @@ class Workdir:
         return REPOSITORY_DATA / "records"
 
     @property
+    def sources(self) -> Path:
+        """Where each original comes from and the version it is pinned to."""
+        return self.records / "sources"
+
+    def recorded(self) -> dict:
+        """sources.toml: where each original comes from and the commit it is pinned to."""
+        return tomllib.loads((self.sources / "sources.toml").read_text())
+
+    @property
     def downloads(self) -> Path:
         return self.root / "downloads"
 
@@ -34,11 +44,12 @@ class Workdir:
     def results(self) -> Path:
         return self.root / "results"
 
-
-def parse_args(description: str, argv: list[str] | None = None) -> Workdir:
-    """Parse ``--work`` and configure logging once; every entry point starts here."""
-    parser = argparse.ArgumentParser(description=description)
-    parser.add_argument("--work", type=Path, default=REPOSITORY_DATA, help="directory holding downloads/, tables/, results/")
-    root = parser.parse_args(argv).work.resolve()
-    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
-    return Workdir(root)
+    def measured_projects(self) -> pd.DataFrame:
+        """The census projects that are downloaded and measured: those with a proved main theorem (the full sample),
+        with the commit and the folder of the Lean project recorded in census.tsv."""
+        census = pd.read_csv(self.records / "census.tsv", sep="\t", dtype=str, keep_default_na=False)
+        goals = pd.read_csv(
+            self.records / "annotations" / "main_results" / "result.tsv", sep="\t", dtype=str, keep_default_na=False
+        )
+        proved = set(goals.repo[goals["class"] == "theorem"])
+        return census[census.repo.isin(proved)][["repo", "commit", "project_directory"]].reset_index(drop=True)

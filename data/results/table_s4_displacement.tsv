@@ -1,0 +1,10 @@
+definition	primary	extended	full
+Baseline	+3.97 [2.69, 5.76]	+4.04 [2.99, 5.52]	+4.42 [3.49, 5.92]
+Alternative unfolding	+3.86 [2.56, 5.36]	+3.84 [2.44, 5.22]	+4.13 [3.09, 5.34]
+Recent versions of Lean only	+5.02 [1.02, 6.62]	+3.98 [1.75, 5.73]	+4.73 [3.89, 7.14]
+Written length over the whole project	+2.25 [1.14, 3.70]	+2.00 [1.21, 3.39]	+2.21 [1.35, 3.37]
+AI main theorems of one paper resampled together	+3.97 [2.60, 5.61]	+4.04 [3.01, 5.50]	+4.42 [3.47, 5.98]
+Statements of five tokens or fewer removed	+3.41 [2.17, 5.01]	+3.39 [2.39, 5.01]	+3.76 [2.99, 4.98]
+Bins by unfolded statement length	+4.77 [3.40, 6.12]	+5.30 [3.12, 6.29]	+5.77 [4.28, 7.45]
+Projects	51	55	110
+Projects on recent versions of Lean	5	8	58

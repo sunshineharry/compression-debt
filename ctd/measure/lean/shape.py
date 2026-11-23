@@ -1,6 +1,6 @@
 """Lengths of the results of a Lean library, and the declaration-level tables behind them.
 
-Paper: Methods, "Lengths" (the four lengths of a result, Eq. eq:Pw's ingredients) and "Data".
+Paper: Methods, "Written and unfolded lengths" (the four lengths of a result, Eq. (written)'s ingredients) and "Data".
 
 Input: the export of every constant of the compiled environment (kernel kind, constants of statement type and
 value, see ShapeExport.lean) and the sources with their .ilean tables. A *result* is a declaration together with the

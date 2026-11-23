@@ -1,13 +1,13 @@
 """Hand-off tables between measurement (stage one) and analysis (stage two).
 
-Paper: Methods, "Data" and "Lengths". Stage one writes these tables under
+Paper: Methods, "Samples of AI and human main theorems" and "Written and unfolded lengths". Stage one writes these tables under
 ``<work>/tables/``; stage two reads only them. A column is
 named after the paper's notation wherever the paper has one (``S_w`` is
 |S|_w, ``P_u`` is |P|_u, ...). Lengths are integer token counts; names are Lean
-full names (or Python qualified names for the computer-vision libraries).
+full names.
 
-``library`` takes the values ``mathlib``, ``openai``, ``<owner>/<repo>`` for a
-human project, and ``cv:<owner>/<repo>`` for a computer-vision repository.
+``library`` takes the values ``mathlib``, ``openai`` and ``<owner>/<repo>`` for a
+human project.
 
 Each table is a parquet file with a fixed Arrow schema. ``write`` refuses a frame
 whose columns or types do not match; ``read`` refuses a file that does not match.
@@ -114,6 +114,17 @@ MODULE_IMPORTS = Table(
     ),
 )
 
+PROJECTS = Table(
+    "projects",
+    "one census project at the version that is measured",
+    (
+        Column("library", _STR, "the project's repository, owner/repo"),
+        Column("commit", _STR, "measured commit (full hash)"),
+        Column("toolchain", _STR, "the Lean toolchain the project pins at that commit (its lean-toolchain file)"),
+        Column("version_date", _STR, "commit date of the measured commit, YYYY-MM-DD"),
+    ),
+)
+
 MATHLIB_ENTRIES = Table(
     "mathlib_entries",
     "one Mathlib declaration and the commit that introduced it",
@@ -143,48 +154,67 @@ MATHLIB_PRS = Table(
         Column("closed", _TIME, "closing time", nullable=True),
         Column("ai_label", _BOOL, "carries an AI-assistance label"),
         Column("bot", _BOOL, "opened by a bot account"),
-        Column("first_review", _TIME, "time of the first review by someone other than the author", nullable=True),
     ),
 )
 
-PULL_REQUEST_RESULTS = Table(
-    "pull_request_results",
-    "the results that one merged pull request introduced into Mathlib in 2024-02 to 2026-09 (feat or fix commits)",
+DECLARATION_HEADERS = Table(
+    "declaration_headers",
+    "how one declaration of Mathlib or of the OpenAI release is introduced in its source",
     (
-        Column("number", _INT, "pull request number"),
-        Column("results", _INT, "number of results that the pull request introduced"),
+        Column("library", _STR, "mathlib or openai"),
+        Column("name", _STR, "full name"),
+        Column("keyword", _STR, "the declaration's keyword: theorem, lemma, instance, def, ... (empty when none is found)"),
+        Column("simp", _BOOL, "the attribute block right before the keyword carries simp (a simplification lemma)"),
+        Column("statement_names", _INT, "names written in the statement, each occurrence counted"),
     ),
 )
 
-CV_MODELS = Table(
-    "cv_models",
-    "one computer-vision paper whose code has a main model",
+_HASHES = pa.list_(pa.field("element", _STR))
+
+MATHLIB_BLAME = Table(
+    "mathlib_blame",
+    "the commits that last changed the lines of one Mathlib declaration at the measured commit (git blame)",
     (
-        Column("conference", _STR, "CVPR or ICCV"),
-        Column("year", _INT, "year of the conference"),
-        Column("repository", _STR, "GitHub repository of the paper's code, owner/repo"),
-        Column("commit", _STR, "measured commit (full hash)"),
-        Column("model", _STR, "class name of the main model"),
-        Column("S_w", _INT, "|S|_w of the main model: written length of its constructor"),
-        Column("S_u", _INT, "|S|_u: unfolded length of its constructor"),
-        Column("P_w", _INT, "|P|w: written length of its forward pass with its own modules"),
-        Column("P_u", _INT, "|P|_u: unfolded length of its forward pass"),
+        Column("name", _STR, "full name"),
+        Column("name_commit", _STR, "commit that last changed the line with the declaration's name (full hash)", nullable=True),
+        Column("line_commits", _HASHES, "commits that last changed the lines from the name to the end of the declaration"),
     ),
 )
 
-TABLES: dict[str, Table] = {
-    t.name: t
-    for t in (
-        RESULTS,
-        DECLARATIONS,
-        WRITTEN_NAMES,
-        MODULE_IMPORTS,
-        MATHLIB_ENTRIES,
-        MATHLIB_PRS,
-        PULL_REQUEST_RESULTS,
-        CV_MODELS,
-    )
-}
+MATHLIB_REVISIONS = Table(
+    "mathlib_revisions",
+    "one Mathlib theorem read from the source of Mathlib at one moment after it entered",
+    (
+        Column("name", _STR, "full name"),
+        Column("moment", _STR, "entry, 23, 182, 365 or 730 (days after entry), measured"),
+        Column(
+            "commit",
+            _STR,
+            "commit read: the introducing commit, the last first-parent commit before the moment, the measured commit",
+        ),
+        Column("time", _TIME, "commit time of the commit read"),
+        Column("path", _STR, "file in which the theorem was found", nullable=True),
+        Column("S_w", _INT, "|S|_w, written length of the statement", nullable=True),
+        Column("P_b", _INT, "|P|_b, written length of the bare proof", nullable=True),
+    ),
+)
+
+OPENAI_REVISIONS = Table(
+    "openai_revisions",
+    "one theorem or lemma of the measured OpenAI release, read in the commit that added it and at the latest commit",
+    (
+        Column("path", _STR, "file of the release"),
+        Column("name", _STR, "name as written"),
+        Column("occurrence", _INT, "how many theorems of the same written name come before it in the file"),
+        Column("added_commit", _STR, "first commit whose file holds the theorem (full hash)"),
+        Column("added_time", _TIME, "commit time of that commit"),
+        Column("S_w_added", _INT, "|S|_w in that commit"),
+        Column("P_b_added", _INT, "|P|_b in that commit"),
+        Column("S_w_latest", _INT, "|S|_w at the latest commit (sources.toml)", nullable=True),
+        Column("P_b_latest", _INT, "|P|_b at the latest commit; null when the theorem is not found there", nullable=True),
+        Column("latest_time", _TIME, "commit time of the latest commit"),
+    ),
+)
 
 
 def path(table: Table, root: Path) -> Path:

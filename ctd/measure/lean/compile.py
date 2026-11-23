@@ -1,8 +1,9 @@
 """Compile a census project with the Lean toolchain and the Mathlib cache it pins, and export its constants.
 
-Paper: Methods, "Data": each human project is measured at the commit of the census, built with the version of Lean it pins
-(downloaded by ``ctd.fetch toolchains`` at the commit recorded for it) and the official build cache of the version of Mathlib it
-pins (Mathlib itself is not compiled). The build happens in a temporary copy of the checkout.
+Paper: Methods, "Samples of AI and human main theorems": each human project is measured at the commit of the census,
+built with the version of Lean it pins (downloaded by ``ctd.fetch toolchains`` at the commit recorded for it) and the
+official build cache of the version of Mathlib it pins (Mathlib itself is not compiled). The build happens in a
+temporary copy of the checkout.
 """
 
 from __future__ import annotations
@@ -29,6 +30,15 @@ def project_directory(checkout: Path, recorded: str) -> Path:
     if not (directory / "lean-toolchain").exists() or not any(directory.glob("lakefile.*")):
         raise FileNotFoundError(f"no Lake project in {directory}")
     return directory
+
+
+def pinned_version(checkout: Path, commit: str, recorded: str) -> dict[str, str]:
+    """The toolchain the project pins and the date of the measured commit, read from the checkout's history."""
+    git = ["git", "-c", "safe.directory=*", "-C", str(checkout)]
+    file = (Path(recorded) / "lean-toolchain").as_posix().removeprefix("./")
+    pinned = subprocess.run([*git, "show", f"{commit}:{file}"], capture_output=True, text=True, check=True).stdout.strip()
+    date = subprocess.run([*git, "log", "-1", "--format=%cs", commit], capture_output=True, text=True, check=True).stdout.strip()
+    return {"commit": commit, "toolchain": pinned, "version_date": date}
 
 
 @contextmanager
@@ -79,8 +89,26 @@ def lake(command: list[str], project: Path, env: dict[str, str] | None = None, a
     return done
 
 
+def manifest_dependencies(project: Path) -> list[dict[str, str]]:
+    """The Lake dependencies the project's own ``lake-manifest.json`` names: package, url, rev (commit) and type.
+
+    A project without a manifest names none: Lake resolves its dependencies when it builds.
+    """
+    manifest = project / "lake-manifest.json"
+    if not manifest.exists():
+        return []
+    rows = []
+    for x in json.loads(manifest.read_text()).get("packages", []):
+        # manifests up to version 6 nest each package under its type: {"git": {"name", "url", "rev"}} or {"path": {...}}
+        kind, fields = (
+            next(iter(x.items())) if len(x) == 1 and isinstance(next(iter(x.values())), dict) else (x.get("type", ""), x)
+        )
+        rows.append({"package": fields["name"], "url": fields.get("url", ""), "rev": fields.get("rev", ""), "type": kind})
+    return rows
+
+
 def check_dependencies(project: Path, recorded: dict[str, str]) -> list[str]:
-    """The packages whose checkout in the project is not at the commit recorded for them (lake_dependencies.tsv)."""
+    """The packages whose checkout in the project is not at the commit its manifest names for them."""
     differing = []
     for packages in (project / ".lake" / "packages", project / "lake-packages"):
         for package in sorted(packages.glob("*")):
@@ -119,7 +147,7 @@ def _head(directory: Path) -> str:
 
 
 def pin_dependencies(project: Path, dependencies: list[dict[str, str]]) -> list[str]:
-    """Put every Lake dependency of the project at the commit recorded for it (lake_dependencies.tsv) before Lake runs.
+    """Put every Lake dependency of the project at the commit its manifest names for it before Lake runs.
 
     A package that is not in the packages directory yet, or at another commit, is fetched by its commit hash and checked out; a
     commit that is on no branch any more cannot be cloned but can be fetched this way. Lake then finds the package at the commit
@@ -151,12 +179,8 @@ def pin_dependencies(project: Path, dependencies: list[dict[str, str]]) -> list[
     return problems
 
 
-def build(project: Path, cache: Path, dependencies: list[dict[str, str]]) -> int:
-    """Pin the dependencies, fetch the official Mathlib cache and run the project's default build; returns lake's exit status.
-
-    A build can fail on parts that are not Lean libraries (a C library of a dependency, an executable); the Lean modules
-    that did compile have their .ilean files, and those are the ones measured.
-    """
+def prepare(project: Path, cache: Path, dependencies: list[dict[str, str]]) -> dict[str, str]:
+    """Put the dependencies at their commits and fetch the official Mathlib cache; returns the environment for Lake."""
     env = {
         **os.environ,
         "MATHLIB_CACHE_DIR": str(cache),
@@ -172,7 +196,16 @@ def build(project: Path, cache: Path, dependencies: list[dict[str, str]]) -> int
         # delete each other's file and both fail. The files themselves stay shared, only the fetching takes turns.
         fcntl.flock(lock, fcntl.LOCK_EX)
         subprocess.run(["lake", "exe", "cache", "get"], cwd=project, env=env, check=False)
-    return lake(["lake", "build"], project, env).returncode
+    return env
+
+
+def build(project: Path, cache: Path, dependencies: list[dict[str, str]]) -> int:
+    """Prepare the project and run its default build; returns lake's exit status.
+
+    A build can fail on parts that are not Lean libraries (a C library of a dependency, an executable); the Lean modules
+    that did compile have their .ilean files, and those are the ones measured.
+    """
+    return lake(["lake", "build"], project, prepare(project, cache, dependencies)).returncode
 
 
 def build_rest(project: Path, library: Path) -> None:
