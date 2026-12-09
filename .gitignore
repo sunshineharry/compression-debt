@@ -3,6 +3,12 @@ __pycache__/
 .venv/
 *.pyc
 .lake/
+.ruff_cache/
+.import_linter_cache/
+.pytest_cache/
+.DS_Store
+*.egg-info/
+dist/
 
 # data/downloads and data/tables are rebuilt by the code; only the folders are tracked (data/results is our run, tracked)
 data/downloads/**

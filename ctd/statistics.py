@@ -1,74 +1,102 @@
-"""Estimators and random streams shared by the four parts of the analysis.
-
-Paper: Methods, "Displacement between AI and human main theorems" (weighted medians: the main theorems of a human
-project share a weight of one) and every confidence interval of the paper: the 2.5th and 97.5th percentiles over
-``REPLICATES`` bootstrap replicates that resample whole blocks (human projects, AI main theorems, papers, or the commits
-that introduce theorems; the block is named where an interval is computed). Every median of the paper is
-``weighted_median`` (weight one for each theorem where nothing is weighted). Every bootstrap, random subsample and random
-graph of the analysis draws from a stream named for it and seeded from ``SEED``, so each result is fixed by the code and
-the tables alone.
-"""
+"""Estimators and named random streams shared across ``ctd.analysis``."""
 
 from __future__ import annotations
 
+import logging
+import os
 import zlib
+from collections.abc import Sequence
+from typing import Any
 
 import numpy as np
+from numpy.typing import ArrayLike, NDArray
+
+logger = logging.getLogger(__name__)
 
 LOWER, UPPER = 0.025, 0.975
-SEED = 20261119  # the one seed of the paper; every stream below is named and derived from it
-REPLICATES = 2000  # bootstrap replicates of every confidence interval of the paper
-DRAWS = 200  # equal-size subsamples of OpenAI's main theorems (Methods, "Main theorems written and theorems called")
-GRAPHS = 1000  # random graphs of every null model (Methods, "Null models")
-WORKERS = 7  # processes that draw replicates and random graphs; the streams are named, so results do not depend on it
+SEED = 20261119
+REPLICATES = 2000
+DRAWS = 200
+GRAPHS = 1000
+WORKERS = min(os.cpu_count() or 1, 8)
+MAX_FAILED_SHARE = 0.05
 
 
 def rng(name: str) -> np.random.Generator:
-    """The random stream of the analysis called ``name``."""
     return np.random.default_rng(np.random.SeedSequence([SEED, zlib.crc32(name.encode())]))
 
 
 def child_seeds(name: str, n: int) -> list[np.random.SeedSequence]:
-    """``n`` independent seeds below the stream ``name`` (one per replicate, so replicates can run in parallel)."""
     return np.random.SeedSequence([SEED, zlib.crc32(name.encode())]).spawn(n)
 
 
-def draw_blocks(generator: np.random.Generator, n: int) -> np.ndarray:
-    """Indices of the blocks of one bootstrap replicate: ``n`` draws with replacement from ``n`` blocks."""
-    return generator.integers(n, size=n)
+def draw_blocks(generator: np.random.Generator, n: int) -> NDArray[np.int64]:
+    return generator.integers(0, n, size=n, dtype=np.int64)
 
 
-def block_weights(generator: np.random.Generator, block_of: np.ndarray, n_blocks: int) -> np.ndarray:
-    """Row weights of one replicate: how often each row's block was drawn in n_blocks draws with replacement."""
-    return np.bincount(draw_blocks(generator, n_blocks), minlength=n_blocks)[block_of].astype(float)
+def block_weights(generator: np.random.Generator, block_of: NDArray[np.intp], n_blocks: int) -> NDArray[np.float64]:
+    return np.bincount(draw_blocks(generator, n_blocks), minlength=n_blocks)[block_of].astype(np.float64)
 
 
-def weighted_quantile(x, w, q: float = 0.5) -> float:
-    """The ``q`` quantile of weighted values: the smallest value whose cumulative weight reaches ``q`` of the total."""
-    order = np.argsort(x)
-    x, w = np.asarray(x, float)[order], np.asarray(w, float)[order]
-    cum = np.cumsum(w)
-    return float(x[np.searchsorted(cum, cum[-1] * q)])
+def renormalize_weights(units: Sequence[Any] | NDArray[Any], weights: ArrayLike) -> NDArray[np.float64]:
+    """Rescale ``weights`` within each unit so every present unit has total weight 1.0."""
+    w = np.asarray(weights, dtype=np.float64).copy()
+    if len(w) == 0:
+        return w
+    _, inv = np.unique(np.asarray(units, dtype=object), return_inverse=True)
+    totals = np.bincount(inv, weights=w)
+    pos = totals[inv] > 0
+    w[pos] /= totals[inv][pos]
+    return w
 
 
-def weighted_median(x, w) -> float:
+def weighted_quantile(x: ArrayLike, w: ArrayLike, q: float = 0.5) -> float:
+    xv, wv = np.asarray(x, dtype=np.float64), np.asarray(w, dtype=np.float64)
+    keep = wv > 0
+    if not keep.any():
+        return float("nan")
+    xv, wv = xv[keep], wv[keep]
+    order = np.argsort(xv, kind="mergesort")
+    xv, wv = xv[order], wv[order]
+    cum = np.cumsum(wv)
+    return float(xv[min(int(np.searchsorted(cum, cum[-1] * q)), len(xv) - 1)])
+
+
+def weighted_median(x: ArrayLike, w: ArrayLike) -> float:
     return weighted_quantile(x, w, 0.5)
 
 
-def median(x) -> float:
-    """The median of the paper for unweighted values: the smallest value that half of the values do not exceed."""
-    x = np.asarray(x, float)
-    return weighted_quantile(x, np.ones(len(x)), 0.5)
+def median(x: ArrayLike) -> float:
+    xv = np.asarray(x, dtype=np.float64)
+    return weighted_quantile(xv, np.ones(len(xv), dtype=np.float64), 0.5)
 
 
-def top_share(v: np.ndarray, percent: float = 1.0) -> float:
-    """Share of the total held by the largest ``percent`` of the entries (at least one entry)."""
-    v = np.sort(v)[::-1]
-    k = max(int(round(len(v) * percent / 100)), 1)
-    return float(v[:k].sum() / max(v.sum(), 1))
+def top_share(v: ArrayLike, percent: float = 1.0) -> float:
+    """Share of positive total held by the largest ``percent``% of positive entries."""
+    arr = np.asarray(v, dtype=np.float64)
+    arr = arr[arr > 0]
+    if len(arr) == 0:
+        return 0.0
+    ordered = np.sort(arr)[::-1]
+    k = max(int(round(len(ordered) * percent / 100.0)), 1)
+    return float(ordered[:k].sum() / ordered.sum())
 
 
-def interval(draws) -> list[float]:
-    """2.5th and 97.5th percentile of the replicates, ignoring replicates that failed (NaN)."""
-    a = np.asarray(draws, dtype=float)
-    return [float(np.nanquantile(a, LOWER)), float(np.nanquantile(a, UPPER))]
+def interval(draws: ArrayLike, *, label: str = "bootstrap") -> list[float]:
+    a = np.asarray(draws, dtype=np.float64)
+    n_bad = int(np.isnan(a).sum())
+    if n_bad:
+        if n_bad / len(a) > MAX_FAILED_SHARE:
+            raise RuntimeError(f"{label}: {n_bad}/{len(a)} replicates failed with NaN")
+        logger.warning("%s: %d/%d replicates failed with NaN", label, n_bad, len(a))
+    valid = a[~np.isnan(a)]
+    return [float(np.quantile(valid, LOWER)), float(np.quantile(valid, UPPER))]
+
+
+def empirical_p_value(observed: float, null_draws: ArrayLike, *, lower_tail: bool = True) -> float:
+    arr = np.asarray(null_draws, dtype=np.float64)
+    valid = arr[np.isfinite(arr)]
+    if not np.isfinite(observed) or len(valid) == 0:
+        return float("nan")
+    r = int((valid <= observed).sum()) if lower_tail else int((valid >= observed).sum())
+    return float((r + 1) / (len(valid) + 1))

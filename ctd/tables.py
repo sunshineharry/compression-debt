@@ -1,25 +1,14 @@
-"""Hand-off tables between measurement (stage one) and analysis (stage two).
-
-Paper: Methods, "Samples of AI and human main theorems" and "Written and unfolded lengths". Stage one writes these tables under
-``<work>/tables/``; stage two reads only them. A column is
-named after the paper's notation wherever the paper has one (``S_w`` is
-|S|_w, ``P_u`` is |P|_u, ...). Lengths are integer token counts; names are Lean
-full names.
-
-``library`` takes the values ``mathlib``, ``openai`` and ``<owner>/<repo>`` for a
-human project.
-
-Each table is a parquet file with a fixed Arrow schema. ``write`` refuses a frame
-whose columns or types do not match; ``read`` refuses a file that does not match.
-The schema is therefore the single definition of every column name below; no
-other module spells out the column lists.
-"""
+"""Hand-off Parquet tables between measurement (stage one) and analysis (stage two)."""
 
 from __future__ import annotations
 
+import os
+from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Any
 
+import numpy as np
 import pandas as pd
 import pyarrow as pa
 import pyarrow.parquet as pq
@@ -28,20 +17,20 @@ import pyarrow.parquet as pq
 @dataclass(frozen=True)
 class Column:
     name: str
-    type: pa.DataType
-    meaning: str
+    dtype: pa.DataType
+    doc: str
     nullable: bool = False
 
 
 @dataclass(frozen=True)
 class Table:
     name: str
-    row: str
+    doc: str
     columns: tuple[Column, ...]
 
     @property
     def schema(self) -> pa.Schema:
-        return pa.schema([pa.field(c.name, c.type, nullable=c.nullable) for c in self.columns])
+        return pa.schema([pa.field(c.name, c.dtype, nullable=c.nullable) for c in self.columns])
 
     @property
     def column_names(self) -> list[str]:
@@ -49,66 +38,65 @@ class Table:
 
 
 _STR, _INT, _BOOL = pa.string(), pa.int64(), pa.bool_()
-_TIME = pa.timestamp("ms", tz="UTC")  # parquet stores milliseconds
+_TIME = pa.timestamp("ms", tz="UTC")
+_HASHES = pa.list_(pa.field("element", _STR))
+THEOREM_KIND = "thm"
+DEFINITION_KINDS = ("def", "opaque", "induct", "ctor", "quot", "axiom", "rec")
 
 RESULTS = Table(
     "results",
-    "one result: a declaration together with the helper declarations written only for it",
+    "one non-helper declaration together with same-file single-caller helper theorems merged into it",
     (
-        Column("library", _STR, "library the result belongs to"),
-        Column("name", _STR, "full name of the result"),
-        Column("module", _STR, "module that declares it"),
+        Column("library", _STR, "mathlib, openai, or owner/repo"),
+        Column("name", _STR, "full name"),
+        Column("module", _STR, "declaring module"),
         Column("kind", _STR, "kernel kind: thm, def, induct, ..."),
-        Column("field", _STR, "field group of the result (Methods, Shape displacement)", nullable=True),
-        Column("S_w", _INT, "|S|_w, written length of the statement"),
-        Column("P_w_own", _INT, "written length of the proof with the result's own helpers merged in"),
-        Column("S_u", _INT, "|S|_u, unfolded length of the statement"),
-        Column("P_u", _INT, "|P|_u, unfolded length of the proof"),
-        Column("P_marg", _INT, "marginal unfolded proof length: the proof cone minus the statement cone"),
-        Column("sorry", _BOOL, "the result or its dependency cone uses sorry", nullable=True),
-        Column("n_helpers", _INT, "number of helper declarations merged into the result"),
-        Column("kernel_fallback", _BOOL, "no written names; references were taken from the kernel term"),
-        Column("main", _BOOL, "a main result of its library as defined in Methods, Data"),
+        Column("field", _STR, "field group", nullable=True),
+        Column("S_w", _INT, "|S|_w, written statement length"),
+        Column("P_w_own", _INT, "written proof length with same-file single-caller helpers merged in"),
+        Column("S_u", _INT, "|S|_u, unfolded statement length"),
+        Column("P_u", _INT, "|P|_u, unfolded proof length"),
+        Column("P_marg", _INT, "marginal unfolded proof length: proof cone minus statement cone"),
+        Column("sorry", _BOOL, "declaration or dependency cone uses sorry", nullable=True),
+        Column("n_helpers", _INT, "merged same-file single-caller helper count"),
+        Column("kernel_fallback", _BOOL, "no written names; references taken from kernel term"),
+        Column("main", _BOOL, "main theorem of its library"),
     ),
 )
 
 DECLARATIONS = Table(
     "declarations",
-    "one declaration, helpers not merged",
+    "one declaration with helpers unmerged",
     (
-        Column("library", _STR, "library the declaration belongs to"),
+        Column("library", _STR, "library"),
         Column("name", _STR, "full name"),
-        Column("module", _STR, "module that declares it"),
-        Column("s_tok", _INT, "|S_i|_w, written length of the statement"),
-        Column("p_tok", _INT, "|P_i|_w, written length of the proof or body"),
-        Column("start_line", _INT, "0-based source line where the declaration starts", nullable=True),
+        Column("module", _STR, "declaring module"),
+        Column("kind", _STR, "kernel kind: thm, def, induct, ..."),
+        Column("s_tok", _INT, "|S_i|_w, written statement length"),
+        Column("p_tok", _INT, "|P_i|_b, written bare proof or body length"),
+        Column("start_line", _INT, "0-based start line", nullable=True),
     ),
 )
 
 WRITTEN_NAMES = Table(
     "written_names",
-    "one name written in the source of a module (each caller, callee, part once)",
+    "declaration-level and module-level constant references",
     (
-        Column("library", _STR, "library of the caller"),
-        Column(
-            "caller",
-            _STR,
-            "declaration whose source writes the name; null when only the module is recorded",
-            nullable=True,
-        ),
-        Column("callee", _STR, "the constant named, as recorded in the .ilean reference table"),
-        Column("part", _STR, "S if written in the statement, P if in the proof; null when not recorded", nullable=True),
-        Column("module", _STR, "module of the caller", nullable=True),
-        Column("exact", _BOOL, "the name is written as the callee's own name, not resolved to a prefix of it"),
-        Column("written", _BOOL, "the name is written in the source, not only present in the kernel term of the statement"),
+        Column("library", _STR, "caller library"),
+        Column("caller", _STR, "calling declaration; null for module-level external rows", nullable=True),
+        Column("callee", _STR, "referenced constant"),
+        Column("part", _STR, "S (statement) or P (proof); null for module-level rows", nullable=True),
+        Column("module", _STR, "caller module", nullable=True),
+        Column("exact", _BOOL, "written as callee's own name rather than resolved prefix"),
+        Column("written", _BOOL, "primary source-written edge"),
     ),
 )
 
 MODULE_IMPORTS = Table(
     "module_imports",
-    "one import line of a module",
+    "direct module imports",
     (
-        Column("library", _STR, "library of the importing module"),
+        Column("library", _STR, "library"),
         Column("module", _STR, "importing module"),
         Column("imported", _STR, "imported module"),
     ),
@@ -116,105 +104,103 @@ MODULE_IMPORTS = Table(
 
 PROJECTS = Table(
     "projects",
-    "one census project at the version that is measured",
+    "measured human census project metadata",
     (
-        Column("library", _STR, "the project's repository, owner/repo"),
-        Column("commit", _STR, "measured commit (full hash)"),
-        Column("toolchain", _STR, "the Lean toolchain the project pins at that commit (its lean-toolchain file)"),
-        Column("version_date", _STR, "commit date of the measured commit, YYYY-MM-DD"),
+        Column("library", _STR, "owner/repo"),
+        Column("commit", _STR, "measured commit"),
+        Column("toolchain", _STR, "pinned Lean toolchain"),
+        Column("version_date", _STR, "commit date YYYY-MM-DD"),
     ),
 )
 
 MATHLIB_ENTRIES = Table(
     "mathlib_entries",
-    "one Mathlib declaration and the commit that introduced it",
+    "Mathlib declaration introducing commit",
     (
         Column("name", _STR, "full name"),
-        Column("path", _STR, "source file at the measured commit"),
-        Column("commit", _STR, "introducing commit (full hash)"),
-        Column("time", _TIME, "commit time of the introducing commit"),
-        Column("pr", _INT, "pull request merged by the introducing commit", nullable=True),
-        Column("commit_type", _STR, "conventional-commit type of the introducing commit (feat, chore, ...)"),
-        Column(
-            "author_ids",
-            pa.list_(pa.field("element", _INT)),
-            "authors of the introducing commit as anonymous integer ids",
-        ),
-        Column("ai_assisted", _BOOL, "the pull request carries an AI-assistance label"),
+        Column("path", _STR, "source file at measured commit"),
+        Column("commit", _STR, "introducing commit"),
+        Column("time", _TIME, "introducing commit time"),
+        Column("pr", _INT, "pull request number", nullable=True),
+        Column("commit_type", _STR, "conventional commit type"),
+        Column("author_ids", pa.list_(pa.field("element", _INT)), "anonymous author ids"),
+        Column("ai_assisted", _BOOL, "carries AI-assistance label"),
     ),
 )
 
 MATHLIB_PRS = Table(
     "mathlib_prs",
-    "one Mathlib pull request",
+    "Mathlib pull request snapshot",
     (
         Column("number", _INT, "pull request number"),
         Column("created", _TIME, "creation time"),
         Column("merged", _TIME, "merge time", nullable=True),
         Column("closed", _TIME, "closing time", nullable=True),
-        Column("ai_label", _BOOL, "carries an AI-assistance label"),
-        Column("bot", _BOOL, "opened by a bot account"),
+        Column("ai_label", _BOOL, "carries AI-assistance label"),
+        Column("bot", _BOOL, "opened by bot"),
     ),
 )
 
 DECLARATION_HEADERS = Table(
     "declaration_headers",
-    "how one declaration of Mathlib or of the OpenAI release is introduced in its source",
+    "Mathlib declaration source keyword and simp attribute",
     (
-        Column("library", _STR, "mathlib or openai"),
         Column("name", _STR, "full name"),
-        Column("keyword", _STR, "the declaration's keyword: theorem, lemma, instance, def, ... (empty when none is found)"),
-        Column("simp", _BOOL, "the attribute block right before the keyword carries simp (a simplification lemma)"),
-        Column("statement_names", _INT, "names written in the statement, each occurrence counted"),
+        Column("keyword", _STR, "declaration keyword"),
+        Column("simp", _BOOL, "carries simp attribute"),
+        Column("statement_names", _INT, "names written in statement"),
     ),
 )
 
-_HASHES = pa.list_(pa.field("element", _STR))
-
 MATHLIB_BLAME = Table(
     "mathlib_blame",
-    "the commits that last changed the lines of one Mathlib declaration at the measured commit (git blame)",
+    "git blame commits of Mathlib declaration lines",
     (
         Column("name", _STR, "full name"),
-        Column("name_commit", _STR, "commit that last changed the line with the declaration's name (full hash)", nullable=True),
-        Column("line_commits", _HASHES, "commits that last changed the lines from the name to the end of the declaration"),
+        Column("name_commit", _STR, "commit of name line", nullable=True),
+        Column("line_commits", _HASHES, "commits of declaration lines"),
     ),
 )
 
 MATHLIB_REVISIONS = Table(
     "mathlib_revisions",
-    "one Mathlib theorem read from the source of Mathlib at one moment after it entered",
+    "Mathlib theorem source lengths across history",
     (
         Column("name", _STR, "full name"),
-        Column("moment", _STR, "entry, 23, 182, 365 or 730 (days after entry), measured"),
-        Column(
-            "commit",
-            _STR,
-            "commit read: the introducing commit, the last first-parent commit before the moment, the measured commit",
-        ),
-        Column("time", _TIME, "commit time of the commit read"),
-        Column("path", _STR, "file in which the theorem was found", nullable=True),
-        Column("S_w", _INT, "|S|_w, written length of the statement", nullable=True),
-        Column("P_b", _INT, "|P|_b, written length of the bare proof", nullable=True),
+        Column("moment", _STR, "entry, 23, 182, 365, 730, or measured"),
+        Column("commit", _STR, "commit read"),
+        Column("time", _TIME, "commit time"),
+        Column("path", _STR, "file path", nullable=True),
+        Column("S_w", _INT, "|S|_w", nullable=True),
+        Column("P_b", _INT, "|P|_b", nullable=True),
     ),
 )
 
 OPENAI_REVISIONS = Table(
     "openai_revisions",
-    "one theorem or lemma of the measured OpenAI release, read in the commit that added it and at the latest commit",
+    "OpenAI theorem source lengths at addition and latest commit",
     (
-        Column("path", _STR, "file of the release"),
-        Column("name", _STR, "name as written"),
-        Column("occurrence", _INT, "how many theorems of the same written name come before it in the file"),
-        Column("added_commit", _STR, "first commit whose file holds the theorem (full hash)"),
-        Column("added_time", _TIME, "commit time of that commit"),
-        Column("S_w_added", _INT, "|S|_w in that commit"),
-        Column("P_b_added", _INT, "|P|_b in that commit"),
-        Column("S_w_latest", _INT, "|S|_w at the latest commit (sources.toml)", nullable=True),
-        Column("P_b_latest", _INT, "|P|_b at the latest commit; null when the theorem is not found there", nullable=True),
-        Column("latest_time", _TIME, "commit time of the latest commit"),
+        Column("path", _STR, "file path"),
+        Column("name", _STR, "written name"),
+        Column("occurrence", _INT, "0-based occurrence in file"),
+        Column("added_commit", _STR, "introducing commit"),
+        Column("added_time", _TIME, "introducing commit time"),
+        Column("S_w_added", _INT, "|S|_w at addition"),
+        Column("P_b_added", _INT, "|P|_b at addition"),
+        Column("S_w_latest", _INT, "|S|_w at latest", nullable=True),
+        Column("P_b_latest", _INT, "|P|_b at latest", nullable=True),
+        Column("latest_time", _TIME, "latest commit time"),
     ),
 )
+
+
+def rows(frame: pd.DataFrame, mask: Any) -> pd.DataFrame:
+    """Narrow ``frame.loc[mask]`` to ``DataFrame`` for static type checking."""
+    return frame.loc[mask]
+
+
+def not_sorry(frame: pd.DataFrame) -> np.ndarray:
+    return ~frame["sorry"].fillna(False).to_numpy(dtype=bool)
 
 
 def path(table: Table, root: Path) -> Path:
@@ -222,41 +208,53 @@ def path(table: Table, root: Path) -> Path:
 
 
 def to_arrow(table: Table, frame: pd.DataFrame) -> pa.Table:
-    """Convert a frame to the table's Arrow schema; raise if a column is missing, extra or of the wrong type."""
     missing = [c for c in table.column_names if c not in frame.columns]
     extra = [c for c in frame.columns if c not in table.column_names]
     if missing or extra:
-        raise ValueError(f"{table.name}: missing columns {missing}, unexpected columns {extra}")
+        raise ValueError(f"{table.name}: missing {missing}, unexpected {extra}")
     out = pa.Table.from_pandas(frame[table.column_names], schema=table.schema, preserve_index=False, safe=True)
     for c in table.columns:
         if not c.nullable and out.column(c.name).null_count:
-            raise ValueError(f"{table.name}.{c.name}: {out.column(c.name).null_count} nulls in a non-nullable column")
+            raise ValueError(f"{table.name}.{c.name}: unexpected nulls")
     return out
 
 
 def write(table: Table, frame: pd.DataFrame, root: Path) -> Path:
     target = path(table, root)
     target.parent.mkdir(parents=True, exist_ok=True)
-    pq.write_table(to_arrow(table, frame), target)
+    arrow_table = to_arrow(table, frame)
+    tmp = target.with_name(f".{table.name}.{os.getpid()}.tmp")
+    try:
+        pq.write_table(arrow_table, tmp)
+        os.replace(tmp, target)
+    except BaseException:
+        tmp.unlink(missing_ok=True)
+        raise
     return target
 
 
-def read(table: Table, root: Path, columns: list[str] | None = None, filters: list[tuple] | None = None) -> pd.DataFrame:
-    """Read a table, checking that the file carries the table's schema."""
+def read(
+    table: Table,
+    root: Path,
+    columns: list[str] | None = None,
+    filters: list[tuple[Any, ...]] | None = None,
+) -> pd.DataFrame:
     source = path(table, root)
     found = pq.read_schema(source)
     if not found.remove_metadata().equals(table.schema):
-        raise ValueError(f"{source}: schema differs from table {table.name}:\n{found}\nexpected\n{table.schema}")
+        raise ValueError(f"{source}: schema mismatch on {table.name}")
     unknown = [c for c in columns or [] if c not in table.column_names]
     if unknown:
         raise KeyError(f"{table.name} has no columns {unknown}")
     return pq.read_table(source, columns=columns, filters=filters).to_pandas()
 
 
-def replace_library(table: Table, frame: pd.DataFrame, root: Path) -> Path:
-    """Write the rows of one library into a table that may already hold other libraries (rows of that library are replaced)."""
+def replace_library(table: Table, frame: pd.DataFrame, root: Path, *, drop: Iterable[str] = ()) -> Path:
     target = path(table, root)
+    replaced = list(set(frame["library"]) | set(drop))
     if target.exists():
+        if not replaced:
+            return target
         old = read(table, root)
-        frame = pd.DataFrame(pd.concat([old[~old.library.isin(set(frame.library))], frame], ignore_index=True))
+        frame = pd.concat([rows(old, ~old["library"].isin(replaced)), frame], ignore_index=True)
     return write(table, frame, root)

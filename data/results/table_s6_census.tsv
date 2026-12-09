@@ -1,14 +1,10 @@
 stage	step	remaining	excluded
 Identification	GitHub search, language Lean	20126	
 Identification	README mentions a blueprint or Mathlib	6379	
-Identification	Seven public lists (first round)	2681	
+Identification	Seven public lists	2681	
 Identification	Frame after removing duplicates	26602	
-Screening	Not yet judged in the first round	23977	2,625 judged by hand in the first round
-Screening	Lean 4 with Mathlib	11530	12,447 other language or library
-Screening	Research level, first pass by language model	5527	6,003 not research level
-Eligibility	Led by people, from git history	848	3,801 bulk import; 878 AI attribution above 5%
-Eligibility	Read by hand	176	657 not research level; 15 README declares AI
-Inclusion	Census (79 first round, 176 second round)	255	
-Inclusion	Time and authorship criteria	151	104 created after May 2025 without a verified professional mathematician as lead
-Inclusion	Measured at the chosen version	140	4 no measurable declarations; 3 no toolchain file; 3 build failure; 1 machine-generated
-Inclusion	Primary sample: with a proved main result	51	50 unfinished goals or definitions; 39 no stated goal
+Screening	Lean 4 with Mathlib	13232	13,370 other language or library
+Eligibility	Research-level and human-led	255	7,860 not research level; 3,984 bulk import; 1,016 AI attribution above 5%; 117 README declares AI
+Inclusion	Measured at the chosen version	237	9 build failure; 4 no toolchain file; 4 no measurable declarations; 1 machine-generated
+Inclusion	Full sample, with a proved main theorem	110	72 unfinished goals or definitions; 55 no stated goal
+Inclusion	Primary sample, time and authorship criteria	51	59 created after May 2025 without a verified professional mathematician as lead

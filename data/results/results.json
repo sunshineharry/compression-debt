@@ -29,7 +29,7 @@
    "all": {
     "CT": 0.55,
     "CD": 0.19,
-    "TD": 0.08
+    "TD": 0.09
    },
    "within_bins": {
     "CT": 0.43,
@@ -47,7 +47,7 @@
   },
   "ratio_of_odds_ratios": {
    "openai/other": {
-    "value": 1.01,
+    "value": 1.0,
     "ci": [
      0.97,
      1.04
@@ -56,7 +56,7 @@
    "projects/other": {
     "value": 0.94,
     "ci": [
-     0.89,
+     0.9,
      0.98
     ]
    },
@@ -71,42 +71,42 @@
   "percentile_of_debt": {
    "other": {
     "called": {
-     "value": 45.5,
+     "value": 45.7,
      "ci": [
-      43.1,
-      47.8
+      43.2,
+      47.9
      ]
     },
     "not_called": {
-     "value": 51.7,
+     "value": 51.5,
      "ci": [
       49.9,
-      53.5
+      53.4
      ]
     }
    },
    "openai": {
     "called": {
-     "value": 44.6,
+     "value": 44.5,
      "ci": [
-      40.9,
-      48.2
+      41.1,
+      48.1
      ]
     },
     "not_called": {
      "value": 50.7,
      "ci": [
-      49.0,
+      49.1,
       52.4
      ]
     }
    },
    "projects": {
     "called": {
-     "value": 39.1,
+     "value": 39.6,
      "ci": [
-      34.8,
-      43.9
+      35.0,
+      44.2
      ]
     },
     "not_called": {
@@ -128,10 +128,10 @@
      ]
     },
     {
-     "value": 1.0,
+     "value": 0.99,
      "ci": [
       0.94,
-      1.05
+      1.04
      ]
     },
     {
@@ -149,10 +149,10 @@
      ]
     },
     {
-     "value": 0.8,
+     "value": 0.81,
      "ci": [
-      0.73,
-      0.89
+      0.74,
+      0.9
      ]
     }
    ],
@@ -161,20 +161,20 @@
      "value": 1.27,
      "ci": [
       1.16,
-      1.36
+      1.37
      ]
     },
     {
-     "value": 0.98,
+     "value": 0.97,
      "ci": [
-      0.9,
-      1.06
+      0.91,
+      1.05
      ]
     },
     {
      "value": 0.92,
      "ci": [
-      0.85,
+      0.84,
       1.01
      ]
     },
@@ -182,13 +182,13 @@
      "value": 0.93,
      "ci": [
       0.82,
-      1.02
+      1.03
      ]
     },
     {
-     "value": 0.69,
+     "value": 0.7,
      "ci": [
-      0.59,
+      0.6,
       0.82
      ]
     }
@@ -197,33 +197,33 @@
     {
      "value": 1.5,
      "ci": [
-      1.27,
-      1.68
+      1.26,
+      1.67
      ]
     },
     {
-     "value": 1.07,
+     "value": 1.05,
      "ci": [
-      0.93,
-      1.2
+      0.91,
+      1.17
      ]
     },
     {
-     "value": 0.89,
+     "value": 0.88,
      "ci": [
-      0.76,
-      1.03
+      0.75,
+      1.01
      ]
     },
     {
-     "value": 0.75,
+     "value": 0.77,
      "ci": [
-      0.62,
-      0.9
+      0.63,
+      0.92
      ]
     },
     {
-     "value": 0.69,
+     "value": 0.7,
      "ci": [
       0.54,
       0.89
@@ -234,112 +234,112 @@
   "slope_by_unfolded_proof_bin": {
    "other": [
     {
-     "value": 0.086,
+     "value": 0.087,
      "ci": [
       0.035,
-      0.128
+      0.134
      ]
     },
     {
-     "value": -0.105,
+     "value": -0.106,
      "ci": [
-      -0.138,
-      -0.074
+      -0.14,
+      -0.073
      ]
     },
     {
-     "value": -0.068,
+     "value": -0.064,
      "ci": [
-      -0.103,
-      -0.038
+      -0.1,
+      -0.035
      ]
     },
     {
-     "value": -0.049,
+     "value": -0.05,
      "ci": [
       -0.082,
-      -0.02
+      -0.021
      ]
     },
     {
-     "value": -0.07,
+     "value": -0.069,
      "ci": [
-      -0.113,
-      -0.028
+      -0.112,
+      -0.031
      ]
     }
    ],
    "openai": [
     {
-     "value": 0.01,
+     "value": 0.007,
      "ci": [
-      -0.059,
-      0.073
+      -0.067,
+      0.072
      ]
     },
     {
-     "value": -0.087,
+     "value": -0.086,
      "ci": [
       -0.146,
-      -0.04
+      -0.039
      ]
     },
     {
-     "value": -0.049,
+     "value": -0.044,
      "ci": [
-      -0.093,
-      -0.008
+      -0.09,
+      -0.002
      ]
     },
     {
-     "value": -0.042,
+     "value": -0.043,
      "ci": [
       -0.093,
-      0.006
+      0.004
      ]
     },
     {
      "value": -0.053,
      "ci": [
-      -0.1,
+      -0.098,
       -0.008
      ]
     }
    ],
    "projects": [
     {
-     "value": 0.023,
+     "value": 0.018,
      "ci": [
-      -0.07,
-      0.113
+      -0.077,
+      0.106
      ]
     },
     {
      "value": -0.145,
      "ci": [
-      -0.249,
-      -0.069
-     ]
-    },
-    {
-     "value": -0.168,
-     "ci": [
       -0.238,
-      -0.103
+      -0.074
      ]
     },
     {
-     "value": -0.075,
+     "value": -0.169,
      "ci": [
-      -0.142,
-      -0.016
+      -0.24,
+      -0.104
+     ]
+    },
+    {
+     "value": -0.073,
+     "ci": [
+      -0.14,
+      -0.007
      ]
     },
     {
      "value": -0.083,
      "ci": [
-      -0.143,
-      -0.025
+      -0.141,
+      -0.026
      ]
     }
    ]
@@ -363,54 +363,54 @@
   },
   "debt_of_theorems_called": {
    "openai": {
-    "value": -4.51,
+    "value": -4.55,
     "ci": [
-     -4.55,
-     -4.45
+     -4.61,
+     -4.49
     ]
    },
    "human": {
-    "value": -4.06,
+    "value": -4.09,
     "ci": [
      -4.48,
      -3.95
     ]
    },
    "difference": {
-    "value": -0.45,
+    "value": -0.46,
     "ci": [
-     -0.58,
-     -0.07
+     -0.61,
+     -0.09
     ]
    },
-   "mathlib_median": -4.73,
+   "mathlib_median": -4.74,
    "openai_at_equal_size": {
-    "value": -4.51,
+    "value": -4.58,
     "range": [
-     -4.67,
-     -4.36
+     -4.74,
+     -4.43
     ]
    },
    "residual": {
     "openai": {
-     "value": -0.08,
+     "value": -0.11,
      "ci": [
-      -0.14,
-      -0.05
+      -0.15,
+      -0.07
      ]
     },
     "human": {
-     "value": -0.27,
+     "value": -0.25,
      "ci": [
-      -0.55,
+      -0.63,
       -0.04
      ]
     },
     "difference": {
-     "value": 0.19,
+     "value": 0.14,
      "ci": [
-      -0.06,
-      0.45
+      -0.1,
+      0.51
      ]
     }
    },
@@ -421,10 +421,10 @@
   },
   "overlap_percent": {
    "observed": {
-    "value": 36.0,
+    "value": 35.9,
     "range": [
      34.2,
-     38.4
+     37.8
     ]
    },
    "independent": 8.3,
@@ -452,30 +452,30 @@
     }
    ],
    "curveball": {
-    "value": 71.5,
+    "value": 71.6,
     "range": [
-     67.5,
-     74.7
+     68.1,
+     75.3
     ]
    },
    "erdos_renyi": {
-    "value": 50.0,
+    "value": 50.3,
     "range": [
-     41.0,
-     58.2
+     42.2,
+     58.8
     ]
    }
   },
   "calls_to_top_one_percent_percent": {
    "openai": {
-    "value": 78.9,
+    "value": 27.1,
     "range": [
-     74.9,
-     82.0
+     24.4,
+     30.4
     ]
    },
-   "human": 60.9,
-   "mathlib_contributors": 41.7
+   "human": 16.0,
+   "mathlib_contributors": 27.0
   },
   "null_model_of_calls": {
    "graphs": 1000,
@@ -508,16 +508,40 @@
      "other": 0.001,
      "openai": 0.001,
      "projects": 0.001
+    }
+   },
+   "within_directory": {
+    "graphs": 1000,
+    "odds_ratio_mean": {
+     "other": 0.98,
+     "openai": 1.0,
+     "projects": 1.0
     },
-    "date/adjusted": {
-     "other": 0.001,
-     "openai": 0.001,
-     "projects": 0.001
+    "odds_ratio_range": {
+     "other": [
+      0.96,
+      0.99
+     ],
+     "openai": [
+      0.98,
+      1.03
+     ],
+     "projects": [
+      0.96,
+      1.03
+     ]
     },
-    "date/unadjusted": {
-     "other": 0.001,
-     "openai": 0.001,
-     "projects": 0.001
+    "p": {
+     "order/adjusted": {
+      "other": 0.001,
+      "openai": 0.001,
+      "projects": 0.001
+     },
+     "order/unadjusted": {
+      "other": 0.001,
+      "openai": 0.001,
+      "projects": 0.001
+     }
     }
    }
   }
@@ -525,41 +549,55 @@
  "written": {
   "displacement": {
    "D": {
-    "value": 3.11,
+    "value": 3.13,
     "ci": [
-     2.15,
-     3.99
+     2.19,
+     4.01
     ]
    },
    "T": {
-    "value": -1.11,
+    "value": -1.13,
     "ci": [
-     -1.8,
-     -0.5
+     -1.79,
+     -0.56
     ]
    }
   },
   "written_proof_ratio": {
    "same_field_and_third": {
-    "value": 22.5,
+    "value": 23.0,
     "ci": [
-     8.6,
-     54.1
+     9.0,
+     55.0
     ]
    },
    "short_statements_removed": {
-    "value": 11.3,
+    "value": 9.8,
     "ci": [
      5.4,
-     27.6
+     26.4
+    ]
+   },
+   "statement_definitions": {
+    "value": 8.6,
+    "ci": [
+     3.7,
+     15.3
     ]
    }
   },
   "displacement_D_short_statements_removed": {
-   "value": 2.43,
+   "value": 2.29,
    "ci": [
-    1.68,
-    3.32
+    1.69,
+    3.27
+   ]
+  },
+  "displacement_D_statement_definitions": {
+   "value": 2.15,
+   "ci": [
+    1.31,
+    2.73
    ]
   },
   "statements_of_five_tokens_or_fewer_percent": {
@@ -567,10 +605,10 @@
    "B": 11
   },
   "matching_ratio": {
-   "value": 4.8,
+   "value": 4.1,
    "ci": [
-    2.4,
-    11.5
+    2.1,
+    10.3
    ],
    "matched": 191
   },
@@ -597,22 +635,22 @@
   },
   "mathlib_theorems_reaching_median_debt": {
    "A": 0,
-   "B": 182
+   "B": 166
   },
   "written_proof_median_by_third": {
    "cuts": [
     16.0,
-    58.0
+    58.7
    ],
    "mathlib": [
     23,
-    49,
-    162
+    48,
+    163
    ],
    "B": [
     2649,
     7134,
-    12687
+    16628
    ],
    "A": [
     148955,
@@ -622,8 +660,7 @@
   },
   "crouzeix": {
    "OAI.CompleteCrouzeix.main": 134940,
-   "OAI.DirectCrouzeix.complete_crouzeix": 66716,
-   "OAI.StructuralCrouzeixReference.challenge": 120716
+   "OAI.DirectCrouzeix.complete_crouzeix": 66716
   },
   "supporting_declarations": {
    "declarations": 366552,
@@ -631,8 +668,21 @@
    "support_one_paper_percent": 96,
    "statement_uses_definitions_percent": 97,
    "definitions_median": 11,
+   "statement_median": 31,
    "statement_with_definitions_median": 471,
-   "D_with_definitions_median": 5.62
+   "proof_with_definitions_deducted_median": 144190,
+   "D_median": 8.6,
+   "D_with_definitions_median": 5.62,
+   "recomputed_equal": "192/192",
+   "human": {
+    "statement_uses_definitions_percent": 76,
+    "definitions_median": 3,
+    "statement_median": 30,
+    "statement_with_definitions_median": 162,
+    "proof_with_definitions_deducted_median": 8294,
+    "D_median": 5.24,
+    "D_with_definitions_median": 3.68
+   }
   },
   "review": {
    "theorems": 195,
@@ -664,7 +714,7 @@
    "shortening_factor": 1.25
   },
   "maintenance": {
-   "theorems": 21015,
+   "theorems": 21009,
    "found_percent": {
     "entry": 96,
     "23": 95,
@@ -798,6 +848,13 @@
      0.14
     ]
    },
+   "debt_lowered_development": {
+    "value": 0.1,
+    "ci": [
+     0.09,
+     0.12
+    ]
+   },
    "shortening_per_year_percent": 3.0,
    "years_to_close": {
     "same_field_and_statement_length": 103,
@@ -808,8 +865,8 @@
     "same_unfolded_lengths": 55
    },
    "unchanged_lines": {
-    "theorems": 7838,
-    "same_counts": 7751
+    "theorems": 7836,
+    "same_counts": 7749
    }
   },
   "release_revisions": {
@@ -834,10 +891,12 @@
     }
    },
    "backlog": 2703,
-   "release_declarations": 318798,
-   "declarations_per_human_pull_request": 11.3,
-   "pull_requests_equivalent": 28000,
-   "times_backlog": 10,
+   "release_declarations": 448841,
+   "declarations_per_human_pull_request": 8.6,
+   "pull_requests_equivalent": 52000,
+   "times_backlog": 19,
+   "declarations_per_month": 2913,
+   "months_at_recent_rate": 154,
    "monthly": {
     "without AI": {
      "2025-01": {
@@ -971,12 +1030,6 @@
       "merged": 676,
       "closed_unmerged": 341,
       "backlog": 2296
-     },
-     "2026-11": {
-      "arrivals": 6,
-      "merged": 0,
-      "closed_unmerged": 0,
-      "backlog": 2302
      }
     },
     "AI-assisted": {
@@ -1111,12 +1164,6 @@
       "merged": 96,
       "closed_unmerged": 102,
       "backlog": 407
-     },
-     "2026-11": {
-      "arrivals": 1,
-      "merged": 0,
-      "closed_unmerged": 0,
-      "backlog": 408
      }
     }
    },
@@ -1126,105 +1173,150 @@
      "quarter": "2025Q1",
      "submitted": 3119,
      "merged": 2551,
-     "median_days_to_merge": 2.7
+     "median_days_to_merge": 2.7,
+     "merged_median_days": 1.2,
+     "closed_unmerged": 568,
+     "closed_unmerged_share": 0.182
     },
     {
      "group": "without AI",
      "quarter": "2025Q2",
      "submitted": 2991,
      "merged": 2248,
-     "median_days_to_merge": 6.1
+     "median_days_to_merge": 6.1,
+     "merged_median_days": 1.7,
+     "closed_unmerged": 653,
+     "closed_unmerged_share": 0.218
     },
     {
      "group": "without AI",
      "quarter": "2025Q3",
      "submitted": 3506,
      "merged": 2840,
-     "median_days_to_merge": 8.6
+     "median_days_to_merge": 8.6,
+     "merged_median_days": 3.5,
+     "closed_unmerged": 448,
+     "closed_unmerged_share": 0.128
     },
     {
      "group": "without AI",
      "quarter": "2025Q4",
      "submitted": 3294,
      "merged": 2784,
-     "median_days_to_merge": 6.7
+     "median_days_to_merge": 6.7,
+     "merged_median_days": 3.7,
+     "closed_unmerged": 331,
+     "closed_unmerged_share": 0.1
     },
     {
      "group": "without AI",
      "quarter": "2026Q1",
      "submitted": 3839,
      "merged": 3131,
-     "median_days_to_merge": 7.3
+     "median_days_to_merge": 7.3,
+     "merged_median_days": 4.1,
+     "closed_unmerged": 437,
+     "closed_unmerged_share": 0.114
     },
     {
      "group": "without AI",
      "quarter": "2026Q2",
      "submitted": 3259,
      "merged": 2440,
-     "median_days_to_merge": 14.0
+     "median_days_to_merge": 14.0,
+     "merged_median_days": 5.0,
+     "closed_unmerged": 371,
+     "closed_unmerged_share": 0.114
     },
     {
      "group": "without AI",
      "quarter": "2026Q3",
      "submitted": 2606,
      "merged": 1656,
-     "median_days_to_merge": 27.9
+     "median_days_to_merge": 27.9,
+     "merged_median_days": 6.2,
+     "closed_unmerged": 241,
+     "closed_unmerged_share": 0.092
     },
     {
      "group": "without AI",
      "quarter": "2026Q4",
-     "submitted": 872,
+     "submitted": 865,
      "merged": 413,
-     "median_days_to_merge": null
+     "median_days_to_merge": null,
+     "merged_median_days": 1.6,
+     "closed_unmerged": 72,
+     "closed_unmerged_share": 0.083
     },
     {
      "group": "AI-assisted",
      "quarter": "2025Q2",
      "submitted": 1,
      "merged": 0,
-     "median_days_to_merge": null
+     "median_days_to_merge": null,
+     "merged_median_days": null,
+     "closed_unmerged": 1,
+     "closed_unmerged_share": 1.0
     },
     {
      "group": "AI-assisted",
      "quarter": "2025Q3",
      "submitted": 1,
      "merged": 0,
-     "median_days_to_merge": null
+     "median_days_to_merge": null,
+     "merged_median_days": null,
+     "closed_unmerged": 0,
+     "closed_unmerged_share": 0.0
     },
     {
      "group": "AI-assisted",
      "quarter": "2025Q4",
      "submitted": 10,
      "merged": 2,
-     "median_days_to_merge": null
+     "median_days_to_merge": null,
+     "merged_median_days": 11.4,
+     "closed_unmerged": 5,
+     "closed_unmerged_share": 0.5
     },
     {
      "group": "AI-assisted",
      "quarter": "2026Q1",
      "submitted": 128,
      "merged": 31,
-     "median_days_to_merge": null
+     "median_days_to_merge": null,
+     "merged_median_days": 40.0,
+     "closed_unmerged": 82,
+     "closed_unmerged_share": 0.641
     },
     {
      "group": "AI-assisted",
      "quarter": "2026Q2",
      "submitted": 412,
      "merged": 223,
-     "median_days_to_merge": 41.6
+     "median_days_to_merge": 41.6,
+     "merged_median_days": 4.1,
+     "closed_unmerged": 122,
+     "closed_unmerged_share": 0.296
     },
     {
      "group": "AI-assisted",
      "quarter": "2026Q3",
      "submitted": 463,
      "merged": 185,
-     "median_days_to_merge": null
+     "median_days_to_merge": null,
+     "merged_median_days": 10.6,
+     "closed_unmerged": 85,
+     "closed_unmerged_share": 0.184
     },
     {
      "group": "AI-assisted",
      "quarter": "2026Q4",
-     "submitted": 272,
+     "submitted": 271,
      "merged": 65,
-     "median_days_to_merge": null
+     "median_days_to_merge": null,
+     "merged_median_days": 1.9,
+     "closed_unmerged": 78,
+     "closed_unmerged_share": 0.288
     }
    ]
   }

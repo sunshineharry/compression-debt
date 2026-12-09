@@ -1,13 +1,6 @@
-"""Field groups.
+"""Field groups shared across samples and analyses.
 
-Paper: Methods, "Displacement between AI and human main theorems" (bins by field group) and "Calls by each group of authors"
-(strata by field group and quarter of entry).
-
-Results are compared within four field groups. Each sample reaches a group from
-its own label: an OpenAI main result from the area its release assigns to it,
-a Mathlib theorem from its top-level Mathlib directory, and a human project
-from the top-level MSC 2020 class of its main result. Anything without a group
-is ``OTHER``; only Mathlib has such results (Data, Tactic, Control, ...).
+Paper: Methods, "Displacement between AI and human main theorems" and "Calls by each group of authors".
 """
 
 from __future__ import annotations
@@ -17,12 +10,9 @@ ALGEBRA = "Algebra and number theory"
 COMBINATORICS = "Combinatorics and geometry"
 LOGIC = "Logic and computability"
 OTHER = "Other"
-# Fixed numbering of the fields (Algebra, Other, Analysis, Combinatorics, Logic). The random streams of the null models
-# visit fields and blocks in this order, so the numbers of a null model depend on it.
-FIELD_ORDER = (ALGEBRA, OTHER, ANALYSIS, COMBINATORICS, LOGIC)
 
 
-def _invert(groups: dict[str, tuple]) -> dict:
+def _invert[K: (str, int)](groups: dict[str, tuple[K, ...]]) -> dict[K, str]:
     return {label: group for group, labels in groups.items() for label in labels}
 
 
@@ -50,7 +40,6 @@ MATHLIB_DIRECTORY = _invert(
         ALGEBRA: (
             "Algebra",
             "AlgebraicGeometry",
-            "AlgebraicTopology",
             "CategoryTheory",
             "FieldTheory",
             "GroupTheory",
@@ -60,46 +49,16 @@ MATHLIB_DIRECTORY = _invert(
             "RingTheory",
             "Condensed",
         ),
-        COMBINATORICS: ("Combinatorics", "Geometry", "Topology", "Order"),
+        COMBINATORICS: ("Combinatorics", "Geometry", "Topology", "AlgebraicTopology", "Order"),
         LOGIC: ("Computability", "ModelTheory", "SetTheory", "Logic"),
     }
 )
 
 MSC_CLASS = _invert(
     {
-        ANALYSIS: (
-            26,
-            28,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            37,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            49,
-            58,
-            60,
-            62,
-            65,
-            80,
-            81,
-            82,
-            90,
-            91,
-            94,
-        ),
-        ALGEBRA: (6, 8, *range(11, 21), 22),
-        COMBINATORICS: (5, 51, 52, 53, 54, 55, 57),
+        ANALYSIS: (26, 28, *range(30, 36), 37, *range(39, 48), 49, 58, 60, 62, 65, 80, 81, 82, 90, 91, 94),
+        ALGEBRA: (8, *range(11, 21), 22),
+        COMBINATORICS: (5, 6, 51, 52, 53, 54, 55, 57),
         LOGIC: (3, 68),
     }
 )
@@ -110,7 +69,6 @@ def openai_group(area: str) -> str:
 
 
 def mathlib_group(module: str) -> str:
-    """Group of a Mathlib module ``Mathlib.<Directory>...`` from its top-level directory."""
     parts = module.split(".")
     return MATHLIB_DIRECTORY.get(parts[1], OTHER) if len(parts) > 1 else OTHER
 

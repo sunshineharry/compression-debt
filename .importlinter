@@ -1,30 +1,70 @@
 [importlinter]
 root_package = ctd
 
-# Measurement (first stage) writes the hand-off tables; analysis (second stage) reads only those tables.
-[importlinter:contract:stages]
-name = analysis never imports measurement or fetch
+[importlinter:contract:base_purity]
+name = base modules never import stage packages
 type = forbidden
 source_modules =
-    ctd.analysis
+    ctd.workdir
+    ctd.fields
+    ctd.records
+    ctd.tables
+    ctd.statistics
 forbidden_modules =
-    ctd.measure
     ctd.fetch
+    ctd.measure
+    ctd.analysis
 
-[importlinter:contract:parts]
-name = the parts on what is called and on what is written do not import each other
+[importlinter:contract:base_layers]
+name = records -> fields and workdir; primitives stand alone
+type = layers
+layers =
+    ctd.records
+    ctd.workdir | ctd.fields | ctd.tables | ctd.statistics
+
+[importlinter:contract:stage_isolation]
+name = fetch, measure and analysis never import one another
 type = independence
 modules =
+    ctd.fetch
+    ctd.measure
+    ctd.analysis
+
+[importlinter:contract:measure_layers]
+name = measure entry -> pipelines -> build, shape and history -> export, ilean and unfold -> syntax
+type = layers
+layers =
+    ctd.measure.__main__
+    ctd.measure.lean.libraries | ctd.measure.lean.headers | ctd.measure.lean.pull_requests | ctd.measure.lean.revisions
+    ctd.measure.lean.compile | ctd.measure.lean.shape | ctd.measure.lean.history
+    ctd.measure.lean.export | ctd.measure.lean.ilean | ctd.measure.lean.unfold
+    ctd.measure.lean.syntax
+
+[importlinter:contract:analysis_parts]
+name = describe, called, written and capacity are mutually independent
+type = independence
+modules =
+    ctd.analysis.describe
     ctd.analysis.called
     ctd.analysis.written
+    ctd.analysis.capacity
 
 [importlinter:contract:analysis_layers]
-name = entry -> called, written -> samples -> coordinates -> statistics and tables
+name = entry -> results -> four parts -> data -> metrics -> base
 type = layers
 layers =
     ctd.analysis.__main__
     ctd.analysis.results
-    ctd.analysis.called | ctd.analysis.written
-    ctd.analysis.samples
-    ctd.analysis.coordinates
-    ctd.statistics | ctd.tables | ctd.workdir | ctd.fields
+    ctd.analysis.describe | ctd.analysis.called | ctd.analysis.written | ctd.analysis.capacity
+    ctd.analysis.data
+    ctd.analysis.metrics
+    ctd.records : ctd.tables : ctd.fields : ctd.statistics : ctd.workdir
+
+[importlinter:contract:called_nulls]
+name = called estimators never import called.nulls
+type = forbidden
+source_modules =
+    ctd.analysis.called.association
+    ctd.analysis.called.comparison
+forbidden_modules =
+    ctd.analysis.called.nulls

@@ -5,78 +5,94 @@ unfolded lengths of the theorems of Mathlib, of OpenAI's release and of human-le
 compression and the compression debt, which theorems each group of authors calls, and how far the main theorems they write
 lie from them. Every input is frozen in one state: what can be downloaded is recorded here by address and pinned commit,
 what cannot be downloaded again in the same state is recorded here as it was, and everything else is computed by the code.
-Whoever runs it, whenever, gets the same numbers.
+
+## Requirements
+
+- Linux on x86_64 (the Lean releases downloaded are the Linux x86_64 builds; the analysis runs its workers in processes).
+- [uv](https://docs.astral.sh/uv/): `uv sync` installs Python 3.13 and the exact packages of `uv.lock`. The bootstrap
+  intervals and random graphs are reproduced exactly only with these versions.
+- `git` 2.31 or later, and `tar` with `zstd` support.
+- No Lean installation: `ctd.fetch toolchains` downloads every pinned Lean release into `downloads/lean/toolchains/`, and
+  each build puts the toolchain it pins first on the path (elan is not needed).
 
 ## Layout
 
 ```
 data/
-  records/                 what can be neither downloaded nor computed
-    sources/                 where each original comes from, pinned
-    annotations/             the language model's zero-shot judgments, with their prompts
-    census.tsv               the census: every repository, where it stops and why, the judgments made at the census
-  downloads/               the originals named in sources/ (not tracked)
+  records/                 frozen inputs that can be neither downloaded nor computed
+    sources/                 upstream platform snapshots and pinned versions
+      sources.toml             pinned repository URLs, commits and search queries
+      lean_toolchains.tsv      every Lean 4 toolchain in use and its lean4 build commit
+      mathlib_pull_requests.tsv  Mathlib pull requests as frozen on the retrieval date
+    census/                  human-led project census, measured samples and zero-shot prompts
+      census.tsv               PRISMA census frame (26,602 repositories: source, round, step, reason, census judgments)
+      first_round.tsv          first-pass language-model labels on the 1,524 first-round repositories read by hand
+      human_projects.tsv       the 110 measured human projects (commit, directory, sample tier, MSC class)
+      human_main_theorems.tsv  proved main theorem declarations of the 110 projects (321 goals -> 317 theorems)
+      prompts/                 four modular zero-shot I/O specifications (01..04)
+  downloads/               the originals named in records/ (not tracked)
   tables/                  what the code measures in the originals (not tracked)
   results/                 what the analysis computes from the tables: our run (tracked)
 ctd/
-  fetch/                   downloads the originals
-  measure/                 reads the Lean code and writes the tables
-  analysis/                computes the paper's numbers from the tables, in the paper's four parts:
-    samples/                 the samples (Methods, Supplementary Tables S3 and S6)
-    coordinates/             lengths and coordinates (Table 1, Fig. 1, Appendices A and B)
-    called/                  the theorems called (Figs. 2 and 3, Table S2, Appendices C to F)
-    written/                 the main theorems written (Figs. 4 and 5, Tables S4 and S5, Appendices G to I)
-  statistics.py            weighted quantiles and block bootstrap intervals, shared by the four parts
-  tables.py                the measured tables: one schema per table, the only place their columns are named
+  workdir.py               the directory layout above
+  records.py               the only reader of data/records/: census, samples, main theorems and their weights
+  tables.py                the hand-off tables: one schema per table, checked on every read and write
+  fields.py                field groups of Mathlib directories, release areas and MSC classes
+  statistics.py            weighted quantiles, block bootstrap, named random streams, p values
+  fetch/                   stage 1: download the originals
+  measure/                 stage 2: compile and measure them, write the tables
+  analysis/                stage 3: every number of the paper from the tables
+    metrics.py               coordinates and the written proof length of a development (Eqs. written, coordinates)
+    data.py                  everything the analysis reads, loaded once: samples, development graphs, calls
+    describe.py              census (Table S6), samples (Table S3), worked examples (Table 1, Table S1), correlations
+    called/                  the theorems called: association (Fig. 2, Table S2), comparison (Fig. 3), null models
+    written/                 the main theorems written: comparison (Fig. 4, Tables S4, S5), revisions (Fig. 5)
+    capacity.py              review capacity of Mathlib (Appendix I, Fig. S5)
+    results.py               rounds and writes results/
 ```
+
+The analysis is layered: `results` uses the four parts (`describe`, `called`, `written`, `capacity`), which never import
+one another and read only `data`; `data` alone reads `records` and `tables`. `.importlinter` enforces these contracts.
 
 ## Records
 
-`sources/` pins every original:
+`data/records/` is split into two orthogonal directories (`sources/` and `census/`, read only through `ctd/records.py`):
 
-| File | What it pins |
+| Path | Contents |
 | --- | --- |
-| `sources.toml` | Mathlib (measured commit); OpenAI's release (measured commit, and its latest commit at the time of analysis, to which its revisions are read); the day the pull requests were retrieved and the AI label; the census lists and searches |
-| `lean_toolchains.tsv` | every Lean toolchain in use, with the lean4 commit its release was built from |
-| `mathlib_pull_requests.tsv` | Mathlib's pull requests as GitHub reported them on the day of retrieval: author, creation, closing and merge times, whether bors merged it, the AI label |
-
-`census.tsv` has one row per repository of the census frame (26,602): where it was found, the round, the step of
-Supplementary Table S6 at which it stops and the reason. It also records the judgments made at the census: the first-round
-hand label of the 1,524 repositories read then (`first_round_label`), the date of the first commit attributed to AI in the
-repository's history (`first_ai_commit`) and whether reading the history showed that attribution to be false
-(`false_ai_attribution`), and for the 255 census projects the measured commit, the directory of the Lake project, the date of
-the first commit (`first_commit`) and whether the lead is a verified professional mathematician or an author with documented
-research experience whose position cannot be verified (`lead`). The samples follow from these columns
-(`ctd/analysis/samples/census.py`).
-
-`annotations/` holds the results of the steps a language model performed, DeepSeek V4.1 Flash, zero-shot, with the prompt in
-each folder's `prompt.md`: research level (`research_level/result.tsv` for the frame after hand checking,
-`research_level/first_round.tsv` for the model's labels on the repositories read by hand in the first round, from which its
-recall is computed), field (`field/`) and main theorems (`main_results/`).
+| `sources/sources.toml` | Mathlib (measured commit); OpenAI's release (measured commit, and its latest commit at the time of analysis, to which its revisions are read); the day the pull requests were retrieved and the AI label; the census lists and GitHub search queries |
+| `sources/lean_toolchains.tsv` | the 60 Lean 4 toolchains in use, each with the `lean4` commit its official release was built from |
+| `sources/mathlib_pull_requests.tsv` | Mathlib's pull requests (24,945) as GitHub reported them on the retrieval date: author, creation, closing and merge times, whether bors merged it, and the AI label |
+| `census/census.tsv` | one row per repository of the PRISMA search frame (26,602): where it was found (`source`), the round (`round`), the step of Supplementary Table S6 at which it stops (`step`), why (`reason`: `26,602 -> 13,232 -> 255 -> 237 -> 110 -> 51`), and the census judgments (first-round hand label, first commit attributed to AI and false-positive flag, first commit date and verified lead of the 255 census projects) |
+| `census/first_round.tsv` | the language model's zero-shot first-pass research-level labels (`repo`, `label`) on the 1,524 first-round repositories read by hand, from which first-pass recall is computed |
+| `census/human_projects.tsv` | the 110 projects with a proved main theorem: pinned `commit`, Lake `project_directory`, nested `sample` tier (`primary` 51, `extended` +4 = 55, `full` +55 = 110), and two-digit `msc` class |
+| `census/human_main_theorems.tsv` | the 321 proved main-theorem goal rows (`repo`, `goal`, `declaration`) of the 110 projects; a declaration proving multiple goals counts once with their summed weight (317 unique main theorems: 110 primary, 130 extended, 317 full) |
+| `census/prompts/` | four outcome-blind zero-shot I/O specifications (`DeepSeek V4.1 Flash`: exact input schema, prompt, output routing, and target column): `01_research_level.md`, `02_readme_authorship.md`, `03_main_theorems.md`, and `04_field_msc.md` |
 
 ## Reproduce
 
-`uv sync` installs the pinned environment: Python 3.13 and the packages of `uv.lock`. Each stage is one command; `--work <dir>` sets the directory that holds
-`downloads/`, `tables/` and `results/` (default: `data/` of this repository). `data/records/` is always read from the
-repository.
+Each stage is one command; `--work <dir>` sets the directory that holds `downloads/`, `tables/` and `results/` (default:
+`data/` of this repository); `data/records/` is always read from the repository.
 
 ```
+uv sync
 uv run python -m ctd.fetch                      # 1. download the originals
 uv run python -m ctd.measure                    # 2. build and measure them, write the tables
 uv run python -m ctd.analysis                   # 3. compute every number of the paper into results/
+uv run python -m ctd.analysis --graphs 0        #    the same without the null models (a quicker check)
 ```
 
 ### 1. Download (`ctd.fetch`, network)
 
-A download follows the records and looks nothing up by version name, branch or rule. Needs `git` and `lake` of the Lean
-toolchain of the measured Mathlib on the path. Steps:
+A download follows the records and looks nothing up by version name, branch or rule. A failed target does not stop the
+others; the command fails at the end, listing them.
 
 | Step | What is fetched | Pinned by |
 | --- | --- | --- |
-| `toolchains` | the Lean releases in use (`--toolchain` or, after `projects`, `--repo` to take some) | `lean_toolchains.tsv`, checked against `lean --version` |
-| `mathlib` | Mathlib with its whole history and the official build cache of the measured commit | `sources.toml` |
-| `openai` | OpenAI's release with its whole history | `sources.toml` (measured and latest commits) |
-| `projects` | each census project with a proved main theorem (`--repo <owner/name>` for single ones) | `census.tsv` |
+| `projects` | each census project with a proved main theorem (`--repo <owner/name>` for single ones) | `census/human_projects.tsv` |
+| `toolchains` | the Lean releases in use (`--toolchain`, or `--repo` for the ones those projects pin) | `sources/lean_toolchains.tsv`, checked against `lean --version` |
+| `mathlib` | Mathlib with its whole history and the official build cache of the measured commit | `sources/sources.toml` |
+| `openai` | OpenAI's release with its whole history | `sources/sources.toml` (measured and latest commits) |
 
 ### 2. Measure (`ctd.measure`)
 
@@ -88,51 +104,40 @@ toolchain of the measured Mathlib on the path. Steps:
 | `mathlib_history` | Mathlib's history up to the measured commit; the pull requests of the record | `mathlib_entries` (introducing commit, time, pull request, authors), `mathlib_prs` |
 | `mathlib_headers` | the measured Mathlib's sources and `.ilean` files; `git blame` | `declaration_headers` (keyword, `simp`, names in the statement), `mathlib_blame` |
 | `mathlib_revisions` | Mathlib's history at each theorem's entry, 23, 182, 365, 730 days later and the measured commit | `mathlib_revisions` |
-| `openai_build` | the release's own Lake project at the pinned commit, its main results' import closures compiled against the Mathlib cache (`--batches` compiles some batches, to share the work out over machines) | the build under `downloads/` |
-| `openai` | the compiled release, in batches of one area; the import lines of its modules, read from the source | `results`, `declarations`, `written_names`, `module_imports` |
-| `openai_headers` | the compiled release's `.ilean` files and sources | `declaration_headers` |
+| `openai_build` | the release's Lake project at the pinned commit, its main theorems' import closures compiled against the Mathlib cache (`--batches` compiles some batches, to share the work out over machines) | the build under `downloads/` |
+| `openai` | the compiled release, in batches of one area; the import lines of its modules | `results`, `declarations`, `written_names`, `module_imports` |
 | `openai_revisions` | the release's history: each theorem of the measured commit in the commit that added it and at the latest commit | `openai_revisions` |
-| `projects` | the census projects with a main theorem, each compiled in a temporary copy with the toolchain it pins, the Lake dependencies its own `lake-manifest.json` names (at their commits) and the Mathlib cache of its version | `results`, `declarations`, `written_names` |
-| `project_versions` | each measured project's checkout: the toolchain it pins and the date of its measured commit | `projects` |
+| `projects` | the census projects with a main theorem, each compiled in a temporary copy with the toolchain it pins, the Lake dependencies of its own `lake-manifest.json` and the Mathlib cache of its version | `results`, `declarations`, `written_names` |
+| `project_versions` | each measured project's checkout: the toolchain it pins and the UTC date of its measured commit | `projects` |
 
-A project is compiled in five steps: its pinned toolchain is put first on the path; the official cache of its Mathlib
-version is fetched into `downloads/lean/mathlib/cache` (shared) and `lake build` compiles its default targets; the files the
-default target leaves out are compiled in import order (an imported module of another package without a compiled file is
-built by Lake); the constants are exported (modules that declare the same name are exported apart); the project's tables are
-written at once. A few projects build C code and need the system's development headers (for example `libncurses-dev`).
+A few projects build C code and need the system's development headers (for example `libncurses-dev`).
 
 ### 3. Analyse (`ctd.analysis`, offline)
 
-Reads `tables/` and `data/records/` and writes `results/`: the tables of the paper as TSV (Table 1 and Supplementary Tables
-S1 to S6), `results.json` with every other number that the paper reports, grouped as the paper is, at the precision the paper
-prints, and the points of Fig. 3 and Fig. 5(a). `--graphs N` sets the random graphs per null model (default 1,000; 0 skips
-them). One seed fixes every bootstrap (2,000 replicates), subsample and random graph; with the pinned environment of
-`uv.lock` the results are the same at every run.
+Reads `tables/` and `data/records/` once and writes `results/`: the tables of the paper as TSV (Table 1 and Supplementary
+Tables S1 to S6), `results.json` with every other number the paper reports, grouped as the paper is and rounded to the
+digits it prints, and the points of Fig. 3 and Fig. 5(a). `--graphs N` sets the random graphs per null model (default
+1,000; 0 skips them). One seed fixes every bootstrap (2,000 replicates), subsample and random graph, each statistic drawing
+from its own named stream, so two runs in the environment of `uv.lock` write identical files.
 
 | Part of the paper | Module |
 | --- | --- |
-| Methods, samples; Tables S3 and S6 | `samples/` |
-| Table 1, Fig. 1, Table S1, Appendices A and B | `coordinates/examples.py`, `coordinates/correlations.py` |
-| Fig. 2, Fig. S3 | `called/association.py` |
-| Table S2, Appendix D | `called/robustness.py` |
-| Fig. 3 | `called/positions.py` |
-| The release at the size of the human projects (Fig. 3, Appendices E and F) | `called/equal_size.py` |
-| Appendices E and F, Fig. S4 | `called/overlap.py`, `called/nulls/overlap.py` |
-| Appendix C, Fig. 2(b) gray | `called/nulls/calls.py`, `called/nulls/acyclic.py` |
-| Fig. 4(d), Table S4, Appendix G | `written/comparison/displacement.py` |
-| Table S5, matching | `written/comparison/ratio.py` |
-| Fig. 4(c), (e); lengths in the text | `written/comparison/lengths.py` |
-| Appendix H | `written/comparison/support.py` |
-| Fig. 5 | `written/shortening/` |
-| Appendix I, Fig. S6 | `written/capacity.py` |
+| Samples; Tables S3 and S6; Table 1, Fig. 1, Table S1; Appendices A and B | `describe.py` |
+| Fig. 2, Fig. S3, Table S2, Appendix D | `called/association.py` |
+| Fig. 3; Appendices E and F | `called/comparison.py` |
+| Appendix C, Fig. 2(b) (gray), Fig. S4 | `called/nulls.py` |
+| Fig. 4, Tables S4 and S5, Appendices G and H | `written/comparison.py` |
+| Fig. 5 | `written/revisions.py` |
+| Appendix I, Fig. S5 | `capacity.py` |
 
 ## Lengths
 
 Every length is a count of the tokens written in the source, with one tokenizer. The lengths of the analysis are |S|w,
-|P|w (the whole development, Eq. written), |S|u and |P|u of the measured versions, and the bare proof |P|b. Fig. 5(a)
-compares the bare proof together with the helper lemmas of its file that only it calls, in a project and in Mathlib.
-Fig. 5(b), (c) and the release's revisions compare bare proofs at several moments of the history: earlier versions cannot
-all be compiled, so at every moment, the measured one included, the theorem is read from the source text.
+|P|w (the whole development, Eq. written: the bare proof and the declarations of the same release, project or Mathlib
+commit that the proof reaches through names its author wrote), |S|u and |P|u of the measured versions, and the bare proof
+|P|b. Fig. 5(a) compares the bare proof together with the helper lemmas of its file that only it calls, in a project and in
+Mathlib. Fig. 5(b), (c) and the release's revisions compare bare proofs at several moments of the history: earlier
+versions cannot all be compiled, so at every moment, the measured one included, the theorem is read from the source text.
 
 ## Results
 
@@ -149,6 +154,8 @@ download step and the compilation of a project (its toolchain, Mathlib cache and
 | Mathlib: export and measurement; headers | 8 cores, 50 GB | 7 minutes; 12 minutes |
 | Mathlib: history; revisions | 8 cores, 50 GB | 6 minutes together |
 | Release: build of the 26 batches | four machines of 8 cores and 50 GB (five Lean processes of about 7 GB) | 3.5 to 5.6 hours each, 19 machine-hours in all |
-| Release: measurement; headers; revisions | 8 cores, 50 GB | 2.9 hours; 4 minutes; 10 minutes |
+| Release: measurement; revisions | 8 cores, 50 GB | 2.9 hours; 10 minutes |
 | Human projects (110) | 2 cores and 12 GB, or 8 cores and 50 GB | 2 minutes to 1.6 hours each (median 12 minutes on 2 cores), 28 machine-hours in all |
-| Analysis with 1,000 random graphs per null model | 12 cores, 27 GB; 8 cores, 50 GB | 40 minutes; 2.1 hours |
+
+The analysis reads 13 million of the 22 million rows of `written_names` (1.8 GB in Arrow: all of Mathlib's, and the
+names written by the authors elsewhere) once, and keeps only the graphs and call tables it reduces them to.
