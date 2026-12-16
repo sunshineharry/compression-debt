@@ -14,7 +14,7 @@ import pandas as pd
 from ctd import fields
 from ctd.workdir import Workdir
 
-SAMPLES = ("primary", "extended", "full")
+SAMPLES = ("primary", "full")
 TIME_CUTOFF = "2025-06-01"
 PROFESSIONAL = "professional mathematician"
 READ_BY_HAND = ("Y", "N-infra", "N-unverified")

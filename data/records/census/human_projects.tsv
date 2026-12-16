@@ -20,14 +20,14 @@ MichaelStollBayreuth/Weights	ad2337ea985965eafaa3bec97fbea55d199a2891	.	primary	
 Mrc-Smn/QWF_lean	0967e814b48906531f7ba255b19a33104d2ecf3f	.	full	15
 NoahW314/KostkaNumbers	135e49269833f4a760717b30777046d9629240df	.	full	05
 Parcly-Taxel/Redhill	56e6442e787cd143172297824a597359eef497b6	.	full	11
-RobinPetit/CaroWeiType	d16232deab73ca9cbfa979d7c04bf10450034ab4	.	extended	05
+RobinPetit/CaroWeiType	d16232deab73ca9cbfa979d7c04bf10450034ab4	.	full	05
 SamuelE0271194/YoungDiagram	c6c5b33a8130924aa8b288f9672ec880ee4258c1	.	full	05
 SteveWmoc/takeuti-glc	89b22f70d874e219f189ec43e95cf27962ed34c1	.	full	03
-TokyoProbabilityGroup/SYK_CLT	89f791ed4546496f0ad606d9b68807024f7c2924	.	extended	60
+TokyoProbabilityGroup/SYK_CLT	89f791ed4546496f0ad606d9b68807024f7c2924	.	full	60
 TomasOrtega/test_dtgo	c5e6987dc588ec8b66894b5ce5547a7376097231	.	primary	90
 Vepnar/AKS-primality	a9b52978083aa1e541154676d172c12d64dc1898	.	primary	68
 Xinze-Li-Moqian/The-polynomial-method-and-restricted-sums-of-congruence-classes	28a07e8505a6c69a0e51dec84a8591a9c37f4413	.	full	11
-YanYablonovskiy/AlgebraicWheelTheory	abf216a066284cb64591a36632a5cc1d35dc9454	.	extended	08
+YanYablonovskiy/AlgebraicWheelTheory	abf216a066284cb64591a36632a5cc1d35dc9454	.	full	08
 YuvalFilmus/Polymorphisms	5066d48ec98bfe48a2c7c66c9cda5072c8fa780f	.	primary	68
 YuvalFilmus/chvatal-lean	ce14d99e2712a46c52f859bfc3d2f2ef4ec5afc3	.	primary	05
 aaslyan/friedberg-muchnik-lean	d5b34637724cdcb55c7fc20be4c89ac60fec4954	.	full	03
@@ -51,7 +51,7 @@ dglasscockUML/NSF_LEAPS	4e04ce87e198f31cbbf6de63c4d43d26ff4d7e44	.	primary	37
 dozenalist/Partitions-mod-p	b2694ff21a05e49677fe8dc5e71a17a8c79fb9c3	.	full	11
 emilyriehl/infinity-cosmos	825f288e399e882bac958dbb0fac3271d6f84fcb	.	primary	18
 erichou1/cofinite-derivative-zeros	27e2206b984c3a0a284eb411a92eb18d5f097e6a	.	full	30
-evitchev/integrable-boundary-certificates	5c22212449e143681c261bcaa20547b853498593	opers-2026-10/lean	extended	81
+evitchev/integrable-boundary-certificates	5c22212449e143681c261bcaa20547b853498593	opers-2026-10/lean	full	81
 gaetanserre/Lean-LIPO	bc30f2eacf97d758bc3359f80f43245d437bfd64	.	primary	60
 gaetanserre/LipoCons	0e43c82483e52e7c231d4f7cd765d8bc98074cfd	.	primary	90
 gdahia/DenseSetsWithoutLargeSumsets	59401cac84301051b720a049b77be9516000d52c	.	full	11

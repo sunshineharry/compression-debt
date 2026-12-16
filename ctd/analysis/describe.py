@@ -21,7 +21,7 @@ CORNERS = (  # Supplementary Table S1, in the order of the table
     "Set.Infinite.not_finite", "IsCompact.isBounded", "Multiset.card_powersetCard", "Real.pi_gt_d20",
     "WellFounded.exists_well_order_ge", "CauSeq.cauchy", "zorn_subset", "Nat.Prime.irrational_sqrt",
 )
-LABELS = {"primary": "Human, primary sample", "extended": "Human, extended sample", "full": "Human, full sample"}
+LABELS = {"primary": "Human, primary sample", "full": "Human, full sample"}
 
 
 def census_table(census: pd.DataFrame) -> pd.DataFrame:

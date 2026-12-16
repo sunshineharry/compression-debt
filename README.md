@@ -65,8 +65,8 @@ one another and read only `data`; `data` alone reads `records` and `tables`. `.i
 | `sources/mathlib_pull_requests.tsv` | Mathlib's pull requests (24,945) as GitHub reported them on the retrieval date: author, creation, closing and merge times, whether bors merged it, and the AI label |
 | `census/census.tsv` | one row per repository of the PRISMA search frame (26,602): where it was found (`source`), the round (`round`), the step of Supplementary Table S6 at which it stops (`step`), why (`reason`: `26,602 -> 13,232 -> 255 -> 237 -> 110 -> 51`), and the census judgments (first-round hand label, first commit attributed to AI and false-positive flag, first commit date and verified lead of the 255 census projects) |
 | `census/first_round.tsv` | the language model's zero-shot first-pass research-level labels (`repo`, `label`) on the 1,524 first-round repositories read by hand, from which first-pass recall is computed |
-| `census/human_projects.tsv` | the 110 projects with a proved main theorem: pinned `commit`, Lake `project_directory`, nested `sample` tier (`primary` 51, `extended` +4 = 55, `full` +55 = 110), and two-digit `msc` class |
-| `census/human_main_theorems.tsv` | the 321 proved main-theorem goal rows (`repo`, `goal`, `declaration`) of the 110 projects; a declaration proving multiple goals counts once with their summed weight (317 unique main theorems: 110 primary, 130 extended, 317 full) |
+| `census/human_projects.tsv` | the 110 projects with a proved main theorem: pinned `commit`, Lake `project_directory`, nested `sample` tier (`primary` 51, `full` +59 = 110), and two-digit `msc` class |
+| `census/human_main_theorems.tsv` | the 321 proved main-theorem goal rows (`repo`, `goal`, `declaration`) of the 110 projects; a declaration proving multiple goals counts once with their summed weight (317 unique main theorems: 110 primary, 317 full) |
 | `census/prompts/` | four outcome-blind zero-shot I/O specifications (`DeepSeek V4.1 Flash`: exact input schema, prompt, output routing, and target column): `01_research_level.md`, `02_readme_authorship.md`, `03_main_theorems.md`, and `04_field_msc.md` |
 
 ## Reproduce
