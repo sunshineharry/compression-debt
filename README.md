@@ -1,10 +1,46 @@
-# compression-debt
+<div align="center">
 
-Code and records behind *Knowledge compression and reuse in AI and human contributions to mathematics*: the written and
-unfolded lengths of the theorems of Mathlib, of OpenAI's release and of human-led Lean projects, the coordinates of
-compression and the compression debt, which theorems each group of authors calls, and how far the main theorems they write
-lie from them. Every input is frozen in one state: what can be downloaded is recorded here by address and pinned commit,
-what cannot be downloaded again in the same state is recorded here as it was, and everything else is computed by the code.
+# Knowledge compression and reuse in AI and human contributions to mathematics
+
+**Yunkun He**<sup>1\*</sup>, **Hankun Jiang**<sup>2\*</sup>, **Junliu Jiang**<sup>1</sup>, **Xiaoyang Zhang**<sup>3</sup>, **Alec Kirkley**<sup>4†</sup>
+
+<sup>1</sup>School of Governance and Policy Science, CUHK &nbsp;·&nbsp;
+<sup>2</sup>Department of Information Engineering, CUHK<br>
+<sup>3</sup>Hong Kong Institute for Humanities and Social Sciences, HKU &nbsp;·&nbsp;
+<sup>4</sup>School of Computing and Data Science, HKU<br>
+<sub>\*Co-first authors &nbsp;·&nbsp; †Corresponding author (`akirkley@hku.hk`)</sub>
+
+<p>
+  <a href="https://sunshineharry.github.io/compression-debt/"><img src="https://img.shields.io/badge/Project-Page-0B2E59?style=flat-square" alt="Project Page"></a>
+  <a href="https://arxiv.org/abs/2612.04372"><img src="https://img.shields.io/badge/arXiv-2612.04372-B31B1B?style=flat-square" alt="arXiv"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2E7D32?style=flat-square" alt="License: MIT"></a>
+</p>
+
+</div>
+
+## Overview
+
+Science advances cumulatively only when new results are compressed into definitions and lemmas that later work can reuse. Using Lean's **Mathlib** library—where every dependency between declarations is enforced by the compiler—we measure three coordinates of knowledge compression from written and unfolded token lengths: **conceptual compression** $C = \ln(|S|_{\mathrm{u}} / |S|_{\mathrm{w}})$, **technical compression** $T = \ln(|P|_{\mathrm{u}} / |P|_{\mathrm{w}})$, and **deductive compression** $D = \ln(|P|_{\mathrm{w}} / |S|_{\mathrm{w}})$, together with the **compression debt** $\delta = D - T$.
+
+Comparing all **156,126** theorems in Mathlib, **192** main theorems in OpenAI's AI-authored release, and the main theorems of **51** human-led Lean projects (**110** in the full sample), we find a sharp gap between how AI uses and contributes to cumulative mathematical knowledge:
+
+- **Higher compression debt lowers reuse:** Holding statement length and unfolded proof length fixed, each doubling of written proof length lowers the odds of being called in later work by **7%** for Mathlib contributors, **6%** for AI authors, and **12%** for human authors.
+- **Similar reuse when taking from the library:** Conditioning on theorem length, AI authors call Mathlib theorems with the same compression debt as human authors (residual difference $+0.14$, 95% CI $[-0.10, 0.51]$).
+- **Far higher compression debt when giving back:** AI main theorems carry a displacement of $\Delta\delta = +4.15$ $[2.75, 5.83]$ relative to human main theorems, with written proofs roughly **20×** longer for statements of similar length in the same field (and **7×** longer at equal unfolded statement and proof length). **93%** of supporting declarations in AI developments serve only a single main theorem.
+- **Review and maintenance do not close the gap:** Historical maintenance shortens Mathlib proofs by roughly **3% per year** ($\delta$ lowered by $0.13$ over a median of 2.6 years; entry review lowers $\delta$ by $0.68$), far too slow to bridge the gap between AI and human contributions (~**100 years** for the 20× ratio; at least **55 years** even for the 7× ratio).
+
+<p align="center">
+  <img src="assets/fig4_results.png" alt="Compression debt of main theorems written by AI and human authors" width="100%">
+</p>
+<p align="center">
+  <em><strong>Figure 4 from the paper.</strong> Main theorems of AI authors (orange), human authors (blue), and Mathlib (gray) in compression space (a, b); written proof length of single AI main theorems vs. entire human projects (c); AI-to-human written proof length ratios across controls (d); and median lengths showing that the gap lies in supporting lemmas rather than bare proofs (e).</em>
+</p>
+
+---
+
+## Reproducibility
+
+This repository contains the complete code and frozen records behind the paper. Every input is frozen in one state: what can be downloaded is recorded here by address and pinned commit, what cannot be downloaded again in the same state is recorded here as it was, and everything else is computed deterministically by the code.
 
 ## Requirements
 
@@ -159,3 +195,19 @@ download step and the compilation of a project (its toolchain, Mathlib cache and
 
 The analysis reads 13 million of the 22 million rows of `written_names` (1.8 GB in Arrow: all of Mathlib's, and the
 names written by the authors elsewhere) once, and keeps only the graphs and call tables it reduces them to.
+
+## Citation
+
+If you use this framework, data, or code in your work, please cite:
+
+```bibtex
+@misc{he2026compression,
+  title         = {Knowledge compression and reuse in AI and human contributions to mathematics},
+  author        = {He, Yunkun and Jiang, Hankun and Jiang, Junliu and Zhang, Xiaoyang and Kirkley, Alec},
+  year          = {2026},
+  eprint        = {2612.04372},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.04372}
+}
+```
