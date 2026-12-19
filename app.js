@@ -114,12 +114,12 @@ function renderForestPlot(mode) {
     html += `<text x="${x}" y="${H - botPad + 22}" text-anchor="middle" font-size="12" fill="#475569">${tick === 0 ? "0" : "+" + tick}</text>`;
   }
 
-  html += `<text x="${(leftX + rightX) / 2}" y="${H - 8}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0b2e59">Compression debt displacement Δδ (AI authors − human authors), 95% CI</text>`;
+  html += `<text x="${(leftX + rightX) / 2}" y="${H - 8}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1b4f72">Compression debt displacement Δδ (AI authors − human authors), 95% CI</text>`;
 
   // Legend when both
   if (mode === "both") {
-    html += `<circle cx="${leftX + 8}" cy="10" r="4.5" fill="#d95f02"/><text x="${leftX + 18}" y="14" font-size="12" fill="#334155">Primary sample (51 projects)</text>`;
-    html += `<circle cx="${leftX + 210}" cy="10" r="4.5" fill="#1f3a93"/><text x="${leftX + 220}" y="14" font-size="12" fill="#334155">Full sample (110 projects)</text>`;
+    html += `<circle cx="${leftX + 8}" cy="10" r="4.5" fill="#d55e00"/><text x="${leftX + 18}" y="14" font-size="12" fill="#334155">Primary sample (51 projects)</text>`;
+    html += `<circle cx="${leftX + 210}" cy="10" r="4.5" fill="#1b4f72"/><text x="${leftX + 220}" y="14" font-size="12" fill="#334155">Full sample (110 projects)</text>`;
   }
 
   ROBUSTNESS_SPECS.forEach((spec, idx) => {
@@ -143,14 +143,14 @@ function renderForestPlot(mode) {
     };
 
     if (mode === "primary") {
-      drawSeries(spec.primary, yMid, "#d95f02", true);
+      drawSeries(spec.primary, yMid, "#d55e00", true);
     } else if (mode === "full") {
-      drawSeries(spec.full, yMid, "#1f3a93", true);
+      drawSeries(spec.full, yMid, "#1b4f72", true);
     } else {
-      drawSeries(spec.primary, yMid - 7, "#d95f02", false);
-      drawSeries(spec.full, yMid + 8, "#1f3a93", false);
-      html += `<text x="${rightX + 12}" y="${yMid - 3}" font-size="11" font-family="var(--font-mono)" fill="#d95f02">+${spec.primary.val.toFixed(2)}</text>`;
-      html += `<text x="${rightX + 12}" y="${yMid + 12}" font-size="11" font-family="var(--font-mono)" fill="#1f3a93">+${spec.full.val.toFixed(2)}</text>`;
+      drawSeries(spec.primary, yMid - 7, "#d55e00", false);
+      drawSeries(spec.full, yMid + 8, "#1b4f72", false);
+      html += `<text x="${rightX + 12}" y="${yMid - 3}" font-size="11" font-family="var(--font-mono)" fill="#d55e00">+${spec.primary.val.toFixed(2)}</text>`;
+      html += `<text x="${rightX + 12}" y="${yMid + 12}" font-size="11" font-family="var(--font-mono)" fill="#1b4f72">+${spec.full.val.toFixed(2)}</text>`;
     }
   });
 

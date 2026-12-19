@@ -7,13 +7,13 @@
   --ink: #0f172a;
   --ink-secondary: #334155;
   --ink-muted: #64748b;
-  --navy: #0b2e59;
-  --navy-hover: #143f75;
-  --human: #1f3a93;
-  --human-soft: #eef2ff;
-  --ai: #d95f02;
-  --ai-soft: #fff7ed;
-  --mathlib: #64748b;
+  --navy: #1b4f72;
+  --navy-hover: #153e59;
+  --human: #1b4f72;
+  --human-soft: #ebf2f7;
+  --ai: #d55e00;
+  --ai-soft: #fdf0e6;
+  --mathlib: #2a9d8f;
   --radius: 12px;
   --radius-sm: 8px;
   --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
@@ -188,7 +188,7 @@ a:hover {
   font-weight: 600;
   background: var(--human-soft);
   color: var(--human);
-  border: 1px solid #c7d2fe;
+  border: 1px solid #bfd4e4;
 }
 
 .kicker-meta {
@@ -414,8 +414,8 @@ a:hover {
 }
 
 .coord-card.debt-card {
-  border-color: #fed7aa;
-  background: var(--ai-soft);
+  border-color: #9dd8cf;
+  background: #eaf7f5;
 }
 
 .coord-title {
@@ -427,7 +427,7 @@ a:hover {
 }
 
 .coord-card.debt-card .coord-title {
-  color: var(--ai);
+  color: #1f7a6f;
 }
 
 .coord-formula {
@@ -438,7 +438,7 @@ a:hover {
 }
 
 .coord-card.debt-card .coord-formula {
-  color: var(--ai);
+  color: #1f7a6f;
   font-weight: 700;
 }
 
@@ -919,7 +919,7 @@ input[type="range"] {
   position: relative;
   height: 14px;
   border-radius: 999px;
-  background: linear-gradient(90deg, #1f3a93 0%, #94a3b8 46%, #d95f02 100%);
+  background: linear-gradient(90deg, #2a9d8f 0%, #1b4f72 48%, #d55e00 100%);
 }
 
 .gauge-marker {
