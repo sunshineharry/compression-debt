@@ -11,7 +11,7 @@
 <sub>\*Co-first authors &nbsp;·&nbsp; †Corresponding author (`akirkley@hku.hk`)</sub>
 
 <p>
-  <a href="https://sunshineharry.github.io/compression-debt/"><img src="https://img.shields.io/badge/Project-Page-0B2E59?style=flat-square" alt="Project Page"></a>
+  <a href="https://sunshineharry.github.io/compression-debt/"><img src="https://img.shields.io/badge/Project-Page-1B4F72?style=flat-square" alt="Project Page"></a>
   <a href="https://arxiv.org/abs/2612.04372"><img src="https://img.shields.io/badge/arXiv-2612.04372-B31B1B?style=flat-square" alt="arXiv"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2E7D32?style=flat-square" alt="License: MIT"></a>
 </p>
@@ -33,7 +33,7 @@ Comparing all **156,126** theorems in Mathlib, **192** main theorems in OpenAI's
   <img src="assets/fig4_results.png" alt="Compression debt of main theorems written by AI and human authors" width="100%">
 </p>
 <p align="center">
-  <em><strong>Figure 4 from the paper.</strong> Main theorems of AI authors (orange), human authors (blue), and Mathlib (gray) in compression space (a, b); written proof length of single AI main theorems vs. entire human projects (c); AI-to-human written proof length ratios across controls (d); and median lengths showing that the gap lies in supporting lemmas rather than bare proofs (e).</em>
+  <em><strong>Figure 4 from the paper.</strong> Main theorems of AI authors (orange), human authors (blue), and Mathlib (gray) in compression space (A, B); written proof length of single AI main theorems vs. entire human projects (C); AI-to-human written proof length ratios across controls (D); and median written proof lengths showing that the gap lies in supporting lemmas rather than bare proofs (E).</em>
 </p>
 
 ---
