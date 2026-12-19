@@ -20,7 +20,7 @@
 
 ## Overview
 
-Science advances cumulatively only when new results are compressed into definitions and lemmas that later work can reuse. Using Lean's **Mathlib** library—where every dependency between declarations is enforced by the compiler—we measure three coordinates of knowledge compression from written and unfolded token lengths: **conceptual compression** $C = \ln(|S|_{\mathrm{u}} / |S|_{\mathrm{w}})$, **technical compression** $T = \ln(|P|_{\mathrm{u}} / |P|_{\mathrm{w}})$, and **deductive compression** $D = \ln(|P|_{\mathrm{w}} / |S|_{\mathrm{w}})$, together with the **compression debt** $\delta = D - T$.
+Science advances cumulatively only when new results are compressed into definitions and lemmas that later work can reuse. Using Lean's **Mathlib** library—where every dependency between declarations is enforced by the compiler—we measure three coordinates of knowledge compression from written and unfolded token lengths: **conceptual compression** $`C = \ln(|S|_{\mathrm{u}} / |S|_{\mathrm{w}})`$, **technical compression** $`T = \ln(|P|_{\mathrm{u}} / |P|_{\mathrm{w}})`$, and **deductive compression** $`D = \ln(|P|_{\mathrm{w}} / |S|_{\mathrm{w}})`$, together with the **compression debt** $`\delta = D - T`$.
 
 Comparing all **156,126** theorems in Mathlib, **192** main theorems in OpenAI's AI-authored release, and the main theorems of **51** human-led Lean projects (**110** in the full sample), we find a sharp gap between how AI uses and contributes to cumulative mathematical knowledge:
 
